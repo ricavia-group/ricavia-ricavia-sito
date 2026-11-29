@@ -406,5 +406,17 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": true
+  },
+  {
+    "data": "2026-11-29",
+    "slug": "decreto-bollette-energia-hotel",
+    "tema": "decreto-207-2026-costo-energia-contratti-primo-trimestre-2027",
+    "keyword": "decreto energia hotel",
+    "categoria": "regole",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
