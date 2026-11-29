@@ -1,0 +1,222 @@
+{
+  "titolo": "Decreto energia: per ARERA, con un contratto indicizzato il tuo hotel paga parte del costo",
+  "tema": "decreto-207-2026-costo-energia-contratti-primo-trimestre-2027",
+  "categoria": "regole",
+  "tesi": "Il decreto-legge 207 del 13 novembre 2026, in conversione al Senato, abbassa il prezzo all'ingrosso dell'elettricità con un rimborso alle centrali a gas (al massimo 18 mesi, entro la differenza tra TTF e 58,9 euro/MWh) finanziato da un nuovo corrispettivo che il fornitore può trasferire solo ai clienti con contratto indicizzato; ARERA (memoria del 26 novembre) avverte che questi clienti, tra cui molte piccole imprese del mercato libero, avranno il prezzo all'ingrosso più basso ma pagheranno gran parte del costo, e il decreto non indica di quanto scenderanno le bollette, mentre a ottobre il PUN valeva circa il doppio della media 2025 (230,8 contro 115,9 euro/MWh); per il tuo hotel l'effetto sul costo dell'energia di gennaio-marzo 2027, i mesi con le notti feriali più economiche di Roma, dipende dal tipo di contratto e dalla scadenza, non dal decreto: controlli contratto e scadenza di luce e gas, chiedi al fornitore come applicherà il corrispettivo o la proposta di rinnovo, prepari il budget energia del primo trimestre senza contare sul risparmio e non sposti le tariffe per il decreto",
+  "fonti": [
+    {
+      "titolo": "Memoria 456/2026/I/com sul disegno di legge di conversione del decreto-legge 13 novembre 2026, n. 207 (AS 2095)",
+      "editore": "ARERA",
+      "url": "https://www.arera.it/fileadmin/allegati/docs/26/456-2026-I-com.pdf",
+      "data": "2026-11-29"
+    },
+    {
+      "titolo": "Bollettino n. 251 del 10 novembre 2026 dell'Unità di vigilanza energetica",
+      "editore": "ARERA",
+      "url": "https://www.arera.it/fileadmin/home/slider/bollettino_vigilanza_energetica/Bollettino_vigilanza_energetica_20261110.pdf",
+      "data": "2026-11-29"
+    },
+    {
+      "titolo": "Decreto-legge 13 novembre 2026, n. 207, Disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas (GU n. 265 del 13-11-2026)",
+      "editore": "Gazzetta Ufficiale",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg",
+      "data": "2026-11-29"
+    },
+    {
+      "titolo": "Osservatorio Ricavia, prezzi letti su Booking il 28 novembre 2026",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-11-29"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Candidato 1 della lista, forza 4: norma pubblicata in Gazzetta e in conversione, con una fonte primaria di due giorni fa (memoria ARERA del 26 novembre) che spiega un meccanismo concreto per i contratti delle piccole imprese; guarda avanti al primo trimestre 2027 con azioni sul singolo hotel",
+      "correzioni": [],
+      "segnalazioni": [
+        "Sovrapposizione da valutare: il tema energia è uscito il 3 novembre (inflazione-energia-costi-hotel, 26 giorni fa, fuori dal blocco di 14 giorni). Qui il fatto è diverso (decreto 207 e memoria ARERA, non l'indice ISTAT) e le azioni sono nuove (corrispettivo del decreto, richiesta scritta al fornitore, proposta di rinnovo, budget del trimestre senza risparmio); tariffa minima per data e concentrazione delle camere, già uscite il 3 novembre, non sono ripetute. L'articolo del 3 novembre è citato e collegato come contesto",
+        "Fonte del decreto: Gazzetta Ufficiale e Normattiva non si aprivano oggi; il testo è letto e collegato da una riproduzione integrale (FiscoeTasse) e coincide con la memoria ARERA. L'editore può sostituire il link con quello della GU n. 265 del 13-11-2026 (codice 26G00227)",
+        "Il decreto è in conversione fino al 12 gennaio 2027: se il Senato cambia i commi 3-quinquies o 3-sexies (ARERA chiede di togliere o limitare il tetto di 15 euro/MWh), il meccanismo per i contratti a prezzo fisso può cambiare. L'articolo scrive le parti attuative al futuro e non dà stime di risparmio",
+        "Il bollettino ARERA più recente disponibile è del 10 novembre (valori di ottobre): i file successivi danno 404. Se il capo redattore preferisce un dato di novembre, serve il GME",
+        "Dati dell'Osservatorio usati solo come contesto di mercato (mediane di Roma, mai un livello da applicare), letti a più di 40 giorni dall'arrivo: il testo non confronta notti a distanze diverse e non trae tendenze (lezione del 26/11)",
+        "Consiglio legale e contrattuale (9 ter, punto 6): l'articolo non dice quale contratto scegliere e rimanda al consulente; il d.lgs. 3/2026 è riportato con le parole del bollettino ARERA, che non distingue tra famiglie e imprese",
+        "Mix: l'articolo è nazionale con un aggancio a Roma (notti feriali di gennaio dall'Osservatorio). È l'unica bozza di oggi: vedi note-giornalista.md"
+      ],
+      "ruolo_ricavia": "Ricavia rivede contratti e consumi di forniture ed energia con i numeri alla mano e mette la scadenza del contratto nel piano di una pagina, ordinato per impatto sull'utile, prima di qualsiasi intervento sulle tariffe dei mesi bassi"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "La tesi regge sul testo del decreto 207 (commi 3, 3-bis, 3-quinquies, 3-sexies) e sulla memoria ARERA 456/2026/I/com, letti oggi: l'effetto del decreto sul costo dell'energia del tuo hotel dipende da tipo di contratto e scadenza, e il decreto non è un motivo per spostare le tariffe; ho corretto la coerenza degli indicatori e due frasi sul meccanismo del prezzo fisso",
+      "correzioni": [
+        "Tesi confermata senza modifiche: meccanismo, cifre (58,9 euro/MWh, 18 mesi, PUN 230,8 contro 115,9, gas 88,4 contro 38,5, stoccaggi 89% contro 94%) e mediane dell'Osservatorio (11-14 gennaio 2027: 112, 115, 115, 116 euro; 903-912 alberghi prenotabili su 990) verificati sulle fonti e su assets/data/indicatori.json (commit 88e324d)",
+        "GOP da '↓ media' a '?' con 'da monitorare sulla prima bolletta': il costo dell'energia, da cui dipende, era già '?' nella voce sopra; il calo motivato con il PUN doppio del 2025 descrive il livello dei prezzi, già trattato il 3 novembre, non l'effetto del decreto. La motivazione ora dice che un contratto in rinnovo parte dai prezzi all'ingrosso di ottobre",
+        "GOPPAR da '↓ media' a '?', per coerenza con il GOP",
+        "Corpo, sezione 'Prezzo fisso o indicizzato': 'il prezzo non cambia fino alla scadenza' diventa 'il prezzo dell'energia non cambia fino alla scadenza': un contratto a prezzo fisso fissa la componente energia, non l'intera bolletta (il comma 2 del decreto copre un altro rimborso con componenti applicate a tutti i prelievi di elettricità)",
+        "Voce Costi operativi (energia): stessa precisazione ('la componente energia non cambia fino alla scadenza'); 'finché ARERA non pubblica il provvedimento' accorciato in 'fino al provvedimento di ARERA'",
+        "Azione 3: per un contratto indicizzato il prezzo 2027 non esiste ancora, quindi il budget usa il prezzo delle ultime bollette; ultima frase accorciata",
+        "Azioni 1 e 2: due riduzioni di parole senza cambiare il contenuto, per riportare il corpo a 1.099 parole (conteggio di tools/journal.py) dopo le precisazioni"
+      ],
+      "segnalazioni": [
+        "Comma 2 del decreto (letto oggi, non citato nell'articolo): dal 1° gennaio 2027 un altro rimborso alle centrali a gas, sulle componenti della tariffa di trasporto del gas, coperto con 'componenti applicate ai prelievi di energia elettrica', cioè anche ai contratti a prezzo fisso. L'importo non è indicato: non l'ho aggiunto al testo per non superare le 1.100 parole e perché non cambia la tesi, ma rafforza il '?' sui costi. Decide il capo redattore",
+        "Lettura da validare, non scritta nel testo: le esclusioni del comma 3-bis valgono per i contratti a termine firmati prima del 14 novembre; per un contratto a prezzo fisso firmato o rinnovato dopo, il fornitore paga il corrispettivo (in parte nel limite di 15 euro/MWh) e può includerlo nel nuovo prezzo. Il testo non lo dice ed è coerente con l'azione 2 (confrontare la proposta di rinnovo), ma l'articolo non deve suggerire che il rinnovo a prezzo fisso eviti il costo della misura",
+        "Apertura: 'il budget di gennaio e febbraio' contro 'primo trimestre' e 'da gennaio a marzo 2027' nel resto dell'articolo; non è nel mio ambito, conviene allineare a gennaio-marzo",
+        "Paragrafo Ricavia: 'la scadenza di un contratto può valere più di qualsiasi intervento sulle tariffe' è un confronto senza fonte né calcolo; suggerisco una formulazione meno assoluta",
+        "Sezione 'Il punto di partenza': il dato dei più di 900 alberghi su 990 prenotabili, letto a più di 40 giorni dall'arrivo, non misura la debolezza della domanda di quelle notti; il testo non lo afferma, ma l'accostamento a 'poche camere vendute' può suggerirlo (lezione del 26/11)",
+        "Lunghezza: il corpo è a 1.099 parole, al limite: chi aggiunge testo dopo di me deve togliere altrettanto, per esempio nel secondo paragrafo della prima sezione",
+        "Indicatori: tre voci su quattro sono '?' per scelta prudente (regole comuni, 10.2): il decreto non quantifica il risparmio e il provvedimento ARERA non è pubblicato. Se ARERA pubblica il provvedimento prima del merge, le voci vanno rilette (9 bis)",
+        "Sovrapposizione con il 3 novembre: le azioni sono diverse (tipo di contratto, richiesta scritta sul corrispettivo, budget senza risparmio); dal punto di vista revenue la tesi è nuova. La valutazione del duplicato spetta al SEO director e al capo redattore"
+      ],
+      "ruolo_ricavia": "Prima del budget del primo trimestre, Ricavia rivede contratti e consumi di energia con i numeri alla mano, fornitura per fornitura, e segue l'effetto sul margine nel report mensile con GOP e GOPPAR, senza toccare le tariffe per un risparmio che il decreto non quantifica"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Tema nuovo, nessun duplicato: l'unico articolo vicino è inflazione-energia-costi-hotel del 3 novembre (26 giorni fa, fuori dal blocco di 14), con fatto diverso (indice ISTAT dei prezzi contro decreto 207 e memoria ARERA), tesi diversa (costo per camera venduta contro effetto del decreto secondo tipo di contratto) e azioni diverse (tariffa minima per data e camere concentrate contro contratto, richiesta scritta al fornitore, budget senza risparmio); nessun articolo su energia o bollette negli ultimi 14 giorni nel registro, in journal/ o tra i 6 storici",
+      "correzioni": [
+        "Compilati slug (decreto-bollette-energia-hotel, 4 parole, unico), categoria, title_seo (54 caratteri), description (156 caratteri), keyword, related_intro e related",
+        "Categoria da 'macro' a 'regole': la causa della notizia è un decreto-legge in conversione, non un dato macroeconomico (manuale, sezione 5); varia anche il mix rispetto all'articolo macro del 3 novembre",
+        "Apertura, prima frase: \"Il nuovo decreto del governo per abbassare il costo dell'elettricità e del gas è in conversione al Senato, e il 26 novembre ARERA, l'autorità che regola l'energia, ha mandato ai senatori le sue osservazioni\" diventa \"Il decreto del governo per abbassare il costo dell'energia, anche del tuo hotel, è in conversione al Senato, e il 26 novembre ARERA, l'autorità di settore, ha mandato ai senatori le sue osservazioni\", per inserire la keyword a parità di parole; fatti, date e fonti invariati",
+        "Un h3: \"Prezzo fisso o indicizzato: due effetti diversi\" diventa \"Decreto ed energia del tuo hotel: fisso o indicizzato\", per la keyword; il corpo passa da 1.099 a 1.100 parole (conteggio di tools/journal.py), al limite della griglia",
+        "Keyword secondarie scelte senza 'costi energia hotel', già secondaria dell'articolo del 3 novembre, per non sovrapporre le due pagine"
+      ],
+      "segnalazioni": [
+        "Collegamenti interni naturali nel corpo: 2 (/osservatorio/ come fonte dei prezzi e /journal/inflazione-energia-costi-hotel/), più /consulenza/ in chiusura del paragrafo Ricavia: nel limite. Le voci di related (/indicatori/ e /journal/bassa-stagione-hotel-roma-tariffe/) non ripetono collegamenti del corpo",
+        "Corpo a 1.100 parole dopo le mie due modifiche: nessuna aggiunta è più possibile senza un taglio equivalente. Chi interviene dopo (virality director, capo redattore) deve togliere quanto aggiunge",
+        "Apertura, terza frase (fuori dal mio ambito): 'budget di gennaio e febbraio' contro 'primo trimestre' e 'da gennaio a marzo 2027' nel resto dell'articolo e nella mia description; conviene allineare a gennaio-marzo (già segnalato dal revenue manager)",
+        "h3 'Il punto di partenza: l'elettricità di ottobre costa il doppio del 2025' (fuori dal mio ambito, ho già usato l'unico h3 consentito): il dato è il PUN all'ingrosso, non il prezzo pagato in bolletta; più preciso 'il prezzo all'ingrosso dell'elettricità di ottobre è il doppio del 2025'",
+        "Il titolo di lavoro usa 'Decreto bollette bis': l'etichetta non compare in nessuna fonte primaria della scheda; nei campi SEO ho usato 'decreto energia' e 'decreto-legge 207'; 'decreto bollette' resta solo tra le secondarie e nello slug come termine di ricerca. Il virality director valuti se tenerla nel titolo",
+        "La description non contiene cifre provvisorie: 207 è il numero del decreto. Se il Senato modifica il meccanismo prima del merge, description e title_seo si rileggono insieme al corpo (regole comuni 9 bis)",
+        "Mix della settimana: articolo nazionale con aggancio a Roma solo nella sezione sull'Osservatorio; 'Roma' non è nella keyword né nel title perché l'aggancio della tesi non è romano (manuale, sezione 3, punto 3)"
+      ],
+      "ruolo_ricavia": "Per chi cerca come leggere il decreto sul proprio conto economico, il passo successivo naturale è la pagina sulla consulenza: revisione di contratti e consumi di energia e piano di una pagina ordinato per impatto sull'utile"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare all'albergatore: il decreto promette energia meno cara, ma per ARERA il costo della misura ricade soprattutto sui contratti indicizzati, e il tuo hotel scopre l'effetto solo guardando il proprio contratto; titolo di conseguenza, attribuito ad ARERA, con mood serio",
+      "correzioni": [
+        "Titolo: da 'Decreto bollette bis: il risparmio sull'energia del tuo hotel dipende dal contratto' a 'Decreto energia: per ARERA, con un contratto indicizzato il tuo hotel paga parte del costo' (90 caratteri, tipo conseguenza). Tolta l'etichetta 'bollette bis', assente dalle fonti primarie (segnalazione del SEO director); 'per ARERA' attribuisce la lettura alla memoria del 26 novembre; 'parte del costo' riprende il 'contribuiranno a coprire' del corpo senza dire che il costo è tutto a carico dei contratti indicizzati; allineato al title_seo ('il contratto decide') e con 'Decreto energia' e 'hotel' della keyword principale",
+        "Tipo di titolo: conseguenza, per variare rispetto agli ultimi giorni (contrasto il 28 e il 23, domanda il 27) e rispetto al titolo-dato del 3 novembre sull'energia (ISTAT 5,4%)",
+        "Sottotitolo scritto: rimborso all'ingrosso, nessuna stima sulle bollette, fisso o indicizzato, budget di gennaio-marzo 2027; tutto presente nel corpo",
+        "Mood: serio",
+        "Tre alternative di tipo diverso: domanda, contrasto, dato con fonte nel titolo (ARERA, PUN di ottobre 230,8 contro 115,9 euro/MWh, rapporto 1,99)",
+        "Frase citabile: da 'Un decreto può abbassare il prezzo dell'energia. Quanto paga il tuo hotel lo decide il contratto' a 'Il decreto agisce sul prezzo all'ingrosso. L'effetto sulla bolletta del tuo hotel lo decide il contratto': il decreto agisce sul prezzo all'ingrosso, non sul prezzo dell'energia in bolletta, e il contratto decide l'effetto del decreto, non l'intero importo (consumi e altre componenti, come il comma 2 segnalato dal revenue manager). Stesse 16 parole: il corpo resta a 1.100 (conteggio di tools/journal.py)"
+      ],
+      "segnalazioni": [
+        "Apertura, terza frase (fuori dal mio ambito, già segnalata da revenue manager e SEO director): 'budget di gennaio e febbraio' contro 'gennaio-marzo' nel resto del corpo, nella description e ora nel sottotitolo; conviene 'budget di gennaio-marzo', a parità di parole",
+        "h3 'Il punto di partenza: l'elettricità di ottobre costa il doppio del 2025' (fuori dal mio ambito, già segnalato dal SEO director): il dato è il PUN all'ingrosso; l'alternativa-dato che propongo scrive 'elettricità all'ingrosso' per lo stesso motivo",
+        "Paragrafo Ricavia: 'la scadenza di un contratto può valere più di qualsiasi intervento sulle tariffe' è un confronto senza fonte (già segnalato dal revenue manager) e, accanto al titolo, sposterebbe l'attenzione dal contratto alle tariffe; suggerisco una formulazione meno assoluta",
+        "Titolo a 90 caratteri, al limite: se il capo redattore lo ritocca, l'alternativa più vicina per contenuto è quella di contrasto",
+        "Se il Senato modifica i commi 3-bis o 3-sexies prima del merge, titolo e frase citabile si rileggono insieme al corpo (9 bis)"
+      ],
+      "ruolo_ricavia": "Il racconto chiude sul contratto, non sulle tariffe: Ricavia mette tipo di prezzo e scadenza di luce e gas nel piano di una pagina ordinato per impatto sull'utile e misura l'effetto del decreto sul GOP della prima bolletta del 2027, prima di decidere qualsiasi intervento"
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "Copertina da foto vera dell'archivio stock: un traliccio dell'alta tensione nel cielo azzurro racconta la rete elettrica e il prezzo all'ingrosso dell'elettricità, il fatto del decreto, con palette in tono e mood serio; la libreria non ha soggetti sull'energia",
+      "correzioni": [
+        "immagine.fonte: stock, id 5389000 (autore jcomp), licenza gratuita, aiGenerated false verificato con stock_get; anteprima scaricata e guardata prima della scelta",
+        "Compilati immagine.scheda, immagine.stock, alt, libreria (riserva assets/img/bb5d2ac53b.webp, guardata nel repo) e alt_libreria; testo_sovrapposto null, prompt null",
+        "Libreria scartata come fonte principale: nessuna foto racconta energia o bollette (camere, reception, vedute di Roma); una camera o un corridoio direbbero solo 'hotel' e il corridoio con le applique accese è già la copertina dell'articolo sull'energia del 3 novembre",
+        "Scartate dopo aver guardato le anteprime: traliccio bianco e rosso (10400686), rosso dominante; tralicci verdi su cielo chiaro (426931283, 426730479), colore fuori palette e soggetto schiacciato; sottostazione al tramonto (1175836), arancio forte; tralicci nel campo (18812459), molto prato verde; traliccio a tutta altezza (9852516), la cima esce dal ritaglio social. Scartati quadri elettrici e contatori: persone al lavoro, scritte e marchi leggibili",
+        "Riserva: bb5d2ac53b (Colosseo dall'alto) è la veduta di città più neutra non usata negli ultimi 10 articoli (ultima volta come riserva il 13 novembre); le camere senza persone libere (ffd195a72d, dd641d2c79, a17d5675f3, c0d93aa676) sono tutte nelle riserve degli ultimi 10"
+      ],
+      "segnalazioni": [
+        "Nessuna nota AI in fondo all'articolo: fonte stock, foto vera (regole comuni 9 ter, punto 2)",
+        "Ritaglio: tenere la cima del traliccio e il punto in cui i cavi si incontrano nella fascia centrale; nel 16:9 e nel social togliere cielo in alto e nuvole in basso, mai il lato destro dove sta il traliccio",
+        "Soggetto mancante in libreria: energia e impianti di un hotel senza persone (centrale termica, radiatore o termostato in camera, quadro elettrico senza marchi); serve per i prossimi articoli su costi operativi ed energia",
+        "La riserva bb5d2ac53b ha tetti e facciate in toni caldi ocra, accettati come neutri di città e non dominanti rossi; l'editore la usa solo se il download stock non riesce"
+      ],
+      "ruolo_ricavia": "Visivamente l'articolo parla di rete e prezzi all'ingrosso, non di camere: la copertina tiene lo sguardo sull'energia come costo operativo del tuo hotel, coerente con il paragrafo Ricavia che parte da contratti e consumi prima di qualsiasi intervento sulle tariffe"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED; l'effetto del decreto sul costo dell'energia dipende da tipo di contratto e scadenza, le tariffe non si spostano per il decreto; verificata sul testo del decreto 207, commi 3, 3-bis, 3-quinquies e 3-sexies, e sulla memoria ARERA 456/2026/I/com)",
+        "[x] Ogni numero ha fonte (58,9 euro/MWh e 18 mesi dal decreto; PUN 230,8 contro 115,9, gas 88,4 contro 38,5, stoccaggi 89% contro 94% dal bollettino ARERA del 10 novembre; mediane 112-116 euro e 903-912 alberghi su 990 dall'Osservatorio, commit 88e324d; nessuna stima Ricavia)",
+        "[x] Fonti citate con link, nessuna copia (tolta la frase FIPE sul 2028: nella fonte si riferisce agli aiuti della legge di bilancio 2027, non al decreto 207; testo del decreto da riproduzione FiscoeTasse, coerente con la GU, link da sostituire a cura dell'editore)",
+        "[x] Ruolo di Ricavia in 1 paragrafo, utile e non pubblicitario (riscritto: tolto il confronto senza fonte con gli interventi sulle tariffe; pratiche 4.1 voci 11 e 13, diverse dal 24 novembre e con parole diverse dal 3 novembre)",
+        "[x] Regole di brand e di copy (corretti 'copre' e 'coprire', verbi colloquiali; nessun punto finale; sigle con glossa; lettore con il tu)",
+        "[x] Tono coerente con la matrice (normativa: serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; l'articolo vicino è del 3 novembre, 26 giorni fa, con fatto e tesi diversi: qui il corrispettivo del decreto sui contratti indicizzati)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali 9 ter (nessun livello di prezzo, ADR '=' e nessun invito ad allinearsi; scelta del contratto rimandata al consulente; citazioni brevi e attribuite)",
+        "[x] Da 700 a 1.100 parole, struttura completa (1.060 parole con il conteggio di tools/journal.py; 5 h3, apertura, impatto, azioni, In breve, paragrafo Ricavia)"
+      ],
+      "correzioni": [
+        "Apertura, terza frase: 'nel budget di gennaio e febbraio' diventa 'nel budget di gennaio-marzo', coerente con sottotitolo, description, indicatori e azioni (segnalazione di revenue manager, SEO director e virality director)",
+        "h3 'Il punto di partenza: l'elettricità di ottobre costa il doppio del 2025' diventa 'Ottobre: l'elettricità all'ingrosso costa circa il doppio del 2025': il dato è il PUN all'ingrosso, non la bolletta, e il rapporto è 1,99 (segnalazione di SEO director e virality director)",
+        "Tolta la frase 'Secondo FIPE, la federazione dei pubblici esercizi, una parte rilevante degli interventi avrà effetto solo dal 2028': nella pagina FIPE del 17 novembre la frase riguarda i sostegni degli articoli 82 e 83 del disegno di legge di bilancio 2027, non il decreto 207, e nel paragrafo sul decreto faceva credere una cosa che la fonte non dice. Tolta la fonte FIPE da 'fonti'",
+        "Sezione su ottobre: 'In queste notti riscaldamento e spazi comuni consumano anche con poche camere vendute' diventa 'Nelle notti con poche camere vendute, riscaldamento e spazi comuni consumano comunque': il dato dei più di 900 alberghi prenotabili, letto a più di 40 giorni dall'arrivo, non dice che quelle notti avranno poche camere vendute (segnalazione del revenue manager, lezione del 26/11)",
+        "Voce GOP: 'un contratto in rinnovo parte dai prezzi all'ingrosso di ottobre' diventa 'parte dai prezzi all'ingrosso del momento, a ottobre circa il doppio del 2025', coerente con il corpo (il prezzo del rinnovo dipende dal mercato di quelle settimane)",
+        "'Il decreto lo copre' diventa 'Il decreto lo finanzia' e 'contribuiranno anche a coprire' diventa 'contribuiranno anche a pagare': verbo vietato da CLAUDE.md",
+        "Paragrafo Ricavia riscritto e fuso dalle frasi dei 5 agenti: tolto il confronto senza fonte 'la scadenza di un contratto può valere più di qualsiasi intervento sulle tariffe' e le formule già usate il 3 novembre ('Il punto di partenza è il conto economico degli ultimi dodici mesi, come spiega la pagina sulla consulenza'); pratiche 4.1 voci 11 e 13, collegamento di chiusura /consulenza/",
+        "Corpo da 1.100 a 1.060 parole (conteggio di tools/journal.py); verifica del markup con verifica_corpo superata"
+      ],
+      "segnalazioni": [
+        "Per l'editore: la Gazzetta Ufficiale oggi si apre (https://www.gazzettaufficiale.it/eli/id/2026/11/13/26G00227/sg, GU n. 265 del 13-11-2026, codice 26G00227): sostituire nel corpo e in 'fonti' il link alla riproduzione FiscoeTasse, dopo aver controllato che il testo della GU coincida (art. 1, lett. b, commi 3, 3-bis, 3-quinquies, 3-sexies; lett. c)",
+        "Per l'editore: entro il 30 novembre ARERA deve adottare il provvedimento sugli oneri del gas (art. 9, comma 3) e annuncia 'a breve' quello sul rimborso ai termoelettrici. Se uno dei due esce prima del merge, rileggere la sezione sul decreto, le voci degli indicatori e l'azione 3 (regole comuni 9 bis)",
+        "Per l'editore: il decreto è in conversione al Senato (AS 2095) fino al 12 gennaio 2027; se cambiano i commi 3-bis, 3-quinquies o 3-sexies prima del merge (ARERA chiede di togliere o limitare il tetto di 15 euro/MWh), rileggere titolo, frase citabile e sezione 'fisso o indicizzato'",
+        "Per l'editore: il bollettino ARERA n. 251 porta la data del 10 novembre ma ha colonne con date successive (11/11 e weekend 14-15/11); i valori usati (ottobre 2026, media 2025, stoccaggi all'8/11) sono coerenti con la tabella, ma conviene ricontrollarli sul GME prima della pull request",
+        "Per Ricavia (non bloccante): il comma 2 del decreto prevede dal 1° gennaio 2027 un altro rimborso alle centrali a gas, coperto con componenti su tutti i prelievi di elettricità, quindi anche sui contratti a prezzo fisso, con importo non indicato. Non l'ho aggiunto perché è un fatto nuovo: il testo dice solo che con il prezzo fisso 'il prezzo dell'energia' e 'la componente energia' non cambiano, cosa vera, e il budget senza risparmio dell'azione 3 resta prudente. La persona che legge in anteprima valuti se chiedere un aggiornamento",
+        "Mix della giornata: una sola bozza, nazionale con aggancio a Roma tramite l'Osservatorio, che guarda avanti (gennaio-marzo 2027). Nessuna sostituzione dalla riserva: i candidati 2-6 non hanno fonte primaria o sono fotocopie di temi recenti, come spiega il giornalista"
+      ],
+      "ruolo_ricavia": "Il decreto non agisce allo stesso modo su ogni contratto: Ricavia rivede contratti e consumi di luce e gas, fornitura per fornitura, e inserisce tipo di prezzo e scadenza nel piano di una pagina ordinato per impatto sull'utile, prima di qualsiasi decisione sulle tariffe"
+    }
+  ],
+  "slug": "decreto-bollette-energia-hotel",
+  "title_seo": "Decreto energia e hotel: il contratto decide · Ricavia",
+  "description": "Decreto-legge 207 sull'energia: l'effetto sulle bollette del tuo hotel dipende dal contratto, fisso o indicizzato. Come preparare il budget di gennaio-marzo",
+  "keyword": {
+    "principale": "decreto energia hotel",
+    "secondarie": [
+      "decreto bollette",
+      "decreto-legge 207 2026",
+      "contratto luce indicizzato",
+      "budget energia hotel"
+    ]
+  },
+  "related_intro": "Per preparare costi e margine del primo trimestre, approfondisci",
+  "related": [
+    {
+      "label": "GOP e GOPPAR di un hotel",
+      "url": "/indicatori/"
+    },
+    {
+      "label": "la bassa stagione di Roma, data per data",
+      "url": "/journal/bassa-stagione-hotel-roma-tariffe/"
+    }
+  ],
+  "sottotitolo": "Il decreto-legge 207 punta ad abbassare il prezzo all'ingrosso dell'elettricità, ma non dice di quanto scenderanno le bollette. Cosa cambia per il tuo hotel con un contratto fisso o indicizzato e come preparare il budget dell'energia di gennaio-marzo 2027",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Normativa (riga ammessa: serio o provocatorio): il corpo ha un registro di servizio, l'effetto netto sulla bolletta oggi non è misurato e il tema tocca contratti e consigli da rimandare al consulente; un tono provocatorio prometterebbe un costo o un risparmio che l'articolo non quantifica"
+  },
+  "alternative_titolo": [
+    "Decreto energia 207: il contratto del tuo hotel è a prezzo fisso o indicizzato?",
+    "Fisso o indicizzato: il decreto energia agisce in due modi sul contratto del tuo hotel",
+    "Elettricità all'ingrosso al doppio del 2025 per ARERA: il decreto 207 e il tuo hotel"
+  ],
+  "immagine": {
+    "fonte": "stock",
+    "stock": {
+      "id": 5389000,
+      "titolo": "High voltage electric pole, high voltage power pole on blue sky",
+      "anteprima": "https://img.magnific.com/free-photo/high-voltage-electric-pole-high-voltage-power-pole-blue-sky_1150-15416.jpg"
+    },
+    "prompt": null,
+    "scheda": "Soggetto: un traliccio dell'alta tensione scuro, con i cavi tesi che attraversano il cielo in diagonale e un secondo traliccio più piccolo in lontananza; nessuna persona, nessuna scritta, nessun marchio\nInquadratura: dal basso, traliccio a destra del centro, ampio cielo libero a sinistra e in alto come spazio negativo; la cima del traliccio resta nella fascia centrale, sicura per il ritaglio 16:9 e per il social 1200x630\nLuce: diurna e naturale, cielo azzurro con nuvole bianche basse\nPalette: azzurri e blu in tono con il gradiente del brand, bianco delle nuvole, nero del metallo; nessun rosso né arancio\nAtmosfera: seria e sobria; racconta la rete elettrica e il prezzo all'ingrosso dell'elettricità di cui parla il decreto, senza allarmismo e senza cliché da stock",
+    "libreria": "assets/img/bb5d2ac53b.webp",
+    "alt_libreria": "Il Colosseo e il centro di Roma visti dall'alto, con l'Arco di Costantino in primo piano e i colli in lontananza sotto un cielo azzurro",
+    "testo_sovrapposto": null
+  },
+  "alt": "Un traliccio dell'alta tensione con i cavi elettrici tesi contro un cielo azzurro con nuvole bianche",
+  "data": "2026-11-29",
+  "autore": "Tito · Redazione Ricavia"
+}
