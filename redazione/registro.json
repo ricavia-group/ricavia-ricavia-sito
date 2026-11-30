@@ -418,5 +418,17 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-11-30",
+    "slug": "voucher-fiere-hotel-lazio",
+    "tema": "voucher-internazionalizzazione-lazio-fiere-b2b-2027",
+    "keyword": "voucher fiere Lazio hotel",
+    "categoria": "regole",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
