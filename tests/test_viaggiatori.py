@@ -44,7 +44,7 @@ class TestViaggiatori(unittest.TestCase):
         if not node:
             self.skipTest('node non installato')
         js = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'assets', 'js', '17-viaggiatori.js')
-        prova = ("var V=require(%s),u='https://www.booking.com/hotel/it/x.it.html?a=1&b=2';"
+        prova = ("var V=require(%s),u='https://www.booking.com/hotel/it/x.it.html?a=1&b=2';V.CJ.aid='';"
                  "console.log(V.link(u));V.CJ.aid='123';console.log(V.link(u))") % json.dumps(js)
         r = subprocess.run([node, '-e', prova], capture_output=True, text=True, encoding='utf-8')
         diretto, cj = r.stdout.split()

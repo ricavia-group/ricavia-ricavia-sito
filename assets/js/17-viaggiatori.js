@@ -3,7 +3,7 @@
 (function(){
   /* Link affiliati CJ: con AID vuoto il tasto porta diretto a Booking.com; inserito l'AID dell'annuncio Booking
      (dal pannello CJ), tutti i tasti diventano link di affiliazione */
-  var CJ={pid:'101939065',aid:''};
+  var CJ={pid:'101939065',aid:'15734767'};
   function link(u){return CJ.aid?'https://www.dpbolvw.net/click-'+CJ.pid+'-'+CJ.aid+'?url='+encodeURIComponent(u):u}
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function dist(m){return m<1000?m+' m':(m/1000).toFixed(1).replace('.',',')+' km'}
