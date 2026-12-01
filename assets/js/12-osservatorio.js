@@ -303,10 +303,11 @@ function zpDisegna(){if(!ZT||!ZP)return;var m=ZP.m,k=ZP.k,dt=m.date.filter(funct
   var tt=ZT.querySelector('.o3-tutte');tt.hidden=L.length<=10||ZP.tutte;tt.textContent='Mostra tutte le '+L.length+' zone';
   /* la riga Tu: la sua zona per la data scelta, e il suo prezzo del sabato letto nella scheda contro la sua zona nello stesso sabato */
   var tus=$('.o3-tus[data-b="prezzi"]');if(!tus)return;tus.innerHTML='';if(!ME)return;
-  var t=mia?'La tua zona, <b>'+esc(mia.nome)+'</b>: '+(zpv(mia,k)!=null?'<b>'+eu(zpv(mia,k))+'</b> '+esc(dt.data?gg(dt.data,1):dt.etichetta.toLowerCase())+', '+rispetto(zpv(mia,k),r)+' rispetto a Roma':'prezzo non letto per questa data')+'. '
+  var sz=ME.s&&ME.s.zona_sito,t=mia?(sz&&norm(sz)!==norm(mia.nome)?(m.schede?'La tua zona, <b>'+esc(mia.nome)+'</b>, fa parte di '+esc(sz):'La zona di Booking associata alla tua, '+esc(sz)+', è <b>'+esc(mia.nome)+'</b>'):'La tua zona, <b>'+esc(mia.nome)+'</b>')+': '+(zpv(mia,k)!=null?'<b>'+eu(zpv(mia,k))+'</b> '+esc(dt.data?gg(dt.data,1):dt.etichetta.toLowerCase())+', '+rispetto(zpv(mia,k),r)+' rispetto a Roma':'prezzo non letto per questa data')+'. '
       :'La tua zona non è in questa tabella: il confronto è con Roma. ',ZS=zpOk(D.zs),zs=ZS&&zonaDi(ZS.zone),b1=mio('sabato'),ref=zs?zpv(zs,'sabato'):ZS&&ZS.roma.sabato;
-  if(b1!=null&&ref){var df=Math.round(b1-ref);t+='Il tuo prezzo di '+gg(D.date.sabato,1)+' è <b>'+eu(b1)+'</b>'+(df?', '+eu(Math.abs(df))+' '+(df>0?'in più':'in meno')+' rispetto '+(zs?'alla tua zona':'a Roma')+' ('+eu(ref)+')':', lo stesso '+(zs?'della tua zona':'di Roma'))}
-  else t+=ME.s?maiu(gg(D.date.sabato,1))+': '+esc(perche('sabato')):'Non leggiamo ancora i prezzi del tuo hotel / affittacamere: confrontali con la riga della tua zona';
+  if(b1!=null&&ref&&stessa('sabato',ZS.date[0].data)){var df=Math.round(b1-ref);t+='Il tuo prezzo di '+gg(mdt('sabato'),1)+' è <b>'+eu(b1)+'</b>'+(df?', '+eu(Math.abs(df))+' '+(df>0?'in più':'in meno')+' rispetto '+(zs?'alla zona '+esc(zs.nome):'a Roma')+' ('+eu(ref)+')':', lo stesso '+(zs?'della zona '+esc(zs.nome):'di Roma'))}
+  else if(b1!=null)t+='Il tuo prezzo di '+gg(mdt('sabato'),1)+' è <b>'+eu(b1)+'</b>';
+  else t+=pzM('sabato')?maiu(gg(mdt('sabato'),1))+': '+esc(perche('sabato')):'Non leggiamo ancora i prezzi del tuo hotel / affittacamere: confrontali con la riga della tua zona';
   tus.innerHTML=tu(t)}
 if(ZT){var m0=zpOk(D.zd)||zpOk(D.zs);if(m0){zpModello(m0);var zq=ZT.querySelector('.o3-zq');zq.hidden=false;
   [].forEach.call(ZT.querySelectorAll('thead th'),function(t,i){var s=i?'prezzo':'nome';t.innerHTML='<button type="button" data-s="'+s+'">'+t.textContent+'</button>'});
@@ -365,6 +366,9 @@ if(CM){vis(CM,function(){clDati().catch(function(){})},0);
 
 /* ---------- il tuo hotel / affittacamere ---------- */
 function pzM(k){return ME&&ME.s?pz(ME.s,k):null}
+/* 1/12: il prezzo dell'hotel vale per la data letta nella sua scheda; con zona e Roma si confronta solo la stessa notte */
+function mdt(k){var p=pzM(k);return p&&p.arrivo||D.date[k]}
+function stessa(k,iso){var p=pzM(k);return !p||!p.arrivo||p.arrivo===iso}
 function mio(k){var p=pzM(k);return p&&p.prezzo!=null?p.prezzo:null}
 function perche(k){var p=pzM(k);if(!p)return 'prezzo non letto';return MOT[p.motivo]||'prezzo non letto su Booking'}
 function zonaMia(){return ME&&ME.zi>-1?D.zone[ME.zi]:null}
@@ -387,7 +391,7 @@ function primo(s,zm){var bk=s.booking||{},st=s.set||{},r=[],p=[pzM('sabato'),pzM
   if(bk.voto!=null)r.push(['Voto su Booking','<b>'+d1(bk.voto)+'</b>'+(bk.recensioni?' · '+num(bk.recensioni)+' recensioni':'')]);
   if(s.confronto&&s.posizione&&s.su)r.push(['Tra i tuoi vicini','<b>'+s.posizione+'º su '+s.su+'</b> per voto'+(st.quanti?': tu e i '+num(st.quanti)+' '+PA(s).simili+' simili più vicini'+(st.piu_lontano_m?', entro '+num(st.piu_lontano_m)+' m':''):'')]);
   if(p)r.push([maiu(gg(p.arrivo,1)),'Tu <b>'+eu(p.prezzo)+'</b><br>Gli '+PA(s).simili+' simili più vicini <b>'+eu(p.mediano)+'</b>']);
-  else{var k=['sabato','martedi'].filter(function(k){return mio(k)!=null&&zm&&zm[k]!=null})[0];if(k)r.push([maiu(gg(D.date[k],1)),'Tu <b>'+eu(mio(k))+'</b><br>La tua zona <b>'+eu(zm[k])+'</b>'])}
+  else{var k=['sabato','martedi'].filter(function(k){return mio(k)!=null&&zm&&zm[k]!=null&&stessa(k,D.date[k])})[0];if(k)r.push([maiu(gg(mdt(k),1)),'Tu <b>'+eu(mio(k))+'</b><br>La tua zona <b>'+eu(zm[k])+'</b>'])}
   return '<h2 class="o3-nm">'+esc(ME.nome)+'</h2><p class="o3-chi">'+esc([s.indirizzo,s.zona_sito||s.zona||'Roma',s.stelle?s.stelle+(s.stelle===1?' stella':' stelle'):'',s.camere?s.camere+' camere':''].filter(Boolean).join(' · '))+'</p>'+
     (r.length?'<dl class="o3-pr">'+r.map(function(x){return '<div><dt>'+esc(x[0])+'</dt><dd>'+x[1]+'</dd></div>'}).join('')+'</dl>':'')+
     '<div class="o3-az"><button class="o3-btn" type="button" data-o2-hotel="'+esc(ME.nome)+'" data-o2-msg="Vorrei prenotare la call conoscitiva per '+esc(ME.nome)+'"><span>Prenota la call conoscitiva</span></button><button class="o3-lnk" type="button" data-o3="togli">Cambia hotel / affittacamere</button></div>'+
@@ -400,15 +404,15 @@ function chatSu(on){var c=document.getElementById('o2Chat'),io=$('#o2Io'),a=$('#
   pg.classList.toggle('o2-mailc',!!CASA);if(a)a.setAttribute('href',CASA?'#o2Chat':'#o2-hotel')}
 function spersonalizza(fuoco){ME=null;MAIL=false;chatSu(false);pulisci();try{var u=new URL(location.href);u.searchParams.delete('hotel');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}catch(_){}
   if(fuoco&&f){f.q.value='';f.q.focus()}}
-function tuOggi(){var dt=D.date,s=ME.s;
-  put('notte',tu(s&&(s.prezzi||[]).length?'Del tuo hotel / affittacamere leggiamo tre date: '+gg(dt.martedi,1)+', '+gg(dt.sabato,1)+' e Capodanno. I tuoi prezzi sono nel blocco qui sotto':(AF(s)?'I prezzi del tuo hotel / affittacamere non sono ancora letti: nel blocco qui sotto trovi gli alberghi della tua zona':'I prezzi del tuo hotel / affittacamere non sono ancora letti: nel blocco qui sotto trovi la tua zona')));
+function tuOggi(){var s=ME.s,lp=(s&&s.prezzi||[]).map(function(p){return (p.etichetta==='evento'?'Capodanno':gg(p.arrivo,1))+': '+(p.prezzo!=null?'<b>'+eu(p.prezzo)+'</b>':esc(MOT[p.motivo]||'prezzo non letto su Booking'))});
+  put('notte',tu(lp.length?'Le date che leggiamo del tuo hotel / affittacamere. '+maiu(lp.join(' · ')):(AF(s)?'I prezzi del tuo hotel / affittacamere non sono ancora letti: nel blocco qui sotto trovi gli alberghi della tua zona':'I prezzi del tuo hotel / affittacamere non sono ancora letti: nel blocco qui sotto trovi la tua zona')));
   put('notti',tu('Controlla il tuo prezzo per queste notti: sono le date in cui Roma vende a una tariffa più alta'))}
 function disegnaTu(){pulisci();if(!ME)return;
-  var s=ME.s,hh=ME.h,R=D.roma,Z=zonaMia(),zm=Z&&Z.mercato,zf=Z&&Z.offerta,dt=D.date,gm=gg(dt.martedi,1),gs=gg(dt.sabato,1),cz=classZona(Z),letti=!!(s&&(s.prezzi||[]).length),n=s&&(s.set||{}).quanti||'';
+  var s=ME.s,hh=ME.h,R=D.roma,Z=zonaMia(),zm=Z&&Z.mercato,zf=Z&&Z.offerta,gm=gg(mdt('martedi'),1),gs=gg(mdt('sabato'),1),cz=classZona(Z),letti=!!(s&&(s.prezzi||[]).length),n=s&&(s.set||{}).quanti||'';
   /* la scheda sotto la ricerca */
   var x='<div><p class="o2-tag">'+PA(s).Tuo+'</p>';
   if(s&&(MAIL||AF(s)))x+=primo(s,zm);
-  else if(s){var box=function(lbl,k){var v=mio(k);return '<div><small>'+esc(maiu(lbl))+'</small><b'+(v==null?' class="t"':'')+'>'+(v==null?esc(perche(k)):eu(v))+'</b><small>'+(zm&&zm[k]!=null?'la tua zona '+eu(zm[k]):'Roma '+eu(R[k]))+'</small></div>'};
+  else if(s){var box=function(lbl,k){var v=mio(k);return '<div><small>'+esc(maiu(lbl))+'</small><b'+(v==null?' class="t"':'')+'>'+(v==null?esc(perche(k)):eu(v))+'</b><small>'+(stessa(k,D.date[k])?(zm&&zm[k]!=null?'la tua zona '+eu(zm[k]):'Roma '+eu(R[k])):pzM(k).mediano!=null?'gli '+PA(s).simili+' simili più vicini '+eu(pzM(k).mediano):'')+'</small></div>'};
     x+='<h2>'+esc(ME.nome)+': ogni blocco qui sotto ora ha i tuoi numeri</h2><p class="o3-chi">'+esc([s.indirizzo,s.zona_sito||s.zona||'Roma',s.stelle?s.stelle+' stelle':'',s.camere?s.camere+' camere':''].filter(Boolean).join(' · '))+'</p>'+
       '<div class="o3-tre">'+box(gm,'martedi')+box(gs,'sabato')+'<div><small>Hotel Score</small><b'+(s.hotel_score==null?' class="t"':'')+'>'+(s.hotel_score==null?'non ancora calcolato':d1(s.hotel_score))+'</b><small>'+
       (cz?cz.pos+'º su '+cz.su+' nella tua zona':s.hotel_score==null?'servono più dati letti su Booking':'voto da 0 a 10')+'</small></div></div>';
