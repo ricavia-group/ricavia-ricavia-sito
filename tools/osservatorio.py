@@ -263,7 +263,8 @@ def sabato(d):
     if not s["contati"]:
         return ""
     q, z = cento([s["alzano"], s["uguale"], s["abbassano"]]), dieci([s["alzano"], s["uguale"], s["abbassano"]])
-    gm, gs = data(d["date"]["martedi"], True), data(d["date"]["sabato"], True)
+    ds = d.get("date_schede") or d["date"]
+    gm, gs = data(ds["martedi"], True), data(ds["sabato"], True)
     nomi = [("a", "alzano il prezzo"), ("b", "uguale al martedì"), ("c", "lo abbassano")]
     barra = (f'<div class="o3-sb" data-q="{q[0]},{q[1]},{q[2]}"><div class="o3-sbp" aria-hidden="true">'
              + "".join(f'<span style="--w:{q[i]}%">{q[i]}%</span>' for i in range(3))
@@ -318,7 +319,8 @@ def classifiche(d):
     righe = d.get("righe") or []
     if not righe:
         return ""
-    gm, gs = data(d["date"]["martedi"], True), data(d["date"]["sabato"], True)
+    ds = d.get("date_schede") or d["date"]
+    gm, gs = data(ds["martedi"], True), data(ds["sabato"], True)
     nz = collections.Counter(r[2] for r in righe if r[2])
     tabs = "".join(f'<button type="button" data-t="{k}" aria-pressed="{"true" if k == "hs" else "false"}">{t}</button>' for k, t in CLASSIFICHE)
     stelle = "".join(f'<button type="button" data-st="{k}" aria-pressed="{"true" if not k else "false"}">{t}</button>'
@@ -775,15 +777,25 @@ def pagina(d):
             + f'<script type="application/json" id="o2Dati">{js}</script>')
 
 
+def date_schede(cartella):
+    """La data più letta di ogni etichetta nelle schede: può essere diversa da quella dei numeri d'insieme (d["date"]), letti in un altro giro"""
+    date = collections.defaultdict(collections.Counter)
+    for x in sorted(os.listdir(cartella)) if os.path.isdir(cartella) else []:
+        with open(os.path.join(cartella, x), encoding="utf-8") as f:
+            for q in json.load(f).get("prezzi") or []:
+                date[q.get("etichetta")][q.get("arrivo")] += 1
+    return {e: c.most_common(1)[0][0] for e, c in date.items()}
+
+
 def schede_dati(cartella):
     """Dalle schede degli alberghi letti: chi alza, tiene o abbassa il prezzo il sabato (blocco c),
     la zona dell'Osservatorio di ogni rione (per dare una zona agli hotel non letti; vince la più frequente)
     e le righe delle classifiche (classifiche.json, una riga per albergo: la pagina non scarica 616 schede)"""
-    n, rz, righe = [0, 0, 0], collections.defaultdict(collections.Counter), []
+    n, rz, righe, dt = [0, 0, 0], collections.defaultdict(collections.Counter), [], date_schede(cartella)
     for x in sorted(os.listdir(cartella)) if os.path.isdir(cartella) else []:
         with open(os.path.join(cartella, x), encoding="utf-8") as f:
             s = json.load(f)
-        p = {q.get("etichetta"): q.get("prezzo") for q in s.get("prezzi") or []}
+        p = {q.get("etichetta"): q.get("prezzo") for q in s.get("prezzi") or [] if q.get("arrivo") == dt[q.get("etichetta")]}  # una notte sola per etichetta
         a, b = p.get("martedi"), p.get("sabato")
         if a is not None and b is not None:
             n[0 if b > a else 1 if b == a else 2] += 1
@@ -837,7 +849,8 @@ def main():
         with open(ind, encoding="utf-8") as f:
             d["indicatori"] = json.load(f)
     d["sabato100"], d["rioni"], d["righe"] = schede_dati(os.path.join(DATI, "schede"))
-    d["zs"] = zp_schede(d["righe"], d["date"]["sabato"], d["aggiornato"])
+    d["date_schede"] = {**d["date"], **date_schede(os.path.join(DATI, "schede"))}
+    d["zs"] = zp_schede(d["righe"], d["date_schede"]["sabato"], d["aggiornato"])
     with open(os.path.join(DATI, "hotel.json"), encoding="utf-8") as f:
         d["vz"] = vie_zone(d["rioni"], json.load(f), vie)
     with open(os.path.join(DATI, "classifiche.json"), "w", encoding="utf-8", newline="") as f:

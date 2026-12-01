@@ -187,6 +187,23 @@ class TestClassifiche(unittest.TestCase):
         self.assertEqual(sab, {'alzano': 1, 'uguale': 0, 'abbassano': 0, 'contati': 1})
         self.assertEqual(rioni, {'Monti': 'Monti'})
 
+    def test_una_notte_sola_per_etichetta(self):
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as cart:
+            for i, (sab, p) in enumerate([('2026-12-19', 130), ('2026-12-19', 140), ('2026-12-26', 400)]):
+                with open(os.path.join(cart, f'{i}.json'), 'w', encoding='utf-8') as f:
+                    json.dump({'id_comune': str(i), 'zona': 'Monti', 'zona_sito': 'Monti', 'prezzi': [
+                        {'etichetta': 'martedi', 'arrivo': '2026-12-22', 'prezzo': 100}, {'etichetta': 'sabato', 'arrivo': sab, 'prezzo': p}]}, f)
+            self.assertEqual(osservatorio.date_schede(cart), {'martedi': '2026-12-22', 'sabato': '2026-12-19'})
+            sab, _, righe = osservatorio.schede_dati(cart)
+        self.assertEqual([r[8] for r in righe], [130, 140, None])  # il 26/12 non si mescola con il 19/12
+        self.assertEqual(sab['contati'], 2)
+        h = osservatorio.classifiche({'righe': RIGHE, 'date': {'martedi': '2026-12-15', 'sabato': '2026-12-12'}, 'date_schede': {'martedi': '2026-12-22', 'sabato': '2026-12-19'},
+                                      'letture_dal': '2026-11-17', 'aggiornato': '2026-11-21'})
+        self.assertIn('19 dicembre', h)
+        self.assertNotIn('12 dicembre', h)
+
     def test_blocco_top_dieci_e_filtri(self):
         h = osservatorio.classifiche({'righe': RIGHE, 'date': {'martedi': '2026-12-15', 'sabato': '2026-12-12'},
                                       'letture_dal': '2026-11-17', 'aggiornato': '2026-11-21'})
