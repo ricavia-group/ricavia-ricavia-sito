@@ -1,0 +1,171 @@
+{
+  "titolo": "Cinque rotte annuali di Aeroitalia su Fiumicino: più ospiti nelle tue notti feriali?",
+  "tesi": "Aeroitalia apre dal 26 marzo 2027 cinque rotte annuali da Fiumicino (Atene, Barcellona, Madrid e Praga con un volo al giorno, Lione con sei a settimana) e dal 2 luglio undici rotte estive verso le isole greche e le Baleari: per un hotel di Roma contano le rotte annuali, perché aggiungono posti diretti dalle cinque città anche nei giorni feriali e nei mesi deboli e su quelle rotte riducono il rischio di voli brevi più cari per tagli di capacità; ma su Madrid e Barcellona si sommano a voli già esistenti e una parte dei posti serve italiani in partenza e transiti, quindi l'annuncio non è domanda e l'effetto sull'occupazione è basso: il tuo hotel lo misura nel pick-up per provenienza, separando notti feriali e weekend dal 26 marzo alla stessa distanza dall'arrivo, cura lingue e canali per questi mercati e non cambia le tariffe prima di vedere le prenotazioni, che per i voli brevi arrivano a ridosso dei soggiorni",
+  "tema": "aeroitalia-rotte-annuali-fiumicino-2027",
+  "categoria": "trasporti",
+  "fonti": [
+    {
+      "titolo": "Aeroitalia lancia 16 nuove rotte da Roma Fiumicino: da Santorini a Barcellona, tutte le mete e quando partono i voli",
+      "editore": "AGI",
+      "url": "https://www.agi.it/economia/news/2026-12-02/quali-sono-nuove-rotte-aeroitalia-roma-fiumicino-40274845/",
+      "data": "2026-12-03"
+    },
+    {
+      "titolo": "Aeroitalia annuncia 16 nuove rotte europee da Fiumicino dalla primavera 2027",
+      "editore": "TTG Italia",
+      "url": "https://www.ttgitalia.com/compagnie-aeree/aeroitalia-annuncia-16-nuove-rotte-europee-da-fiumicino-dalla-primavera-2027-IB27048761",
+      "data": "2026-12-03"
+    },
+    {
+      "titolo": "Aeroitalia: 16 nuove destinazioni da Roma Fiumicino nel 2027",
+      "editore": "Trasporti-Italia",
+      "url": "https://www.trasporti-italia.com/aereo/aeroitalia-16-nuove-destinazioni-da-roma-fiumicino-nel-2027/1589889/",
+      "data": "2026-12-03"
+    },
+    {
+      "titolo": "Jet fuel, eppure a novembre le quotazioni scendono",
+      "editore": "L'Agenzia di Viaggi Magazine",
+      "url": "https://www.lagenziadiviaggimag.it/jet-fuel-eppure-a-novembre-le-quotazioni-scendono/",
+      "data": "2026-12-03"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Candidato 2 della lista, forza 3: notizia del 2 dicembre, legata a Roma, guarda avanti (rotte dal 26 marzo 2027, tutto l'anno); fatto nuovo sulle rotte verso Roma rispetto all'articolo del 21/11 sui voli brevi più cari (capacità in più invece di tagli)",
+      "correzioni": [],
+      "segnalazioni": [
+        "Fonte primaria non raggiungibile: aeroitalia.com risponde 403. Rotte, date e frequenze vengono da AGI e TTG Italia (più Trasporti-Italia e Metro), concordi, attribuite nel testo come chiede la sezione 4 delle regole comuni. Da ricontrollare sul sito della compagnia prima del merge",
+        "Vicinanza con l'articolo del 21/11 (voli brevi più cari) e con quello del 28/11 (Velázquez, pick-up per mercato Spagna): la tesi qui è diversa (capacità annuale, notti feriali e mesi deboli, non i weekend di primavera), ma l'azione 1 usa ancora il pick-up per provenienza. Il SEO director e il capo redattore valutino la sovrapposizione",
+        "Nessun dato con fonte sul peso di Spagna, Grecia, Repubblica Ceca e Francia negli arrivi di Roma: il testo non cita quote né stime; intensità basse. Non uso la Pasqua del 28 marzo per non introdurre una data senza fonte collegata",
+        "Il dato del carburante (−15,75% su ottobre, +68,52% su un anno) viene da una sola testata che riprende il Centro Studi di FTO su dati IATA: è contorno, attribuito; non ho aperto il monitor IATA",
+        "La frase su Ryanair (rincari legati a carburante e tagli di capacità dei concorrenti) riprende l'articolo pubblicato il 21/11 e il suo comunicato, che oggi non ho riaperto",
+        "ADR con «=»: scelta motivata (più posti su cinque rotte non cambiano il livello delle tariffe di Roma); il revenue manager può preferire «?»",
+        "Antitrust: nessun livello di prezzo; l'azione 3 chiede di decidere le tariffe sui dati del singolo hotel",
+        "Paragrafo Ricavia: pratiche 4.1 numero 8 (traffico aereo e rotte come segnale anticipato, nell'Osservatorio) e 2 (pick-up e occupazione a 90 giorni ogni settimana); la 2 è stata usata il 28/11, il capo redattore può tenere solo la 8. Collegamento di chiusura a /revenue-management/",
+        "Collegamenti interni nel corpo: due (articolo del 21/11 e articolo storico sui voli)"
+      ],
+      "ruolo_ricavia": "Ricavia segue le nuove rotte su Fiumicino come segnale anticipato della domanda e, dal mese prima della partenza, legge ogni settimana il pick-up per provenienza: se le prenotazioni dalle cinque città arrivano anche nelle notti feriali, la strategia tariffaria cambia su quelle notti e non su tutto il periodo"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "La tesi regge: capacità annuale in più verso Roma da cinque città, effetto basso e da misurare nelle notti feriali, nessun cambio di tariffa sull'annuncio; indicatori coerenti tra loro e azioni non dannose, con due correzioni su lead time e rotte già servite",
+      "correzioni": [
+        "Corpo, sezione «Posti in più verso Roma»: aggiunta una frase con fonte (Trasporti-Italia, già nelle fonti) su Madrid e Barcellona già servite da altri vettori. Senza questa frase il meccanismo faceva pensare a un soggiorno feriale prima impossibile, mentre su quelle rotte la novità è capacità e concorrenza sul prezzo del volo",
+        "Impatto, pick-up: da «da subito» a «soprattutto nelle settimane prima di ogni soggiorno». Lo stesso articolo (e la guida ai voli) dice che gli ospiti dei voli brevi decidono più tardi: le prenotazioni collegate a dicembre e gennaio sono poche",
+        "Impatto, occupazione: precisato che su Madrid e Barcellona i posti si sommano a voli già esistenti",
+        "Cosa fare adesso, azione 1: confronto con il 2026 alla stessa distanza dall'arrivo e settimane di Pasqua tenute a parte (Pasqua in date diverse nei due anni), senza aggiungere date",
+        "Cosa fare adesso, azione 3: la revisione non è più fissata a febbraio, dove il pick-up delle notti di aprile e maggio da voli brevi è ancora troppo scarso, ma dopo le prime settimane di voli",
+        "Tesi aggiornata con rotte già servite, effetto basso e lead time breve"
+      ],
+      "segnalazioni": [
+        "Fatti ricontrollati oggi su AGI, TTG Italia e Trasporti-Italia (concordi su date, frequenze, 34 frequenze settimanali annuali, transiti); aeroitalia.com risponde ancora 403: la fonte primaria manca, decide il capo redattore",
+        "Sovrapposizione con il 21/11 (pick-up di primavera per provenienza) e con il 28/11 (pick-up per Spagna, notti feriali, lingua spagnola): l'azione 1 e l'azione 2 sono vicine a quelle già uscite. La differenza è nella tesi (capacità annuale, notti feriali tutto l'anno). Non ho trovato una terza azione più nuova che non sia debole; valuti il capo redattore",
+        "Paragrafo Ricavia: la chiusura «È uno dei controlli del servizio di revenue management» è identica a quella del 27/11 e del 28/11, e «la strategia tariffaria cambia su quelle notti e non su tutto il periodo» (ruolo_ricavia del giornalista) riprende il 28/11; inoltre «per provenienza» non è nella pratica 4.1 numero 2 (pick-up e occupazione a 90 giorni). Conviene restare sulla pratica 8 con parole nuove",
+        "Il dato del carburante (FTO su dati IATA, una sola testata) è contorno: non regge la tesi e può essere tolto senza danno al meccanismo",
+        "ADR con «=»: confermo la scelta del giornalista, la direzione è motivata e non è un «non so»"
+      ],
+      "ruolo_ricavia": "Ricavia segue nell'Osservatorio le rotte nuove di Fiumicino insieme ai prezzi della zona e prepara la strategia tariffaria delle notti feriali di primavera senza anticipare una domanda che i voli brevi mostrano solo a ridosso dei soggiorni"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Non è duplicato: il fatto (posti diretti in più verso Roma da cinque città, tutto l'anno) cambia la domanda di Roma e la tesi (capacità annuale e notti feriali) è diversa da quella del 21/11 (voli brevi più cari) e del 28/11 (mostra e mercati culturali); campi SEO completi e nei limiti",
+      "correzioni": [
+        "Apertura, prima frase: aggiunto «nuove» («sedici nuove rotte internazionali da Fiumicino») per avere nella stessa frase la keyword principale; nessun fatto, numero o fonte cambiati",
+        "Primo h3: da «Le sedici rotte annunciate il 2 dicembre» a «Le sedici nuove rotte di Aeroitalia da Fiumicino», per avere la keyword principale in un h3; la data del 2 dicembre resta nella prima frase della sezione",
+        "Compilati slug, categoria, title_seo (60 caratteri), description (150 caratteri), related_intro, related e keyword; lunghezze verificate con un conteggio reale"
+      ],
+      "segnalazioni": [
+        "Confronto con il registro: il 07/11 «rotte Fiumicino hotel Roma» (Delta, Nord America, fuori dai 14 giorni) ha la keyword più vicina, per questo la principale qui è «nuove rotte Aeroitalia Fiumicino» e lo slug contiene il nome della compagnia. Il 21/11 (voli brevi più cari) ha tesi opposta: tagli di capacità contro capacità in più. Il 28/11 (Velázquez) parla di mercati culturali",
+        "Le azioni 1 e 2 (pick-up per provenienza, lingue e canali) sono vicine a quelle del 21/11 e del 28/11, come già segnalato da giornalista e revenue manager; la tesi è nuova e non metto il veto, ma il capo redattore valuti la sovrapposizione delle azioni (lezione del 23/11 sul pick-up per provenienza)",
+        "Keyword principale senza «hotel»: inserirla nella prima frase dell'apertura avrebbe ripetuto «il tuo hotel a Roma» della frase successiva. L'intento dell'albergatore è nel title_seo, nella description e nelle secondarie",
+        "title_seo a 60 caratteri esatti, al limite consentito: se il virality director o il capo redattore lo ritoccano, va ricontato",
+        "Fonte primaria (aeroitalia.com) ancora in 403: la description usa il 26 marzo 2027 riportato da AGI, TTG Italia e Trasporti-Italia; se la compagnia lo smentisce, la description va aggiornata prima del merge",
+        "Collegamenti interni nel corpo: due naturali (21/11 e guida ai voli) più la chiusura verso /revenue-management/; related su due articoli diversi da quelli del corpo. La chiusura «È uno dei controlli del servizio di revenue management» è identica al 27/11 e al 28/11 (già segnalato dal revenue manager)"
+      ],
+      "ruolo_ricavia": "Il lettore cerca cosa cambiano le nuove rotte per il suo hotel: il passo successivo naturale è la pagina del revenue management, dove la lettura settimanale del pick-up delle notti feriali per le cinque città diventa un controllo concreto, con una frase di chiusura nuova rispetto al 27/11 e al 28/11"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è qualcosa da raccontare: la domanda che l'albergatore si fa davanti a un annuncio di rotte (porterà ospiti nelle notti deboli?) e una risposta onesta (effetto basso, da misurare nel pick-up); titolo di tipo domanda, diverso dalla bozza 1 (conseguenza) e dagli articoli sui voli del 07/11 e del 21/11 (conseguenza)",
+      "correzioni": [
+        "Titolo: da «Aeroitalia apre cinque rotte annuali su Fiumicino: per il tuo hotel contano più delle isole» a «Cinque rotte annuali di Aeroitalia su Fiumicino: più ospiti nelle tue notti feriali?» (84 caratteri). Il taglio sulle notti feriali è quello della tesi e della description; la domanda non promette un aumento che l'articolo dà come basso. Il contrasto con le isole passa tra le alternative",
+        "Sottotitolo scritto: fatto attribuito ad AGI e TTG Italia (la fonte primaria è in 403) e i tre punti dell'articolo",
+        "Mood: serio",
+        "Alternative: contrasto (annuali ed estive), conseguenza (lead time breve), dato con le fonti nominate nel titolo",
+        "Frase citabile: da «Una rotta nuova aggiunge posti sull'aereo. Le camere le riempie solo se gli ospiti di quella città già cercano Roma» a «Una rotta nuova aggiunge posti verso Roma, non per forza ospiti al tuo hotel. Il pick-up mostra la differenza». La versione precedente diceva che le camere si riempiono «solo» con una domanda già esistente, in contrasto con la guida ai voli citata nel corpo (un collegamento diretto fa crescere nei mesi successivi gli ospiti di quel mercato), e chiudeva con un assoluto; la nuova parla al lettore e rimanda alla misura che l'articolo propone"
+      ],
+      "segnalazioni": [
+        "Titolo senza la data del 26 marzo, che viene solo da testate (aeroitalia.com in 403): se la compagnia la cambia, titolo e alternative 1 e 2 restano validi; la terza alternativa e il sottotitolo la contengono e sono da ricontrollare",
+        "Le citazioni recenti usano spesso la costruzione «X, non Y» (17/11, 23/11, 27/11, 28/11): anche questa la usa, in forma attenuata («non per forza»); nei prossimi giorni conviene variare",
+        "Il paragrafo Ricavia chiude con la stessa frase del 27/11 e del 28/11, come già segnalato da revenue manager e SEO director: dal punto di vista del racconto pesa sulla varietà, decide il capo redattore"
+      ],
+      "ruolo_ricavia": "La domanda del titolo trova la risposta nel paragrafo Ricavia: nell'Osservatorio Ricavia legge le nuove rotte di Fiumicino come segnale anticipato, ma decide le tariffe delle notti feriali solo quando le prenotazioni dalle cinque città compaiono nei dati del tuo hotel"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "NO-GO",
+      "motivo": "Tema già trattato",
+      "griglia": [
+        "[ ] Tesi revenue chiara e corretta (revenue manager APPROVED, ma la tesi è «l'annuncio non è domanda, l'effetto è basso, misuralo nel pick-up per provenienza»: è il ragionamento del 21/11 e del 28/11 con un altro fatto)",
+        "[x] Ogni numero ha fonte (rotte, date, frequenze, 34 frequenze settimanali, flotta, passeggeri riletti oggi su AGI, TTG Italia, Trasporti-Italia; carburante da una sola testata, contorno)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta (fonte primaria aeroitalia.com in 403, due testate indipendenti concordi come da sezione 4)",
+        "[ ] Ruolo di Ricavia: non scritto, bozza con NO-GO (la chiusura proposta ripeteva quella del 27/11 e del 28/11)",
+        "[x] Regole di brand e di copy di CLAUDE.md rispettate",
+        "[x] Tono coerente con la matrice del mood (serio)",
+        "[ ] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED senza veto, ma con la segnalazione sulle azioni; le tre azioni sono già uscite il 21/11 e il 28/11)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali 9 ter: nessun livello di prezzo, azioni per il singolo hotel",
+        "[x] 992 parole, struttura completa"
+      ],
+      "correzioni": [],
+      "segnalazioni": [
+        "Fatti riletti oggi su AGI, TTG Italia e Trasporti-Italia: 26 marzo 2027, cinque rotte annuali (Atene, Barcellona, Madrid, Praga un volo al giorno, Lione sei a settimana), undici estive dal 2-4 luglio, 34 frequenze settimanali, flussi di transito nella nota della compagnia: confermati. AGI presenta il piano anche come offerta per chi organizza un weekend nelle capitali europee, cioè per italiani in partenza",
+        "Sovrapposizione delle azioni, verificata sugli articoli pubblicati: azione 1 (pick-up da Spagna e dagli altri mercati, notti feriali separate, stessa distanza dall'arrivo, Pasqua tenuta a parte) ripete l'azione 1 del 21/11 e l'azione 3 e il paragrafo Ricavia del 28/11 (pick-up dalla Spagna nelle notti feriali, alla stessa distanza dall'arrivo); azione 2 (sito e messaggi in spagnolo) ripete l'azione 1 del 28/11; azione 3 (nessuna tariffa cambiata sull'annuncio, decidi su pick-up e competitive set) ripete l'azione 2 del 21/11. Il revenue manager non ha trovato una terza azione nuova",
+        "Il fatto nuovo non basta come eccezione (capo-redattore.md, sezione 5): capacità in più non è domanda, la bozza stessa dà l'occupazione «↑ bassa» e l'ADR «=», Madrid e Barcellona sono già servite da altri vettori secondo Trasporti-Italia e una parte dei posti serve transiti e italiani in partenza. Non c'è un dato con fonte sui posti netti in più verso Roma né sulle prenotazioni da quei mercati",
+        "Tra due motivazioni possibili (tema già trattato, tesi debole) scelgo quella con la conseguenza più pesante sul registro, come da manuale",
+        "Il tema delle rotte Aeroitalia è riproponibile dopo il blocco con un dato nuovo: posti offerti o passeggeri da quei mercati (Aeroporti di Roma, compagnia), oppure dati di prenotazione"
+      ],
+      "bloccato_fino": "2026-12-17",
+      "lezione_proposta": "Nuove rotte che aggiungono capacità su collegamenti in parte già serviti, con effetto sull'occupazione dichiarato basso, non reggono un articolo nuovo se le azioni (pick-up per provenienza alla stessa distanza dall'arrivo, notti feriali separate dai weekend, sito e messaggi nella lingua del mercato, nessuna tariffa cambiata sull'annuncio) sono già uscite negli ultimi 14 giorni: serve un dato con fonte sui posti netti in più verso Roma o sulle prenotazioni da quei mercati",
+      "ruolo_ricavia": null
+    }
+  ],
+  "slug": "aeroitalia-rotte-fiumicino-hotel-roma",
+  "title_seo": "Nuove rotte Aeroitalia da Fiumicino e hotel a Roma · Ricavia",
+  "description": "Aeroitalia apre cinque rotte annuali da Fiumicino dal 26 marzo 2027: cosa cambia per le notti feriali del tuo hotel a Roma e come leggerlo nel pick-up",
+  "related_intro": "Per leggere le rotte di Fiumicino nei dati del tuo hotel, approfondisci",
+  "related": [
+    {
+      "label": "le rotte dal Nord America prima di Pasqua",
+      "url": "/journal/rotte-fiumicino-nord-america-hotel/"
+    },
+    {
+      "label": "il traffico aereo di Roma per l'inverno",
+      "url": "/journal/traffico-aereo-roma-inverno-hotel/"
+    }
+  ],
+  "keyword": {
+    "principale": "nuove rotte Aeroitalia Fiumicino",
+    "secondarie": [
+      "rotte Fiumicino 2027 hotel Roma",
+      "voli Madrid Barcellona Atene Praga Roma",
+      "pick-up notti feriali hotel",
+      "ospiti europei hotel Roma"
+    ]
+  },
+  "sottotitolo": "Secondo AGI e TTG Italia, dal 26 marzo 2027 Aeroitalia collega Fiumicino tutto l'anno con Atene, Barcellona, Madrid, Praga e Lione. Perché l'effetto sul tuo hotel è basso, dove cercarlo nel pick-up e perché non cambiare le tariffe sull'annuncio",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Notizia di trasporti senza disagi: la matrice ammette serio, o drammatico solo con impatto alto e certo, e qui l'impatto sull'occupazione è basso e ancora da misurare; il corpo è prudente e invita a non reagire all'annuncio"
+  },
+  "alternative_titolo": [
+    "Aeroitalia, sedici rotte da Fiumicino: le cinque annuali contano più delle undici estive",
+    "Cinque rotte annuali di Aeroitalia: le prenotazioni arrivano a ridosso dei soggiorni",
+    "Per AGI e TTG Italia Aeroitalia vola da cinque città tutto l'anno dal 26 marzo 2027"
+  ]
+}

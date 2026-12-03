@@ -1,0 +1,165 @@
+{
+  "titolo": "Pressione dell'acqua all'Esquilino: la doccia del mattino entra nelle tue recensioni",
+  "tesi": "Roma Capitale e Acea Ato 2 avviano il 4 dicembre la prima fase dei lavori per la pressione dell'acqua all'Esquilino (programma da 1,5 milioni di euro, prima fase entro dicembre con i primi benefici attesi subito dopo, nuovo distretto idrico entro l'estate 2027) su un problema segnalato dal 2017 che pesa nelle ore di maggiore consumo e nei periodi di maggiore afflusso turistico: i lavori non aggravano il problema, ma fino alla soluzione strutturale per un hotel dell'area dei lavori la pressione dell'acqua è una parte della qualità percepita, la leva della concorrenza in zona Termini, soprattutto nelle notti piene, e tocca recensioni e tenuta dell'ADR in una direzione che nessuna fonte misura; conviene misurarla nelle recensioni per camera, piano e orario, confrontare con un tecnico il costo di un intervento sull'impianto con il ricavo delle camere con segnalazioni, non vendere come superiori le camere con il problema e verificare dopo la prima fase se le segnalazioni calano",
+  "tema": "lavori-pressione-idrica-esquilino-hotel-zona-termini",
+  "categoria": "zone",
+  "fonti": [
+    {
+      "titolo": "Esquilino, dal 4/12 al via i lavori per migliorare la pressione idrica",
+      "editore": "Roma Capitale",
+      "url": "https://www.comune.roma.it/web/it/notizia/esquilino-inizio-lavori-miglioramento-pressione-idrica.page",
+      "data": "2026-12-03"
+    },
+    {
+      "titolo": "Esquilino, pressione idrica: dal 6 dicembre al via i lavori",
+      "editore": "Roma Capitale",
+      "url": "https://www.comune.roma.it/web/it/notizia/esquilino-pressione-idrica-dal-6-dicembre-al-via-lavori.page",
+      "data": "2026-12-03"
+    },
+    {
+      "titolo": "Esquilino, al via il 6 dicembre i lavori per la pressione dell'acqua: investimento da 1,5 milioni",
+      "editore": "La Capitale",
+      "url": "https://www.lacapitale.it/articolo/esquilino-al-via-il-6-dicembre-i-lavori-per-la-pressione-dellacqua-investimento-da-15-milioni",
+      "data": "2026-12-03"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Candidato 1 della lista, forza 3-4: candidato della settimana sulla zona Termini (nessun articolo su Termini dal 30/11), fatto nuovo con fonte primaria del Comune del 1° dicembre, legato a Roma e con un orizzonte fino all'estate 2027; tema nuovo (nessun articolo su servizi e lavori pubblici nella zona)",
+      "correzioni": [],
+      "segnalazioni": [
+        "Data di avvio: il Comune il 19 novembre indicava il 6 dicembre, l'avviso del 1° dicembre il 4 dicembre. Nel testo uso il 4 e cito il cambio; da ricontrollare il giorno del merge",
+        "Il dettaglio «piani più alti» viene solo da La Capitale (livello 2, fatto di contorno, attribuito nel testo); il Comune scrive «edifici alle quote più elevate», cioè più in alto come altitudine. Il testo riporta entrambe le formule",
+        "Il perimetro dei lavori è l'Esquilino del Comune (21.000 residenti, 1.735 utenze), non tutta la zona Termini: il testo non dice che il problema riguarda Castro Pretorio né ogni hotel della zona. Una notizia del Municipio I citata da altre testate parla anche di Castro Pretorio, ma non l'ho letta sulla fonte e non la uso",
+        "Nessun numero sull'effetto della pressione dell'acqua su recensioni, ADR o occupazione: non ho fonti, quindi intensità basse o «?» e nessuna stima. Il legame recensioni-qualità percepita viene dalla guida di Ricavia alle zone (articolo storico)",
+        "Azione 2: nessun consiglio tecnico o condominiale specifico (autoclave, pompe): il testo rimanda al tecnico dell'hotel (regole comuni 9 ter, punto 6, per analogia)",
+        "Reputazione (sezione 9): nessun giudizio su Acea o sul Comune, solo i fatti e le date dichiarate; la frase su cause e consumi è attribuita all'assessora",
+        "Antitrust: nessun livello di prezzo, l'azione 3 riguarda le categorie di camera del singolo hotel",
+        "Paragrafo Ricavia: pratiche 4.1 numero 7 (Hotel Score dai dati pubblici, reputazione tra i sei voti) e 6 (confronto con il competitive set); non usate questa settimana (27/11 la 5, 28/11 la 4 e la 2, 29/11 la 11 e la 13, 30/11 la 10 e la 9). Collegamento di chiusura a /hotel-score/",
+        "Collegamenti interni nel corpo: uno (guida alle zone, articolo storico). Il SEO director può aggiungere /journal/affitti-brevi-zona-termini-camere-hotel/"
+      ],
+      "ruolo_ricavia": "Ricavia confronta la reputazione pubblica del tuo hotel con quella del competitive set: se le recensioni sull'acqua abbassano il tuo voto più di quello dei concorrenti della zona, l'intervento sull'impianto passa davanti a qualsiasi modifica di tariffa"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "La tesi regge dopo la correzione: il problema della pressione esiste dal 2017 e i lavori non lo aggravano, quindi la notizia non sposta da sola l'ADR in basso, ma fissa i tempi (primi benefici dopo la prima fase di dicembre, soluzione strutturale entro l'estate 2027) in cui la pressione dell'acqua pesa sulla qualità percepita, la leva su cui compete un hotel in zona Termini; azioni concrete, eseguibili e senza danni",
+      "correzioni": [
+        "Tesi riscritta: aggiunti i primi benefici attesi dopo la prima fase (annuncio del Comune del 19 novembre) e il fatto che i lavori non aggravano un problema che esiste dal 2017; l'effetto riguarda gli hotel dell'area dei lavori, non tutta la zona Termini",
+        "Corpo, secondo paragrafo della prima sezione: aggiunta una frase con fonte (annuncio del Comune del 19 novembre, già linkato) sulla prima fase completata entro dicembre e i primi benefici attesi subito dopo. Senza questo fatto la finestra del meccanismo (tutto fino all'estate 2027) era sbagliata",
+        "Impatto, ADR: da «↓ bassa» a «?». Il problema non è nuovo e i lavori lo riducono: nessuna fonte permette di dire che l'ADR scende da dicembre; precisato il perimetro (hotel dell'area dei lavori con segnalazioni ricorrenti) e le notti più esposte (notti piene delle feste e della primavera, quando secondo il Comune i consumi crescono)",
+        "Impatto, RevPAR: motivazione allineata (ADR e occupazione entrambi incerti)",
+        "Impatto, costi operativi: distinto il costo operativo (manutenzione, energia, che pesano sul GOP) dall'acquisto dell'impianto, che è un investimento e non entra nel GOP; GOP con glossa breve",
+        "Cosa fare adesso, azione 3: il controllo mensile parte dalla fine della prima fase dei lavori ed è legato a una decisione (riportare le camere alla loro categoria quando le segnalazioni calano)"
+      ],
+      "segnalazioni": [
+        "Fatti ricontrollati oggi sulle due pagine di Roma Capitale (1 dicembre e 19 novembre) e su La Capitale: date, chiusura di via Nola, 1,5 milioni, 21.000 residenti, 1.735 utenze, 65.000 persone, 2017, serbatoio di via Eleniana, 300 e 1.500 metri, estate 2027 confermati",
+        "Dopo la correzione tre indicatori su quattro sono «?»: l'articolo è più di metodo (reputazione e categorie di camera) che di previsione. La tesi è corretta, ma il capo redattore valuti se il nesso con la domanda è abbastanza forte per un articolo; nessun dato con fonte misura l'effetto della pressione su recensioni, ADR o occupazione",
+        "Perimetro: i lavori riguardano l'Esquilino servito dalla rete descritta dal Comune, non tutta la zona Termini; l'apertura parla di «tuo hotel in zona Termini». Ho precisato il perimetro nelle voci di impatto; il resto del testo lo lascio al capo redattore",
+        "Il Comune scrive che i lavori di via Nola sono programmati con la domenica ecologica e il ponte dell'Immacolata e dà una prima risposta «in vista delle festività natalizie»: se la data della prima fase slitta, la frase sui primi benefici e l'azione 3 vanno aggiornate prima del merge",
+        "Paragrafo Ricavia: pratiche 4.1 numeri 7 e 6, non usate questa settimana; coerente con l'azione 1"
+      ],
+      "ruolo_ricavia": "Ricavia analizza recensioni e tariffe dell'hotel insieme e le confronta con il competitive set: se dopo la prima fase dei lavori le segnalazioni sull'acqua calano, le camere con il problema tornano alla loro categoria e alla loro tariffa"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Tema nuovo nel registro (lavori pubblici sull'acqua e qualità percepita, nessun articolo simile negli ultimi 14 giorni), keyword dell'albergatore con aggancio reale al quartiere, campi SEO completi e nei limiti",
+      "correzioni": [
+        "Apertura, prima frase: aggiunto «un quartiere con molti turisti e hotel» per inserire la keyword principale (pressione, acqua, Esquilino, hotel nella stessa frase); il fatto viene dall'annuncio del Comune del 19 novembre, già linkato nel corpo («elevata presenza di turisti e attività ricettive»), nessun numero o fonte cambiati",
+        "Secondo h3: da «Perché il problema tocca il tuo hotel» a «Perché la pressione dell'acqua all'Esquilino tocca il tuo hotel», per avere la keyword principale in un h3",
+        "Compilati slug, categoria, title_seo (58 caratteri), description (153 caratteri), related_intro, related e keyword; lunghezze verificate con un conteggio reale"
+      ],
+      "segnalazioni": [
+        "Confronto con il registro: il 26/11 «hotel zona Termini» (Osservatorio, premio del weekend) ha avuto NO-GO con blocco fino al 10/12, il 27/11 è uscito «affitti brevi zona Termini». Tesi e fatto qui sono diversi (lavori per la pressione dell'acqua, qualità percepita, categorie di camera): non è duplicato. Per non sovrapporre le ricerche non uso «hotel zona Termini» come keyword principale, solo «recensioni hotel zona Termini» tra le secondarie",
+        "Date: il 4 dicembre (già spostato dal 6) non compare in title_seo, description e slug, che restano validi anche se la data cambia di nuovo; resta nel primo h3 e nel corpo, da ricontrollare il giorno del merge come chiedono giornalista e revenue manager",
+        "Collegamenti interni nel corpo: uno naturale (guida alle zone) più la chiusura verso /hotel-score/. L'articolo del 27/11 suggerito dal giornalista è in related invece che nel corpo, per non toccare il testo oltre la prima frase e un h3",
+        "La terza frase dell'apertura parla di «tuo hotel in zona Termini», più ampio del perimetro dei lavori (Esquilino) precisato dal revenue manager: non è nel mio ambito, decide il capo redattore. La description usa «vicino a Termini», coerente con l'Esquilino"
+      ],
+      "ruolo_ricavia": "Il lettore arriva cercando come la pressione dell'acqua tocca il suo hotel: il passo successivo naturale è l'Hotel Score, che mette la reputazione tra i sei voti e la confronta con il competitive set, per questo la chiusura verso /hotel-score/ è quella giusta"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è qualcosa da raccontare: un dettaglio che ogni albergatore riconosce (la doccia del mattino nelle notti piene) collegato a una decisione concreta (quali camere vendere come superiori); titolo di tipo conseguenza, diverso dagli ultimi giorni (contrasto il 28/11 e il 30/11, dato il 29/11, domanda il 27/11)",
+      "correzioni": [
+        "Titolo: da «Acqua all'Esquilino: i lavori finiscono nel 2027, le recensioni del tuo hotel arrivano prima» (91 caratteri, oltre il limite) a «Pressione dell'acqua all'Esquilino: la doccia del mattino entra nelle tue recensioni» (83). Il titolo di lavoro faceva pensare a un problema uguale fino al 2027, mentre il Comune attende i primi benefici dopo la prima fase di dicembre (correzione del revenue manager); inoltre «finiscono» è vicino ai verbi colloquiali vietati",
+        "Il titolo dice Esquilino e non zona Termini, coerente con il perimetro dei lavori precisato dal revenue manager; contiene «pressione», «acqua» ed «Esquilino» come il title_seo, che descrive lo stesso articolo",
+        "Sottotitolo scritto: fatto (prima fase, distretto idrico atteso entro l'estate 2027) e le tre azioni dell'articolo; senza la data del 4 dicembre, che è già slittata una volta",
+        "Mood: serio",
+        "Alternative: domanda (camere superiori), dato con fonte nel titolo (65.000 persone secondo Roma Capitale), contrasto (listino e recensioni)",
+        "Frase citabile confermata senza modifiche: «La pressione dell'acqua non compare nel listino, ma compare nelle recensioni». Contrasto breve, senza numeri né nomi, arriva subito dopo il paragrafo sulle recensioni che la dimostra"
+      ],
+      "segnalazioni": [
+        "Il titolo non contiene date: se il cantiere slitta di nuovo, titolo e sottotitolo restano validi; il primo h3 «I lavori all'Esquilino dal 4 dicembre» e il corpo sono da ricontrollare il giorno del merge, come già segnalato",
+        "L'apertura parla di «tuo hotel in zona Termini», più ampio del perimetro dei lavori: titolo e sottotitolo dicono Esquilino. Non è nel mio ambito, decide il capo redattore",
+        "Il racconto è di metodo: il nesso con la domanda è debole (tre indicatori su quattro «?»), ma il dettaglio della doccia del mattino rende la lettura concreta e condivisibile tra colleghi. La forza della notizia la decide il capo redattore"
+      ],
+      "ruolo_ricavia": "Il lettore arriva con un dettaglio pratico, la doccia del mattino: il paragrafo Ricavia lo porta su un confronto misurabile, quanto pesano le recensioni sull'acqua nel voto del tuo hotel rispetto al competitive set, che è il passo naturale verso l'Hotel Score"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "NO-GO",
+      "motivo": "Tesi revenue debole o sbagliata",
+      "griglia": [
+        "[ ] Tesi revenue chiara e corretta (revenue manager APPROVED, ma con la riserva sul nesso con la domanda che non si risolve: la notizia è l'avvio di lavori che riducono un disservizio noto dal 2017; tre indicatori su quattro sono «?» e nessuna fonte lega la pressione dell'acqua agli hotel, alle loro docce o alle loro recensioni)",
+        "[x] Ogni numero ha fonte (1,5 milioni, 21.000 residenti, 1.735 utenze, 65.000 persone, 2017, 300 e 1.500 metri, estate 2027: riletti oggi sulle due pagine di Roma Capitale e su La Capitale)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta",
+        "[ ] Ruolo di Ricavia: non scritto, bozza con NO-GO",
+        "[x] Regole di brand e di copy di CLAUDE.md rispettate (nessun punto finale, lessico corretto, tu al lettore)",
+        "[x] Tono coerente con la matrice del mood (serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; diverso dal NO-GO del 26/11 e dal GO del 27/11 su Termini)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate (fatti e dichiarazioni attribuiti al Comune e all'assessora)",
+        "[x] Rischi legali 9 ter: nessun livello di prezzo, nessun consiglio tecnico o fiscale personale",
+        "[x] 914 parole, struttura completa"
+      ],
+      "correzioni": [],
+      "segnalazioni": [
+        "Fonti riaperte oggi: avviso di Roma Capitale del 1° dicembre, annuncio del 19 novembre, La Capitale. I fatti sono corretti, ma il Comune parla di criticità «in alcune zone del quartiere», nelle «abitazioni» e negli «edifici alle quote più elevate»: nessuna fonte dice che il problema tocca gli hotel, né quali strade",
+        "Il fatto nuovo va nella direzione opposta alla tesi: il disservizio esiste dal 2017 e la notizia è la sua riduzione, con i primi benefici attesi dopo la prima fase di dicembre. La notizia non cambia domanda, tariffe o costi del lettore nella finestra; le azioni (cercare «acqua» e «doccia» nelle recensioni, chiamare il tecnico, non vendere come superiori le camere con segnalazioni) valevano uguali in qualsiasi giorno degli ultimi nove anni",
+        "Azione 2 in tensione con la notizia: suggerisce di mettere a budget un intervento sull'impianto prima delle feste proprio mentre il Comune annuncia i primi benefici entro dicembre e la soluzione strutturale entro l'estate 2027; senza un dato sulla pressione nelle strade degli hotel, il consiglio rischia una spesa inutile",
+        "Perimetro: apertura e related parlano di «tuo hotel in zona Termini», mentre i lavori riguardano alcune zone dell'Esquilino (cantiere tra via Nola, viale Castrense e Santa Croce in Gerusalemme). Era correggibile come forma, ma non risolve la debolezza della tesi",
+        "Non uso il motivo «Rischio per la reputazione»: il testo attribuisce ogni fatto e non giudica Comune o Acea. Il titolo («la doccia del mattino entra nelle tue recensioni») afferma però un effetto sulle recensioni del lettore che nessuna fonte sostiene",
+        "La richiesta settimanale su Termini (25/11) resta scoperta questa settimana: meglio nessun articolo su Termini che uno debole. Candidato da seguire: regolamento comunale sugli affitti brevi, quando la delibera di giunta è pubblicata con il testo"
+      ],
+      "bloccato_fino": "2026-12-10",
+      "lezione_proposta": "Un lavoro pubblico che riduce un disservizio noto da anni (per esempio la pressione dell'acqua in un quartiere) non regge un articolo se nessuna fonte lega il disservizio agli hotel e alle loro recensioni e gli indicatori restano quasi tutti «?»: le azioni sarebbero valide in qualsiasi giorno; serve un fatto con fonte che cambia arrivi, accessibilità o costi delle notti nella finestra, come strade chiuse sul percorso degli ospiti o interruzioni del servizio con date e vie",
+      "ruolo_ricavia": null
+    }
+  ],
+  "slug": "pressione-acqua-esquilino-hotel",
+  "title_seo": "Pressione acqua all'Esquilino e recensioni hotel · Ricavia",
+  "description": "Lavori per la pressione dell'acqua all'Esquilino fino all'estate 2027: perché la doccia entra nelle recensioni del tuo hotel vicino a Termini e cosa fare",
+  "related_intro": "Per leggere reputazione e offerta del tuo hotel in zona Termini, approfondisci",
+  "related": [
+    {
+      "label": "affitti brevi e camere in zona Termini",
+      "url": "/journal/affitti-brevi-zona-termini-camere-hotel/"
+    },
+    {
+      "label": "l'analisi dei costi operativi del tuo hotel",
+      "url": "/consulenza/"
+    }
+  ],
+  "keyword": {
+    "principale": "pressione acqua Esquilino hotel",
+    "secondarie": [
+      "lavori Acea Esquilino",
+      "pressione idrica Esquilino",
+      "recensioni hotel zona Termini",
+      "categorie di camera e recensioni"
+    ]
+  },
+  "sottotitolo": "Roma Capitale e Acea Ato 2 avviano la prima fase dei lavori, con il nuovo distretto idrico atteso entro l'estate 2027. Come cercare il problema nelle recensioni, quando coinvolgere il tecnico e quali camere non vendere come superiori",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Lavori pubblici su un servizio essenziale, senza vittime: la riga più vicina della matrice è quella dei dati e della normativa (serio o provocatorio), ma il corpo è di metodo e prudente, con tre indicatori su quattro incerti; un tono provocatorio sui disagi di residenti e ospiti rischierebbe di sembrare un giudizio sul Comune o su Acea"
+  },
+  "alternative_titolo": [
+    "Pressione dell'acqua all'Esquilino: quali camere vendere ancora come superiori?",
+    "Per Roma Capitale l'Esquilino arriva a 65.000 persone nei picchi: controlla la doccia",
+    "Acqua all'Esquilino: il listino non mostra la pressione, le recensioni del tuo hotel sì"
+  ]
+}

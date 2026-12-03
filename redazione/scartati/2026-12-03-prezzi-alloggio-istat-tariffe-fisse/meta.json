@@ -1,0 +1,162 @@
+{
+  "titolo": "Tariffe negoziate 2027: cifra fissa per dodici mesi o sconto sulla tariffa del giorno?",
+  "tesi": "A novembre, secondo l'ISTAT (dati provvisori del 30/11), i prezzi dei servizi di alloggio in Italia crescono dello 0,1% su un anno, da +4,2% a ottobre, mentre l'inflazione generale è al 5,5% e gli energetici al 32,4%: è un indice nazionale dei prezzi al consumo, non l'ADR del lettore né la misura dei suoi costi, ma descrive un mercato in cui oggi i prezzi delle camere non seguono quelli generali; per questo, nelle settimane in cui si rinnovano gli accordi per il 2027, il rischio sul lato dei ricavi riguarda le notti vendute in anticipo a tariffa fissa in euro per molti mesi (tariffe negoziate con aziende e agenzie, contratti con tour operator e gruppi, tariffe stagionali caricate sui canali), che non possono seguire né la domanda delle singole notti né i costi del singolo hotel se crescono durante l'anno; il tuo hotel conta quante notti 2027 hanno già un ricavo fisso e, negli accordi che rinnova adesso, sceglie la forma (sconto percentuale sulla tariffa del giorno o validità di sei mesi) oltre alla cifra",
+  "tema": "istat-prezzi-alloggio-novembre-tariffe-fisse-2027",
+  "categoria": "macro",
+  "fonti": [
+    {
+      "titolo": "Prezzi al consumo, dati provvisori, novembre 2026",
+      "editore": "ISTAT",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-novembre-2026/",
+      "data": "2026-12-03"
+    },
+    {
+      "titolo": "Prezzi al consumo, novembre 2026, dati provvisori (comunicato stampa, PDF)",
+      "editore": "ISTAT",
+      "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf",
+      "data": "2026-12-03"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Sostituzione 1 dopo i due NO-GO: primo candidato della riserva (ISTAT novembre, forza 2-3), riscritto come chiesto dal capo redattore con una tesi sul lato dei ricavi (tariffe fisse 2027) e azioni diverse da quelle del 3/11 e del 29/11",
+      "correzioni": [],
+      "segnalazioni": [
+        "Azioni confrontate con gli articoli pubblicati: 3/11 (contratto di fornitura, tariffa minima per data, camere concentrate nelle notti deboli) e 29/11 (contratti di luce e gas, fornitore, budget energia) non sono ripetute; il 13/11 consigliava di chiudere subito le tariffe negoziate 2027 (fuori dai 14 giorni), qui l'azione 2 riguarda la forma dell'accordo; il 30/11 trattava la tariffa netta minima e il rilascio negli allotment con tour operator, qui non ripresi. La sola vicinanza è l'azione 3 (tariffa per notte) con il 13/11 e con l'articolo storico sui tre errori, collegato nel testo",
+        "Indice nazionale e provvisorio: il testo dice che non è l'ADR del lettore e che i definitivi escono il 16/12. Il calo del 12,3% su ottobre è anche stagionale: il testo non lo interpreta",
+        "Nessun numero su quante notti un hotel vende a tariffa fissa né sull'effetto sul margine: ADR e mix di segmento con «?», GOPPAR ↓ bassa motivata dal meccanismo. Il revenue manager valuti se tenere il GOPPAR (tocca i costi solo come contesto)",
+        "La frase «se i costi continuano a crescere come nel 2026» è condizionale e non è una previsione; l'inflazione di fondo all'1,8% è citata per non esagerare",
+        "Antitrust (9 ter, punto 1): nessun livello di prezzo né invito ad alzare le tariffe; le azioni riguardano la forma degli accordi e i dati del singolo hotel. Clausole contrattuali rimandate al consulente (punto 6)",
+        "Paragrafo Ricavia: pratiche 4.1 numero 12 (report mensile con ADR, RevPAR, GOP, GOPPAR) e 9 (USALI); la 9 è stata usata il 30/11, il capo redattore può tenere solo la 12. Collegamento a /consulenza/",
+        "Collegamenti interni nel corpo: uno (tre errori di prezzo)"
+      ],
+      "ruolo_ricavia": "Ricavia separa nel report mensile le notti vendute a tariffa fissa da quelle vendute con la tariffa del giorno, per vedere quanto del margine dipende da accordi firmati mesi prima e decidere la forma dei rinnovi"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "DA RIVEDERE",
+      "motivo": "Il meccanismo corretto regge (una tariffa fissa per dodici mesi non segue né la domanda delle notti né i costi del singolo hotel, e oggi i rinnovi 2027 sono in corso), ma il dato ISTAT è solo contesto: nessun indicatore del lettore ha una direzione con fonte, le azioni nascono dal calendario dei rinnovi più che dal dato, e l'azione sulla tariffa per notte ripeteva il 13/11 e l'articolo storico sui tre errori",
+      "correzioni": [
+        "Tesi riscritta: l'indice ISTAT è dei prezzi al consumo e non misura né l'ADR né i costi del lettore (manuale, sezione 3); il rischio della tariffa fissa è non seguire domanda e costi del singolo hotel, non perdere valore rispetto all'indice. Tolta l'ipotesi «se i costi continuano a crescere come nel 2026», che non ha una fonte sui costi degli hotel",
+        "Corpo, sezione «Il lato dei ricavi»: la frase «Se i costi continuano a crescere come nel 2026, ogni mese quella stessa tariffa vale un po' meno» diventa condizionale sui costi del singolo hotel, con il dato ISTAT usato solo per dire che oggi i prezzi delle camere non seguono quelli generali",
+        "Impatto, GOPPAR: da «↓ bassa» a «?». La direzione dipende dai costi del singolo hotel, che l'indice ISTAT non misura; l'articolo del 29/11 (decreto energia) dava GOP e GOPPAR «?» per il primo trimestre 2027 e nessun dato nuovo sui costi degli hotel giustifica una direzione diversa. Un «↓» avrebbe riportato la tesi del 3/11 (l'energia comprime il margine)",
+        "Impatto: aggiunte le virgole dopo «?» e il segmento di confronto nel mix di segmento, come nel formato del manuale",
+        "Cosa fare adesso: l'azione 3 (sostituire le tariffe stagionali con una tariffa per notte) ripeteva l'azione 2 del 13/11 e l'errore n. 1 dell'articolo storico sui tre errori, già collegato nel corpo. Ho unito la sua parte nuova (contare le tariffe del primo semestre caricate mesi fa sui canali) all'azione 1 e tolto il resto: le azioni sono 2",
+        "In breve, voce 3: «perde valore ogni mese» diventa «non segue i tuoi costi», coerente con il meccanismo corretto (frase del corpo che descriveva in modo sbagliato la tesi)"
+      ],
+      "segnalazioni": [
+        "Fonti ISTAT riaperte oggi (pagina del comunicato e PDF): +5,5% su un anno, servizi di alloggio da +4,2% a +0,1% e −12,3% su ottobre, divisione ristoranti e alloggio da +3,3% a +2,2%, energetici +32,4%, inflazione di fondo +1,8%, prossima diffusione il 16 dicembre: tutto confermato",
+        "Nota metodologica: il PDF spiega come l'ISTAT imputa le mancate risposte delle strutture ricettive con i prezzi rilevati nella provincia; la frase «rileva i prezzi provincia per provincia» semplifica. Non è un errore di meccanismo, la lascio al capo redattore",
+        "Il calo da +4,2% a +0,1% su un anno può dipendere anche dalla base di novembre 2025, l'anno del Giubileo, e il −12,3% su ottobre è anche stagionale: il testo non li interpreta e non deve farlo; l'indice è nazionale e non dice nulla su Roma",
+        "Forza della tesi: dopo la correzione tutti e tre gli indicatori sono «?», come nella bozza 1 bocciata oggi. Il motivo di attualità vero è il calendario dei rinnovi 2027, non il dato ISTAT. Decide il capo redattore se basta",
+        "Azioni: ne restano 2 davvero nuove (contare le notti 2027 a ricavo fisso; forma dell'accordo). L'esclusione delle notti con eventi nell'azione 2 è vicina alle «notti escluse, come ponti ed eventi» del 30/11 (dentro i 14 giorni): dettaglio, non l'azione. Con il 13/11, che consigliava di «chiudere adesso le tariffe negoziate 2027», l'azione 2 non è in contraddizione: riguarda la forma dell'accordo",
+        "Sovrapposizioni verificate: 3/11 (contratto di fornitura, tariffa minima per data, camere concentrate) e 29/11 (contratti di luce e gas, fornitore, budget energia) non ripetute dopo il passaggio del GOPPAR a «?»",
+        "Antitrust e consigli legali: nessun livello di prezzo né percentuale da applicare, nessun invito ad alzare le tariffe; l'azione 2 indica la forma, non la cifra, e rimanda le clausole al consulente. Va bene",
+        "Paragrafo Ricavia: «il report separa le notti vendute a tariffa fissa da quelle vendute con la tariffa del giorno» va oltre la pratica 4.1 n. 12 così come è dichiarata; la chiusura «Il metodo è descritto nella pagina della consulenza» è identica a quella del 30/11. Il report mensile è descritto anche nella pagina del revenue management",
+        "La frase citabile («Una tariffa ferma per un anno non è prudente. È una scommessa…») è più assertiva della tesi corretta: la segnalo al virality director"
+      ],
+      "ruolo_ricavia": "Nel report mensile Ricavia legge ADR, RevPAR, GOP e GOPPAR accanto al conto economico riclassificato secondo lo standard USALI: è il punto da cui decidere, prima dei rinnovi, quanta parte delle notti 2027 conviene legare a una tariffa fissa"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Non è duplicato: la tesi sta sul lato dei ricavi (notti 2027 vendute a tariffa fissa, forma degli accordi in rinnovo), mentre il 3/11 e il 29/11 parlano di costi dell'energia e contratti di fornitura, il 13/11 della tariffa per data nella bassa stagione e il 30/11 della tariffa netta degli allotment con tour operator; campi SEO completi e nei limiti",
+      "correzioni": [
+        "Primo h3: da «Il dato ISTAT di novembre» a «Prezzi degli alloggi: il dato ISTAT di novembre», per avere la keyword principale in un h3. L'apertura contiene già prezzi, alloggio e ISTAT nella prima frase: non l'ho toccata",
+        "Compilati slug, categoria, title_seo (56 caratteri), description (158 caratteri), related_intro, related e keyword; lunghezze verificate con un conteggio reale"
+      ],
+      "segnalazioni": [
+        "Confronto con il registro e gli articoli: 3/11 «inflazione energia hotel» (fuori dai 14 giorni, lato costi, tariffa minima per data), 29/11 «decreto energia hotel» (contratti luce e gas), 13/11 «bassa stagione hotel Roma» (fuori dai 14 giorni; consigliava di chiudere adesso le negoziate 2027, qui si parla della forma dell'accordo), 30/11 «voucher fiere Lazio hotel» (tariffa netta e rilascio degli allotment, vicino solo per l'esclusione delle notti con eventi). Nessuna keyword in comune. Storici: il collegamento ai tre errori di prezzo (tariffa fissa per stagione) è nel corpo, e l'azione che lo ripeteva è già stata tolta dal revenue manager",
+        "Nessun «Roma» in slug, title e keyword: l'indice ISTAT è nazionale e non dice nulla su Roma (criterio 3 del manuale)",
+        "La description non contiene numeri perché i dati ISTAT sono provvisori (definitivi il 16/12); usa «quasi fermi», coerente con +0,1%. Se i definitivi cambiano il quadro prima del merge, vanno aggiornate description, apertura e In breve",
+        "Keyword principale «prezzi alloggio ISTAT» senza «hotel», perché inserirlo nella prima frase dell'apertura avrebbe ripetuto «Per il tuo hotel» della frase successiva; l'intento dell'albergatore è nel title (tariffe fisse in hotel), nella description e nelle secondarie (tariffe negoziate)",
+        "Collegamenti interni nel corpo: uno naturale (tre errori di prezzo) più la chiusura verso /consulenza/. Related su /journal/inflazione-energia-costi-hotel/ e /revenue-management/. Se il capo redattore sposta la chiusura del paragrafo Ricavia su /revenue-management/ (il revenue manager nota che il report mensile è descritto anche lì e che la chiusura attuale è identica al 30/11), la seconda voce di related va sostituita con /indicatori/",
+        "L'esito DA RIVEDERE del revenue manager (tre indicatori su tre con «?», attualità legata al calendario dei rinnovi più che al dato) riguarda il suo ambito: lato SEO la bozza è a posto, decide il capo redattore"
+      ],
+      "ruolo_ricavia": "Il lettore arriva cercando cosa vuol dire il dato ISTAT per le sue tariffe 2027: il passo successivo naturale è il servizio di revenue management, dove Ricavia decide con l'hotel la forma delle tariffe negoziate e quanta parte dell'anno legare a un prezzo fisso"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è qualcosa da raccontare: la scelta concreta che l'albergatore affronta in queste settimane (forma degli accordi 2027 in rinnovo); titolo di tipo domanda, diverso dal titolo di tipo dato del 3/11 sull'inflazione ISTAT e dal contrasto del 30/11",
+      "correzioni": [
+        "Titolo: da «Prezzi degli alloggi fermi, inflazione al 5,5%: quanto vale la tariffa fissa che firmi oggi per il 2027» (103 caratteri, oltre il limite) a «Tariffe negoziate 2027: cifra fissa per dodici mesi o sconto sulla tariffa del giorno?» (86). Il titolo di lavoro diceva «fermi» per un +0,1%, non dichiarava che il dato è provvisorio e riprendeva l'idea del valore che cala, tolta dal revenue manager; ripeteva inoltre il tipo dato con inflazione ISTAT del 3/11",
+        "Il titolo annuncia la scelta che l'azione 2 descrive (sconto percentuale sulla tariffa del giorno o tariffa fissa); il dato ISTAT resta nel sottotitolo, nel title_seo e nella description, che descrivono lo stesso articolo",
+        "Sottotitolo scritto: dato ISTAT dichiarato come stima provvisoria e le due azioni dell'articolo",
+        "Mood: serio",
+        "Alternative: dato con fonte e stima dichiarata nel titolo, conseguenza (la tariffa fissa non segue i costi, come la voce corretta di In breve), contrasto (tariffa del giorno e tariffa fissa)",
+        "Frase citabile: da «Una tariffa ferma per un anno non è prudente. È una scommessa sul fatto che nel frattempo non cambi niente» a «Una tariffa fissa per un anno decide oggi il ricavo di notti di cui non conosci ancora la domanda né i costi». Come segnalato dal revenue manager, la versione precedente era più netta della tesi corretta (giudizio assoluto, «scommessa»); la nuova riprende il meccanismo corretto, domanda delle notti e costi del singolo hotel, senza numeri né nomi, e chiude il paragrafo sulle tariffe dinamiche"
+      ],
+      "segnalazioni": [
+        "Il secondo h3 «Il lato dei ricavi: la tariffa che vale meno» e la frase «un prezzo che in un anno cresce dello 0,1% compra meno di prima» riprendono l'idea del valore che cala, tolta dal revenue manager da tesi e In breve. Non è nel mio ambito (h3 del SEO director, corpo del giornalista): decide il capo redattore",
+        "Dati ISTAT provvisori (definitivi il 16/12): il titolo non contiene numeri; sottotitolo e prima alternativa sì, da ricontrollare se i definitivi escono prima del merge",
+        "L'esito DA RIVEDERE del revenue manager riguarda la forza del legame tra dato e indicatori: dal lato del racconto la scelta sugli accordi in rinnovo è concreta e attuale, ma il motivo di attualità è il calendario dei rinnovi più che il dato ISTAT. Decide il capo redattore"
+      ],
+      "ruolo_ricavia": "Il titolo pone una scelta e il paragrafo Ricavia la rende misurabile: prima di decidere la forma dei rinnovi, il report mensile mostra quanta parte del margine del tuo hotel dipende già da notti vendute a tariffa fissa; conviene una chiusura diversa da quella del 30/11"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "NO-GO",
+      "motivo": "Tesi revenue debole o sbagliata",
+      "griglia": [
+        "[ ] Tesi revenue chiara e corretta (revenue manager DA RIVEDERE con motivo non risolto: il dato ISTAT è solo contesto, tutti e tre gli indicatori sono «?», l'attualità viene dal calendario dei rinnovi 2027, che nessuna fonte documenta)",
+        "[x] Ogni numero ha fonte (ISTAT, comunicato e PDF del 30/11, riletti dal revenue manager; dati provvisori, definitivi il 16/12)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta",
+        "[ ] Ruolo di Ricavia: non scritto, bozza con NO-GO (la chiusura proposta era identica al 30/11 e la frase sul report andava oltre la pratica 4.1 n. 12)",
+        "[ ] Regole di copy: secondo h3 «la tariffa che vale meno» e frase «compra meno di prima» in contrasto con la tesi corretta (sarebbe stata correzione di forma, non basta a salvare la bozza)",
+        "[x] Tono coerente con la matrice del mood (serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; 3/11 e 13/11 fuori dai 14 giorni)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali 9 ter: nessun livello di prezzo, clausole rimandate al consulente",
+        "[x] 829 parole, struttura completa (due azioni)"
+      ],
+      "correzioni": [],
+      "segnalazioni": [
+        "Stessa asticella delle bozze 1 e 2: come la bozza 1, il fatto non cambia domanda, tariffe o costi del lettore e tutti gli indicatori sono «?». Le due azioni (contare le notti 2027 a ricavo fisso, scegliere uno sconto sulla tariffa del giorno al posto di una cifra fissa) sono buone pratiche valide a ogni rinnovo annuale: nascono dal calendario, non dal dato ISTAT",
+        "Il confronto che regge apertura e corpo («oggi i prezzi delle camere non seguono quelli generali», +0,1% contro +5,5%) è una lettura che l'indice non sostiene: dato nazionale e provvisorio, calo su ottobre in parte stagionale, base di novembre 2025 nell'anno del Giubileo (segnalazione del revenue manager). L'articolo stesso dice che non è l'ADR del lettore",
+        "Il calendario dei rinnovi 2027 «in queste settimane» non ha fonte: è il vero motivo di attualità, ma è un'affermazione generica",
+        "Coerenza con il Journal: il 13/11 consigliava «Chiudi adesso le tariffe negoziate 2027»; questa bozza suggerisce di non legarle a una cifra fissa. Non è una contraddizione piena (forma contro tempi), ma tre settimane dopo il lettore riceverebbe un messaggio che sembra opposto senza un fatto nuovo che lo spieghi",
+        "Segnalazione del virality director (secondo h3 e «compra meno di prima») accolta: era correggibile come forma, ma il NO-GO dipende dalla tesi",
+        "Motivo: non è tema già trattato (3/11 e 13/11 fuori dai 14 giorni, lato diverso dal 29/11) né dati non verificabili; resta la tesi debole, 7 giorni. Il dato definitivo ISTAT del 16/12 non basta da solo a riaprirlo: serve un fatto che tocchi la domanda o i costi degli hotel"
+      ],
+      "bloccato_fino": "2026-12-10",
+      "lezione_proposta": "Un indice nazionale dei prezzi al consumo (servizi di alloggio) usato solo come contesto non regge un articolo se tutti gli indicatori restano «?» e l'attualità viene da un calendario commerciale senza fonte (rinnovi delle tariffe negoziate): le azioni sarebbero valide a ogni rinnovo; serve un dato che tocchi domanda o costi degli hotel, e un confronto annuo con una base anomala (anno del Giubileo) non si legge come segnale di mercato",
+      "ruolo_ricavia": null
+    }
+  ],
+  "slug": "prezzi-alloggio-istat-tariffe-fisse",
+  "title_seo": "Prezzi alloggio ISTAT e tariffe fisse in hotel · Ricavia",
+  "description": "Prezzi degli alloggi quasi fermi nella stima ISTAT di novembre: quante notti del 2027 il tuo hotel ha già venduto a tariffa fissa e come rinnovare gli accordi",
+  "related_intro": "Per decidere quanta parte del 2027 legare a una tariffa fissa, approfondisci",
+  "related": [
+    {
+      "label": "inflazione, energia e margine del tuo hotel",
+      "url": "/journal/inflazione-energia-costi-hotel/"
+    },
+    {
+      "label": "il servizio di revenue management",
+      "url": "/revenue-management/"
+    }
+  ],
+  "keyword": {
+    "principale": "prezzi alloggio ISTAT",
+    "secondarie": [
+      "tariffe negoziate hotel 2027",
+      "tariffa fissa hotel",
+      "inflazione e tariffe hotel",
+      "rinnovo tariffe negoziate aziende"
+    ]
+  },
+  "sottotitolo": "Nella stima provvisoria dell'ISTAT i prezzi degli alloggi crescono dello 0,1% su un anno, con l'inflazione generale al 5,5%. Quante notti del 2027 il tuo hotel ha già venduto a tariffa fissa e come scegliere la forma degli accordi in rinnovo",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Dato economico: la matrice ammette serio o provocatorio. Scelgo serio perché il dato è nazionale e provvisorio, il revenue manager ha dato DA RIVEDERE con tutti gli indicatori a «?» e la tesi corretta è prudente; un tono provocatorio sull'inflazione esagererebbe un legame che l'articolo stesso dichiara di solo contesto"
+  },
+  "alternative_titolo": [
+    "Stima ISTAT, alloggi a +0,1% e inflazione al 5,5%: conta le notti 2027 a tariffa fissa",
+    "Accordi 2027 in rinnovo: una tariffa fissa per dodici mesi non segue i costi del tuo hotel",
+    "Le notti 2027 a tariffa del giorno seguono la domanda, quelle a tariffa fissa no"
+  ]
+}

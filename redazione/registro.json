@@ -442,5 +442,41 @@
     "bloccato_fino": "2026-12-16",
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-12-03",
+    "slug": "pressione-acqua-esquilino-hotel",
+    "tema": "lavori-pressione-idrica-esquilino-hotel-zona-termini",
+    "keyword": "pressione acqua Esquilino hotel",
+    "categoria": "zone",
+    "esito": "NO-GO",
+    "motivo": "Tesi revenue debole o sbagliata",
+    "bloccato_fino": "2026-12-10",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
+  },
+  {
+    "data": "2026-12-03",
+    "slug": "aeroitalia-rotte-fiumicino-hotel-roma",
+    "tema": "aeroitalia-rotte-annuali-fiumicino-2027",
+    "keyword": "nuove rotte Aeroitalia Fiumicino",
+    "categoria": "trasporti",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2026-12-17",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
+  },
+  {
+    "data": "2026-12-03",
+    "slug": "prezzi-alloggio-istat-tariffe-fisse",
+    "tema": "istat-prezzi-alloggio-novembre-tariffe-fisse-2027",
+    "keyword": "prezzi alloggio ISTAT",
+    "categoria": "macro",
+    "esito": "NO-GO",
+    "motivo": "Tesi revenue debole o sbagliata",
+    "bloccato_fino": "2026-12-10",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
