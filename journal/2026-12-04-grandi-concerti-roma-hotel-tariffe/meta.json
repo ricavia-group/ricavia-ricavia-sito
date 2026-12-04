@@ -1,0 +1,231 @@
+{
+  "titolo": "Vasco Rossi all'Olimpico a giugno 2027: con quale tariffa vendi oggi le dieci notti?",
+  "sottotitolo": "Lo studio TEHA presentato da Roma Capitale conta gli spettatori dei grandi concerti, non i pernottamenti. Per le dieci notti di Vasco all'Olimpico trovi cosa controllare oggi: tariffa caricata, prenotazioni già acquisite, condizioni di cancellazione",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Notizia di eventi (concerti): la matrice ammette serio, divertente o ironico, ma il corpo ha un registro serio e di servizio, con numeri attribuiti e una decisione tariffaria a sei mesi; mood e titolo seguono il corpo"
+  },
+  "alternative_titolo": [
+    "Vasco all'Olimpico: i biglietti di giugno 2027 sono esauriti, le camere del tuo hotel no",
+    "Vasco, 550.000 biglietti per Sky TG24: decidi ora la tariffa delle notti di giugno 2027",
+    "Vasco all'Olimpico: la notte singola venduta oggi può escludere un soggiorno più lungo"
+  ],
+  "slug": "grandi-concerti-roma-hotel-tariffe",
+  "categoria": "eventi",
+  "autore": "Tito · Redazione Ricavia",
+  "tema": "concerti-olimpico-giugno-2027-studio-teha-roma",
+  "tesi": "Lo studio TEHA presentato da Roma Capitale il 4 dicembre conta oltre 10 milioni di spettatori ai grandi concerti di Roma tra il 2022 e il 2026, ma non dice quanti hanno dormito in città; il dato più vicino agli hotel è quello di Ultimo a Tor Vergata (oltre 156.000 persone arrivate da fuori Roma secondo l'assessore Onorato, con 250.000 spettatori paganti secondo la stessa pagina di Roma Capitale). Le dieci serate di Vasco Rossi all'Olimpico (6, 7, 10, 11, 15, 16, 19, 20, 24 e 25 giugno 2027, sette su dieci fra domenica e giovedì) hanno già venduto oltre 550.000 biglietti, mentre le camere di quelle notti sono in vendita adesso e possono avere ancora la tariffa di stagione caricata mesi fa: in un giugno che ha già domanda leisure e di lungo raggio il rischio per il tuo hotel non è la camera vuota, ma vendere oggi notti singole a tariffa base che tolgono spazio a soggiorni più lunghi o a tariffe più alte. Per questo controlli ora disponibilità e tariffa caricate per le dieci notti e, se hanno la tariffa di stagione, decidi con i tuoi dati e il tuo competitive set una tariffa dedicata a ciascuna, leggi le prenotazioni già acquisite (provenienza, durata, data di prenotazione) confrontandole con giugno 2026 e 2024 senza il 2025 del Giubileo, e decidi le condizioni di cancellazione delle prenotazioni a lungo anticipo, uguali su sito e OTA",
+  "fonti": [
+    {
+      "titolo": "La seconda edizione dello studio di The European House - Ambrosetti (TEHA): il valore dei grandi concerti di Roma",
+      "editore": "Turismo Roma (Roma Capitale)",
+      "url": "https://turismoroma.it/it/news/la-seconda-edizione-dello-studio-di-european-house-ambrosetti-teha-il-valore-dei-grandi",
+      "data": "2026-12-04"
+    },
+    {
+      "titolo": "Presentazione dei dati aggiornati dello studio TEHA sui grandi concerti",
+      "editore": "Roma Capitale",
+      "url": "https://www.comune.roma.it/web/it/informazione-di-servizio.page?contentId=IDS1686275",
+      "data": "2026-12-04"
+    },
+    {
+      "titolo": "Impatto dei grandi concerti: i risultati dello studio",
+      "editore": "Roma Capitale",
+      "url": "https://www.comune.roma.it/web/it/notizia/impatto-grandi-concerti-risultati-studio-auditorium.page",
+      "data": "2026-12-04"
+    },
+    {
+      "titolo": "Ultimo a Tor Vergata, Gualtieri: il metodo Giubileo è diventato metodo Roma",
+      "editore": "Roma Capitale",
+      "url": "https://www.comune.roma.it/web/it/notizia/ultimo-a-tor-vergata-gualtieri-metodo-giubileo-diventato-metodo-roma.page",
+      "data": "2026-12-04"
+    },
+    {
+      "titolo": "È ufficiale: Vasco Rossi farà 10 concerti all'Olimpico di Roma a giugno 2027",
+      "editore": "Rolling Stone Italia",
+      "url": "https://www.rollingstone.it/musica/news-musica/e-ufficiale-vasco-rossi-fara-10-concerti-allolimpico-di-roma-a-giugno-2027/1032137/",
+      "data": "2026-12-04"
+    },
+    {
+      "titolo": "Vasco, 550mila biglietti esauriti in 30 minuti per i concerti di Roma 2027",
+      "editore": "Sky TG24",
+      "url": "https://tg24.sky.it/spettacolo/musica/2026/07/10/biglietti-vasco-rossi-2027",
+      "data": "2026-12-04"
+    },
+    {
+      "titolo": "Il calendario di Roma: dodici mesi di domanda, letti da vicino",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/journal/calendario-roma-dodici-mesi-domanda-letti/",
+      "data": "2026-12-04"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Notizia di oggi con fonte primaria (studio TEHA presentato da Roma Capitale) che dà il dato richiesto dalle lezioni del 19/11 e del 2/12 sul pubblico da fuori Roma (caso Ultimo), applicata a dieci notti di concerto già vendute nel giugno 2027, con tesi e azioni diverse da quelle uscite negli ultimi 14 giorni",
+      "correzioni": [],
+      "segnalazioni": [
+        "Finestra temporale: la prima data (6 giugno 2027) cade 6 mesi e 2 giorni dopo oggi, appena fuori dalla finestra 2 settimane-6 mesi del manuale; le prenotazioni di quelle notti però entrano adesso, ed è questo il periodo dell'azione. Da valutare per il mix 'guarda avanti'",
+        "Date e tutto esaurito di Vasco reggono su due testate indipendenti (Rolling Stone Italia 18/6/2026, Sky TG24 10/7/2026): il sito ufficiale vascorossi.net oggi risponde 503",
+        "I numeri su Ultimo (156.000 da fuori Roma, oltre 2 milioni di contributo di soggiorno) sono dichiarazioni dell'assessore Onorato riportate dalla pagina di Roma Capitale, senza metodo: nel testo sono attribuiti",
+        "Quota stranieri della prima edizione TEHA: la pagina del Comune dice circa 13%; un risultato di ricerca attribuito ad Agenzia Nova (pagina non aperta, 403) dice 30% con ospitalità al 18% della spesa extra-biglietto. Uso solo il 13% del Comune",
+        "La sintesi della seconda edizione non riporta dati su pernottamenti o spesa per alloggio: se il report completo li pubblica nelle prossime ore, possono rafforzare la prima sezione",
+        "Rischio fotocopia da controllare: l'articolo sul Palazzo dello Sport (17/11, fuori dai 14 giorni) aveva tesi 'tutto esaurito, prenotazioni già nel gestionale' e azioni su pick-up per giorno della settimana, nessuna promozione automatica, notte singola. Qui la tesi è lo spostamento di domanda in un mese già forte e le azioni sono diverse (tariffa caricata a lungo anticipo, lettura delle prenotazioni già acquisite per data di prenotazione e durata, condizioni di cancellazione per le prenotazioni a lungo anticipo)",
+        "Altri concerti estivi 2027 a Roma (Oasis 29-30 luglio, Harry Styles 7-8 agosto al Circo Massimo, Olly, Achille Lauro) lasciati fuori: fonti singole o date fuori finestra"
+      ],
+      "ruolo_ricavia": "Ricavia inserisce i grandi concerti nelle previsioni della domanda appena le date sono annunciate e separa già oggi le notti di giugno 2027 dalla tariffa di stagione, prima che le prenotazioni a lungo anticipo la fissino"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "La tesi regge: in un giugno già forte il biglietto venduto rende probabile la domanda delle dieci notti, e il rischio è la camera venduta con mesi di anticipo alla tariffa di stagione, per una notte sola, non la camera vuota. Indicatori coerenti con il glossario e azioni eseguibili da un hotel indipendente, senza livelli di prezzo e scritte per il singolo hotel",
+      "correzioni": [
+        "Tesi: aggiunta la decisione che segue il controllo della tariffa caricata (tariffa dedicata a ciascuna notte, decisa con i propri dati e il proprio competitive set), coerente con l'azione 1",
+        "Impatto sugli indicatori: la motivazione del pick-up descriveva il lead time (prenotare molto prima); spostata in una voce nuova 'Lead time ↑ media, stesse notti, pubblico dei concerti', e il pick-up ora descrive le prenotazioni in più che arrivano nei prossimi mesi. Le voci sono 6: il lead time è il meccanismo centrale della tesi",
+        "Impatto sugli indicatori: aggiunto il segmento ('tutti i segmenti') alla voce RevPAR, che non lo aveva",
+        "Cosa fare adesso, azione 1: aggiunta la decisione dopo il controllo ('decidi con i tuoi dati e con il tuo competitive set una tariffa dedicata a ciascuna delle dieci notti'); prima l'azione si fermava alla verifica",
+        "Cosa fare adesso, azione 3: 'può tornare libera quando la domanda delle notti vicine è già esaurita' (meccanismo poco chiaro) diventa 'può tornare libera a pochi giorni dall'arrivo, quando hai meno tempo per rivenderla'",
+        "Corpo, sezione su Vasco: 'un soggiorno di quattro notti' diventa 'un soggiorno più lungo': il numero di notti non ha fonte"
+      ],
+      "segnalazioni": [
+        "Verificati sulle fonti: date e giorni della settimana del 2027 (7 notti su 10 fra domenica e giovedì), 550.000 biglietti in meno di 30 minuti (Sky TG24, 10 luglio 2026), Ultimo a Tor Vergata (Roma Capitale, 4 luglio 2026: 'oltre 156.000 persone arrivate da fuori Roma', 250.000 paganti, oltre 2 milioni di tassa di soggiorno)",
+        "Calcolo 'circa sei su dieci': confronta persone arrivate da fuori Roma (non solo spettatori, nella dichiarazione dell'assessore) con spettatori paganti; il sindaco nella stessa pagina parla di 'oltre 250 mila persone'. Il calcolo regge come ordine di grandezza solo se le 156.000 persone sono spettatori: il capo redattore valuta se scrivere 'circa sei su dieci, se tutte le persone arrivate da fuori erano spettatori' o lasciare solo i due numeri attribuiti",
+        "Zone: l'effetto dei concerti dell'Olimpico è più forte in Flaminio e Parioli (conoscenze/roma.md); il testo lo dice solo nella voce Occupazione ('distanza dall'Olimpico e collegamenti'). Nessun dato con fonte su altre zone: non aggiungo altro",
+        "Possibile quarta azione non inserita: soggiorno minimo di 2 notti sulle notti del concerto (consiglio B). Non la aggiungo perché le serate sono a coppie e il pubblico cerca una notte sola: un vincolo generalizzato può respingere domanda reale; se il capo redattore la vuole, va scritta come verifica sui propri dati e solo sulle notti in cui il pick-up è già alto",
+        "Rischio fotocopia sulle azioni: le condizioni di cancellazione sono la tesi dell'articolo del 26/11 (scioperi, 'camera cancellata tardi'), dentro i 14 giorni; qui l'azione è diversa (cancellazione gratuita per prenotazioni a sei mesi di distanza), ma lo controllano SEO director e capo redattore",
+        "Finestra temporale (prima serata 6 giugno 2027, 184 giorni da oggi): giudizio del capo redattore; dal punto di vista revenue l'azione è attuale, perché le prenotazioni a lungo anticipo entrano adesso"
+      ],
+      "ruolo_ricavia": "Ricavia prepara in anticipo i prezzi delle notti con grandi eventi e, quando le date entrano nei 90 giorni, ne controlla ogni settimana pick-up e occupazione per verificare se le prenotazioni seguono la previsione"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Tema nuovo: negli ultimi 14 giorni non c'è un articolo sui grandi concerti o sull'Olimpico; l'articolo sul Palazzo dello Sport (17/11, fuori finestra) aveva tesi diverse (notti infrasettimanali in bassa stagione, promozioni di gennaio), Velázquez (28/11) tratta una mostra senza picco, gli scioperi (26/11) la cancellazione tardiva per un altro motivo, il Giro (NO-GO 2/12) un evento ricorrente senza dati sul pubblico da fuori Roma, che qui c'è; keyword dell'albergatore nell'apertura e in un h3, campi SEO nei limiti",
+      "correzioni": [
+        "Apertura, prima frase: aggiunto 'ma la sintesi pubblicata non dice quanti hanno dormito in hotel' per inserire la keyword principale (grandi concerti, Roma, hotel); il fatto è già nel corpo (la sintesi non riporta pernottamenti), nessun numero o fonte cambiato",
+        "h3 'Lo studio TEHA: cosa misura e cosa non dice' diventa 'Grandi concerti a Roma: cosa misura lo studio TEHA e cosa non dice al tuo hotel'",
+        "meta.json: slug 'concerti-olimpico-hotel-roma-notti' sostituito con 'grandi-concerti-roma-hotel-tariffe' (keyword principale, 5 parole, unico); compilati categoria, title_seo (59 caratteri), description (160 caratteri), related_intro, related, keyword"
+      ],
+      "segnalazioni": [
+        "h3 'Vasco Rossi all'Olimpico: dieci notti di giugno 2027 già vendute' è fuorviante: sono venduti i biglietti, mentre le camere di quelle notti sono ancora in vendita (è la tesi). Non lo correggo perché posso toccare un solo h3: proposta 'Vasco Rossi all'Olimpico: biglietti esauriti, camere ancora in vendita'",
+        "In breve, voce 2 'Per Ultimo oltre 156.000 persone arrivarono da fuori Roma': passato remoto e costruzione diversa dalle altre tre voci (al presente); proposta 'Per Ultimo oltre 156.000 persone sono arrivate da fuori Roma'",
+        "'La sintesi di oggi' (corpo, sezione TEHA) invecchia se la pubblicazione slitta: meglio 'la sintesi del 4 dicembre'",
+        "Collegamenti interni: nel corpo un solo collegamento naturale (calendario di Roma) più la chiusura su /revenue-management/; related su Sei Nazioni all'Olimpico e Palazzo dello Sport, nessuno ripete un collegamento del corpo",
+        "Keyword secondaria 'Vasco Rossi Olimpico hotel' attira anche il pubblico che cerca una camera: il title_seo la usa solo dopo la keyword dell'albergatore; se il capo redattore preferisce un title senza nome dell'artista, alternativa 'Grandi concerti a Roma e hotel: tariffe per notte · Ricavia' (59 caratteri)"
+      ],
+      "ruolo_ricavia": "Per chi cerca come gestire le tariffe delle notti di concerto il passo successivo naturale è la pagina del revenue management, dove Ricavia descrive la tariffa dedicata a ogni notte di evento decisa con mesi di anticipo"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare all'albergatore: i biglietti di dieci notti di giugno 2027 sono già venduti mentre le camere di quelle notti si vendono adesso, spesso alla tariffa di stagione; titolo di tipo domanda (l'ultima domanda pubblicata è del 27/11), concreto su artista, luogo, mese e numero di notti, e mantenuto dall'azione 1 e dalla sezione sul rischio",
+      "correzioni": [
+        "titolo: il titolo di lavoro 'Vasco all'Olimpico: 550.000 biglietti venduti, le camere di giugno 2027 sono in vendita adesso' (94 caratteri, oltre il limite di 90; dato senza fonte nel titolo; taglio 'adesso' vicino al titolo del Sei Nazioni 'le tariffe si decidono adesso') diventa 'Vasco Rossi all'Olimpico a giugno 2027: con quale tariffa vendi oggi le dieci notti?' (84 caratteri, tipo domanda)",
+        "sottotitolo, mood e alternative_titolo compilati: alternative di tipo contrasto, dato con fonte nel titolo (Sky TG24) e conseguenza, tutte sotto i 90 caratteri",
+        "blockquote: 'Il biglietto già comprato rende certa la domanda' diventa 'Il biglietto già comprato annuncia la domanda': il biglietto non rende certa la domanda di camere (la provenienza del pubblico non è nota, regole-comuni sezione 9); la seconda frase e la struttura non cambiano"
+      ],
+      "segnalazioni": [
+        "h3 'Vasco Rossi all'Olimpico: dieci notti di giugno 2027 già vendute' contraddice il titolo e la tesi (venduti sono i biglietti, le camere sono in vendita): appoggio la proposta del SEO director 'Vasco Rossi all'Olimpico: biglietti esauriti, camere ancora in vendita'; se il capo redattore la adotta, conviene non scegliere come titolo l'alternativa di contrasto, che ripeterebbe l'h3",
+        "Apertura di quattro frasi, contro le 2-3 della regola (regole-comuni, sezione 7): la terza e la quarta possono diventare una sola frase o passare al corpo; non tocco, è fuori dal mio ambito",
+        "'distribuite su tre settimane' (corpo, sezione Vasco): dal 6 al 25 giugno sono 20 giorni, ma le serate toccano quattro settimane di calendario (da lunedì a domenica); forse più chiaro 'in meno di tre settimane' o 'dal 6 al 25 giugno'",
+        "Il title_seo ('Grandi concerti a Roma e hotel: le notti di Vasco') e il titolo descrivono lo stesso articolo: nessun allineamento necessario"
+      ],
+      "ruolo_ricavia": "Il paragrafo Ricavia convince se racconta un gesto concreto e datato, non un servizio: separare oggi le dieci notti dell'Olimpico dalla tariffa di giugno, prima che le prenotazioni a lungo anticipo la fissino al posto del lettore"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "correzioni": [
+        "Apertura: da 4 a 3 frasi (terza e quarta unite con 'mentre'); 'un altro, cioè' tolto; TEHA sciolto alla prima menzione (The European House - Ambrosetti), che nel corpo diventa 'lo studio TEHA'",
+        "Sezione TEHA: tolta la frase sull'anno record (+83% sul 2022) per rientrare nelle 1.100 parole; il fatto resta in fonti.md",
+        "'La sintesi di oggi' diventa 'La sintesi del 4 dicembre'",
+        "Ultimo: tolto il 'Calcolo Ricavia: circa sei spettatori su dieci venivano da fuori città'. Il rapporto mette insieme 'persone arrivate da fuori Roma' (assessore) e 'spettatori paganti' (testo della pagina), due grandezze diverse; restano i due numeri attribuiti e una frase che dice che non misurano la stessa cosa. Corretta di conseguenza la tesi in meta.json",
+        "h3 'Vasco Rossi all'Olimpico: dieci notti di giugno 2027 già vendute' (contraddiceva la tesi) diventa 'Vasco Rossi all'Olimpico: biglietti esauriti, camere ancora in vendita'",
+        "'distribuite su tre settimane' (le serate toccano quattro settimane di calendario) diventa 'dal 6 al 25 giugno'",
+        "'Giugno, però, non è gennaio' (rimando implicito all'articolo del 17/11) diventa 'Giugno, però, ha una domanda propria'",
+        "Frasi quasi uguali all'articolo del Palazzo dello Sport (17/11) riformulate: 'una parte delle prenotazioni può essere già nel tuo gestionale' diventa 'le prime prenotazioni per quelle notti possono essere già arrivate'; nella voce Occupazione 'dipende dalla distanza del tuo hotel dall'Olimpico e dai collegamenti' diventa 'cresce quanto più è facile raggiungere l'Olimpico dal tuo hotel'",
+        "Pick-up: tolta la seconda metà della motivazione ('possono arrivare già nelle prossime settimane'), già detta dalla voce Lead time; serve anche alla lunghezza",
+        "In breve, voce 2: 'arrivarono' diventa 'sono arrivate', parallela alle altre",
+        "Paragrafo Ricavia riscritto: la versione della bozza riprendeva quasi alla lettera l'esempio 'Evento' di ricavia.md e il paragrafo del 17/11; ora fonde giornalista e virality director (separare oggi le dieci notti dalla tariffa di giugno) con il revenue manager (controllo settimanale di pick-up e occupazione quando le notti entrano nei 90 giorni, a inizio marzo); voci 4.1 n. 2 e 3, un solo collegamento a /revenue-management/",
+        "Lunghezza: da 1.117 a circa 1.098 parole"
+      ],
+      "segnalazioni": [
+        "Per l'editore: date e tutto esaurito di Vasco reggono su due testate indipendenti (Rolling Stone Italia, Sky TG24) perché vascorossi.net oggi dà 503; ricontrollati il 4/12 su Sky TG24 e in ricerca (nessuna data aggiunta o spostata). Prima del merge riaprire il sito ufficiale",
+        "Per l'editore: i numeri di Ultimo (156.000 persone da fuori Roma, oltre 2 milioni di tassa di soggiorno) sono dichiarazioni dell'assessore Onorato riportate da Roma Capitale, senza metodo; nel testo sono attribuiti. Ricontrollati il 4/12",
+        "Per l'editore: se nelle prossime ore esce il report completo TEHA con pernottamenti o spesa per alloggio, l'articolo non lo inserisce da solo: segnalarlo nella pull request",
+        "Per l'editore: fonti.md, sezione Calcoli, riporta ancora il rapporto 156.000/250.000 = 62%, che non è più nel testo",
+        "Finestra: la prima serata (6 giugno 2027) cade a 184 giorni, due giorni oltre i 6 mesi. Accettato: la notizia che porta la bozza è di oggi (studio TEHA, fonte primaria) e l'azione (tariffa e condizioni delle prenotazioni a lungo anticipo) è da fare adesso; per il mix della giornata l'articolo conta come 'guarda avanti' solo al limite",
+        "Fotocopia: il 17/11 (Palazzo dello Sport) è fuori dai 14 giorni e la tesi è diversa (lì notti feriali di gennaio con poca domanda, qui notti di un mese già forte dove la notte singola venduta presto può togliere spazio a soggiorni più lunghi o più remunerativi; azioni nuove su tariffa caricata e cancellazione a lungo anticipo). Le frasi uguali sono state riformulate. Il prossimo articolo su concerti esauriti dovrà portare un dato sul pubblico da fuori Roma di quell'evento, non un caso di un altro artista",
+        "Copertina: non ancora scelta; decisione presa sul testo. Se l'art director usa un'immagine generata realistica, va aggiunta la nota di 9 ter, punto 2"
+      ],
+      "ruolo_ricavia": "Fuse le frasi dei quattro agenti: separare oggi le dieci notti dell'Olimpico dalla tariffa di giugno e controllarne ogni settimana pick-up e occupazione quando entrano nei 90 giorni",
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED; spiazzamento della notte singola venduta presto in un mese già forte, ADR e RevPAR '?' coerenti con il glossario)",
+        "[x] Ogni numero ha fonte o è dichiarato stima Ricavia (tolto il calcolo 'sei su dieci', che univa due grandezze diverse; tutti gli altri numeri linkati e ricontrollati)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta (date di Vasco su due testate livello 2 con fonte primaria in 503, attribuite)",
+        "[x] Ruolo di Ricavia presente, un paragrafo, utile e non pubblicitario (riscritto, senza riprendere l'esempio di ricavia.md)",
+        "[x] Regole di brand e di copy rispettate (nessun punto finale, tu al lettore, nessun verbo vietato, sigle con glossa, apertura di 3 frasi)",
+        "[x] Tono coerente con la matrice del mood (eventi, serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; 17/11 fuori finestra e con tesi diversa)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali 9 ter: nessun livello di prezzo né invito ad allinearsi, azioni per il singolo hotel con i suoi dati; nessun consiglio legale; citazioni brevi e attribuite",
+        "[x] Da 700 a 1.100 parole (circa 1.098), struttura completa: apertura, 4 h3, impatto, 3 azioni, In breve, paragrafo Ricavia"
+      ]
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "La libreria non ha stadi o luoghi di concerti e nell'archivio stock non c'è lo Stadio Olimpico né il Foro Italico; una foto vera e gratuita di una tribuna con le sedute blu vuote racconta il tema (posti già venduti, notti ancora da vendere) senza artisti, volti o marchi, con il blu della palette",
+      "correzioni": [
+        "Compilati immagine (fonte stock, id 32502889, scheda, riserva della libreria e suo alt) e alt"
+      ],
+      "segnalazioni": [
+        "Libreria senza stadi, tribune o luoghi di concerti (Olimpico, Foro Italico, Circo Massimo): soggetto mancante da aggiungere, il tema torna con gli eventi di giugno",
+        "Nell'archivio stock nessuna foto dello Stadio Olimpico, del Foro Italico o di Ponte Milvio; scartati stadi riconoscibili di altre città (Barcellona, Atene, Nîmes), tribune e piste rosse (tono dominante fuori palette), folle di concerto con volti, telefoni e luci arancio, e il palco con il pubblico perché ripeterebbe la copertina del 17/11",
+        "Sugli schienali ci sono numeri di posto piccoli (per esempio 13): non sono marchi né testo da leggere; se l'editore li giudica troppo visibili, alternativa gratuita senza scritte: id 1329575 'Empty grandstand' (sedute grigie e ringhiere bianche, https://img.magnific.com/free-photo/empty-grandstand_1398-3038.jpg), con alt 'File di sedute grigie vuote in una tribuna di stadio, attraversate da ringhiere bianche'",
+        "Per l'editore: l'anteprima è in 3:2; nel ritaglio 16:9 e in quello social togliere file in alto e in basso in parti uguali, le file a fuoco restano al centro",
+        "Riserva: facciate del centro storico (db705b531a, usata l'ultima volta il 17/11, fuori dagli ultimi 10 articoli); le altre foto libere della libreria hanno persone riconoscibili. In basso a destra c'è un'iscrizione in pietra in parte leggibile: se l'editore usa la riserva, il ritaglio 16:9 parte dal bordo alto e toglie la striscia in basso",
+        "Nessuna immagine generata: niente nota AI in fondo all'articolo"
+      ],
+      "ruolo_ricavia": "La copertina mostra i posti vuoti sei mesi prima delle serate, come li guarda Ricavia: la domanda dei biglietti è già nota, le notti del tuo hotel sono ancora da decidere, una per una"
+    }
+  ],
+  "title_seo": "Grandi concerti a Roma e hotel: le notti di Vasco · Ricavia",
+  "description": "Lo studio TEHA conta oltre 10 milioni di spettatori ai concerti di Roma: per le dieci notti di Vasco all'Olimpico controlla tariffe, prenotazioni, cancellazioni",
+  "related_intro": "Per preparare le notti dei grandi eventi, approfondisci",
+  "related": [
+    {
+      "label": "le tariffe delle partite del Sei Nazioni all'Olimpico",
+      "url": "/journal/sei-nazioni-hotel-roma-tariffe/"
+    },
+    {
+      "label": "i concerti esauriti al Palazzo dello Sport e la notte singola",
+      "url": "/journal/concerti-palazzo-sport-hotel-roma/"
+    }
+  ],
+  "keyword": {
+    "principale": "grandi concerti Roma hotel",
+    "secondarie": [
+      "concerti Olimpico hotel Roma",
+      "Vasco Rossi Olimpico hotel",
+      "tariffe hotel notti concerti",
+      "studio TEHA concerti Roma"
+    ]
+  },
+  "immagine": {
+    "fonte": "stock",
+    "stock": {
+      "id": 32502889,
+      "titolo": "Low angle empty blue grandstands",
+      "anteprima": "https://img.magnific.com/free-photo/low-angle-empty-blue-grandstands_23-2149743832.jpg"
+    },
+    "scheda": "Soggetto: file di sedute blu di una tribuna di stadio, tutte vuote, che salgono verso il fondo e si perdono nella penombra; nessuna persona, nessun marchio, nessun palco, solo i numeri di posto piccoli e stampati sugli schienali\nInquadratura: frontale e simmetrica, dal basso, con le file parallele che riempiono il quadro da bordo a bordo; il ritaglio 16:9 e quello social tolgono una fila in alto e una in basso, le file centrali a fuoco restano nella fascia centrale\nLuce: luce naturale diffusa e fredda, ombre morbide, nessun flash\nPalette: blu vicino a #1F2DD0 dominante, riflessi azzurri sui bordi delle sedute, grigio cemento neutro tra le file; niente rosso, niente toni caldi\nAtmosfera: seria e statica, i posti dello stadio sei mesi prima delle serate: i biglietti sono già venduti, le camere ancora da vendere; soggetto diverso dal palco con il pubblico del 17/11 e da tutte le copertine recenti (traliccio, padiglione fieristico, Palazzo Barberini, Santa Maria Maggiore, pontili d'imbarco, valigia, Torre Argentina, sala d'imbarco, personale dei piani, camere)",
+    "libreria": "assets/img/db705b531a.webp",
+    "alt_libreria": "Facciate del centro storico di Roma con finestre e persiane grigie accanto a una statua barocca di un santo",
+    "testo_sovrapposto": null
+  },
+  "alt": "File di sedute blu vuote in una tribuna di stadio, viste dal basso",
+  "data": "2026-12-04"
+}
