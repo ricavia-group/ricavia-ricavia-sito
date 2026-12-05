@@ -490,5 +490,29 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": true
+  },
+  {
+    "data": "2026-12-05",
+    "slug": "hotel-zona-termini-alta-velocita-napoli",
+    "tema": "lavori-av-roma-napoli-gennaio-2027-termini",
+    "keyword": "hotel zona Termini",
+    "categoria": "trasporti",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2026-12-19",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
+  },
+  {
+    "data": "2026-12-05",
+    "slug": "concistoro-cardinali-hotel-prati",
+    "tema": "concistoro-straordinario-febbraio-2027-prati",
+    "keyword": "concistoro hotel Roma",
+    "categoria": "eventi",
+    "esito": "NO-GO",
+    "motivo": "Dati non verificabili",
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": true,
+    "pubblicato": false
   }
 ]
