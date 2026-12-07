@@ -1,11 +1,20 @@
-/* Banner informativo sui cookie: il sito usa solo strumenti tecnici, quindi basta informare.
-   La scelta "Ho capito" resta nel browser del visitatore e il banner non ricompare */
+/* Banner del consenso cookie: il pixel di Meta (Cloudflare Zaraz, finalità "zudj") parte solo dopo "Accetta".
+   La scelta la salva Zaraz; il banner ricompare dal link "Preferenze cookie" (data-ck-open) */
 (function(){
-  var K='rk_ck',b=document.getElementById('ckBar');if(!b)return;
-  var seen=false;try{seen=localStorage.getItem(K)==='1'}catch(e){}
-  if(seen){b.remove();return}
-  setTimeout(function(){b.hidden=false;requestAnimationFrame(function(){b.classList.add('on')})},900);
-  b.querySelector('button').addEventListener('click',function(){
-    try{localStorage.setItem(K,'1')}catch(e){}
-    b.classList.remove('on');setTimeout(function(){b.remove()},400)});
+  var P='zudj',b=document.getElementById('ckBar');if(!b)return;
+  function show(){b.hidden=false;requestAnimationFrame(function(){b.classList.add('on')})}
+  function hide(){b.classList.remove('on');setTimeout(function(){b.hidden=true},400)}
+  function ready(){return window.zaraz&&zaraz.consent&&zaraz.consent.APIReady}
+  function init(){var v;try{v=zaraz.consent.get(P)}catch(e){}if(v===undefined)setTimeout(show,900)}
+  if(ready())init();else document.addEventListener('zarazConsentAPIReady',init);
+  b.addEventListener('click',function(e){
+    var t=e.target.closest('button[data-c]');if(!t)return;
+    var o={};o[P]=t.getAttribute('data-c')==='1';
+    try{zaraz.consent.set(o)}catch(err){}
+    hide();
+  });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-ck-open]');if(!a)return;
+    e.preventDefault();e.stopPropagation();show();
+  },true);
 })();
