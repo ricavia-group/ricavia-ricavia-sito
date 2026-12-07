@@ -6751,3 +6751,9 @@ main.jr-pgm .jr-arp{padding-top:0!important}
 #pg-dormire-termini .vt-nt{margin:36px 0 0;max-width:52em;font-size:14px;line-height:1.6;color:var(--zmu)}
 @media(max-width:900px){#pg-dormire-termini .vt-l{grid-template-columns:1fr}}
 @media(max-width:560px){#pg-dormire-termini .vt-h{flex-direction:column;align-items:flex-start;gap:14px}}
+/* Banner consenso cookie: due tasti, "Rifiuta" contornato e "Accetta" pieno */
+.ck-b{display:flex;gap:8px;flex:0 0 auto}
+.ck .ck-no{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.28)}
+@media (max-width:560px){.ck .ck-b{gap:6px}}
+/* su mobile il tasto fisso "Hotel Score gratuito" si nasconde finché il banner dei cookie è aperto */
+html:has(.ck.on) .z-mbar{display:none!important}

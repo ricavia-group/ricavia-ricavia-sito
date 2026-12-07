@@ -26,6 +26,8 @@
     try{if(window.plausible)window.plausible(ev,{props:props||{}})}catch(e){}
     try{if(window.gtag)window.gtag('event',ev,props||{})}catch(e){}
     try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:ev},props||{}))}catch(e){}
+    /* pixel di Meta via Cloudflare Zaraz: parte solo se il visitatore ha accettato i cookie */
+    try{if(ev==='Lead'&&window.zaraz&&zaraz.track)zaraz.track('Lead',{content_name:(props&&props.tipo)||''})}catch(e){}
   }
 
   /* f: {tipo, camere, citta, ruolo, apertura12m}; kind: chiamata | hotel-score | apertura | osservatorio */
