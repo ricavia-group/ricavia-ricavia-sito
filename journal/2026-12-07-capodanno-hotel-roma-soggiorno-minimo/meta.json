@@ -1,0 +1,217 @@
+{
+  "titolo": "Capodanno a Roma: il soggiorno minimo sul 31 vale solo se vende il 30 o il 1° gennaio",
+  "tema": "capodanno-2026-27-roma-disponibilita-notte-31-osservatorio",
+  "categoria": "dati",
+  "tesi": "Nell'Osservatorio Ricavia, con prezzi letti su Booking il 7 dicembre 2026, la notte del 31 dicembre è prenotabile per una notte sola in 514 alberghi di Roma su 990, 56 in meno in due settimane, mentre le notti del 30 dicembre (735) e del 1° gennaio (711) sono quasi ferme: poiché un albergo non prenotabile può essere pieno, fuori vendita o con un soggiorno minimo, solo il pick-up del tuo hotel dice se un soggiorno minimo sul 31 vende le notti accanto o ti rende soltanto non prenotabile per una notte sola nella notte più cara; per questo fai le ricerche dell'ospite sui canali, decidi il vincolo con il pick-up del 30 dicembre e del 1° gennaio e fissi oggi la data in cui lo rivedi, e guardi canale e commissione in euro delle prenotazioni del 31",
+  "fonti": [
+    {
+      "titolo": "Osservatorio · calendario delle notti, prezzi letti su Booking il 7 dicembre 2026, alberghi prenotabili e prezzo mediano",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-07"
+    },
+    {
+      "titolo": "Osservatorio · calendario delle notti, prezzi letti su Booking il 23 novembre 2026, alberghi prenotabili",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-07"
+    },
+    {
+      "titolo": "Ponte dell'Immacolata a Roma: il soggiorno minimo parte dal venerdì o dal sabato?",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/journal/ponte-immacolata-hotel-roma-soggiorno-minimo/",
+      "data": "2026-12-07"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Fatto con fonte affidabile sulla domanda delle notti di Capodanno (Osservatorio Ricavia, 14 letture dal 23 novembre al 7 dicembre), il tipo di fatto chiesto dal capo redattore il 25/11 per riaprire il tema delle feste, con tesi e azioni diverse da quelle uscite negli ultimi 14 giorni",
+      "correzioni": [],
+      "segnalazioni": [
+        "Tema delle feste bloccato fino al 2026-12-09 (NO-GO del 25/11, tema già trattato, blocco di 14 giorni): propongo l'eccezione del manuale (sezione 5) perché il fatto nuovo cambia la tesi. Il 25/11 la tesi era la posizione delle date e il pick-up lento; qui è il mercato visibile per una notte sola che si restringe sul 31 e non sulle notti accanto. Il SEO director verifica il duplicato",
+        "Lezione del 26/11 sull'Osservatorio: confronto tra notti vicine (30, 31 dicembre, 1° gennaio), lette alla stessa distanza dall'arrivo, in 14 letture; il 31 ha un andamento diverso dalle notti accanto. Le mediane non sono lette come andamento dei prezzi, solo come livello del 7 dicembre",
+        "Il meccanismo 'un albergo con soggiorno minimo di due o più notti non risulta prenotabile in una ricerca di una notte' discende dal metodo dell'Osservatorio (ricerca per 1 notte), non da una fonte esterna: nel testo è scritto come caso possibile, accanto a 'pieno' e 'non vende quella notte su Booking'. Il dato aggregato non dice quanta parte del calo dei 56 alberghi viene dai soggiorni minimi",
+        "Indicatori in prima versione: occupazione, ADR e RevPAR ↑ sul 31 sono letture di mercato, non del singolo hotel; il revenue manager decide se tenerle o passarle a '?'",
+        "Azioni scelte per non ripetere gli ultimi 14 giorni: niente tariffa dedicata per notte, niente notte equivalente dell'anno prima, niente condizioni di cancellazione a lungo anticipo (uscite il 4/12). Il soggiorno minimo è uscito l'8/11 (fuori dai 14 giorni), collegato nel corpo per differenza",
+        "Mix: unica bozza della giornata (vedi candidati.md e note-giornalista.md)",
+        "Prezzi mediani citati come descrizione del mercato (regole comuni 9 ter, punto 1): nessun livello da applicare, azioni sul singolo hotel"
+      ],
+      "ruolo_ricavia": "Nelle notti di festa Ricavia aggiorna ogni giorno tariffe e disponibilità secondo il pick-up: per Capodanno legge il 31 insieme al 30 dicembre e al 1° gennaio prima di confermare un soggiorno minimo, e conta da quale canale e a quale costo arrivano le notti del 31"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "Tesi corretta e numeri verificati su assets/data/indicatori.json (lettura del 7/12 e storia del file dal 23/11): il meccanismo soggiorno minimo, prenotabilità per una notte sola e pick-up delle notti accanto regge per il singolo hotel; corrette le voci degli indicatori, un'azione con un errore di meccanismo e due frasi del corpo",
+      "correzioni": [
+        "Tesi in meta.json: tolto il dettaglio dei prezzi mediani, «fermi» diventa «quasi ferme» e l'azione sul soggiorno minimo segue la nuova azione 2",
+        "Impatto sugli indicatori: tolto il simbolo «↔», non ammesso (solo ↑ ↓ = ?), e una sola direzione per voce come chiede il manuale: occupazione, ADR e RevPAR ↑ media solo sulla notte del 31, con il segmento in ogni voce",
+        "Impatto sugli indicatori: il pick-up diventa «?» sulle notti del 30 dicembre e del 1° gennaio, da monitorare nei prossimi 7 giorni; la bozza dava pick-up ↑ sul 31 da un dato di disponibilità che il testo stesso dice di non poter separare dai soggiorni minimi",
+        "Impatto sugli indicatori: tolta la condizione «se la notte ha una tariffa dedicata» dall'ADR; aggiunto che la mediana descrive il mercato e la tariffa si decide con pick-up e competitive set del singolo hotel (regole comuni 9 ter, punto 1)",
+        "Impatto sugli indicatori: costi di distribuzione con segmento «tutti i segmenti» e la precisazione delle OTA con commissione in percentuale",
+        "Cosa fare adesso, azione 2: con un soggiorno minimo attivo sul 31 ogni prenotazione del 31 include per forza una notte accanto, quindi il conteggio della bozza non misurava nulla; ora l'azione distingue il caso con vincolo (camere del 31 vendute dall'attivazione e pick-up del 30 e del 1° nello stesso periodo) da quello senza vincolo",
+        "Cosa fare adesso, azione 1: «le condizioni del 31 siano le stesse su tutti i canali» diventa «il soggiorno minimo del 31 sia lo stesso su tutti i canali», più preciso e diverso dall'azione sulle condizioni di cancellazione uscita il 4/12",
+        "Corpo, terzo paragrafo: «Il mercato di Roma, quindi, cambia solo sulla notte del 31» diventa «Tra le notti di Capodanno, quindi, il mercato di Roma cambia sulla notte del 31 e non sulle due notti accanto»: dal 23/11 calano anche il 27 (−24), il 28 (−31) e il 29 dicembre (−23)",
+        "Corpo, quarto paragrafo: «il tuo hotel non compare nelle ricerche di una notte sola» diventa «non risulta prenotabile nelle ricerche di una notte sola»: il metodo dell'Osservatorio dice solo che l'albergo non è prenotabile per una notte, non se Booking lo nasconde o lo mostra con un messaggio"
+      ],
+      "segnalazioni": [
+        "Apertura (ambito SEO e giornalista): «fuori dalle ricerche di una notte sola» e «sparire dalle ricerche della notte più cara» dicono più del dato, che misura la prenotabilità per una notte, non la visibilità nei risultati; propongo «non prenotabili per una notte sola» e «non risultare prenotabile nella notte più cara»",
+        "Apertura, h3 della seconda sezione e «In breve»: «in due settimane il numero non è cambiato», «nessun movimento» e «non cambiano» arrotondano +4 (30 dicembre) e +8 (1° gennaio); il 23/11 è anche il valore più basso della serie del 1° gennaio, che nelle 14 letture va da 703 a 724. Il numero regge, la parola esatta è «quasi fermo»: non ho toccato h3 e «In breve», fuori dal mio ambito",
+        "Il meccanismo per cui un albergo con soggiorno minimo non risulta prenotabile nella ricerca di una notte discende dal metodo dell'Osservatorio (ricerca per 2 adulti e 1 notte, campo fonte); il programma che legge Booking non è nel repository e non ho potuto verificare come conta questi alberghi. Nel testo è scritto come caso possibile, ed è corretto così",
+        "Il dato è di tutta Roma: zone_date non copre le notti di Capodanno, quindi l'articolo non può distinguere le zone; non lo fa e va bene così",
+        "Tema delle feste bloccato fino al 9/12: dal mio punto di vista tesi e azioni sono nuove rispetto al 25/11 (prenotabilità per una notte sola e soggiorno minimo deciso sul pick-up delle notti accanto, non posizione delle date e pick-up lento); l'eccezione la decide il capo redattore",
+        "Le mediane (329, 237, 260, 157 euro) sono usate come livello del 7/12 e non come andamento, in linea con la lezione del 26/11; nessuna azione indica livelli di prezzo da applicare"
+      ],
+      "ruolo_ricavia": "A Capodanno Ricavia legge ogni settimana il pick-up del 31 insieme a quello del 30 dicembre e del 1° gennaio e aggiorna ogni giorno tariffe e disponibilità: una regola di soggiorno sulla notte più cara ha senso solo se porta notti in più, e i dati delle prenotazioni lo dicono prima di qualsiasi previsione"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Non è un duplicato nel mio ambito: keyword mai usata e tesi e azioni diverse dalla bozza sulle feste del 25/11 e dagli articoli degli ultimi 14 giorni; il fatto nuovo (14 letture dell'Osservatorio, il 31 cala e le notti accanto no) è il tipo di fatto chiesto il 25/11, ma l'eccezione al blocco fino al 9/12 la decide il capo redattore. Keyword inserita nell'apertura e in un h3, 2 collegamenti interni naturali",
+      "correzioni": [
+        "slug: capodanno-hotel-roma-soggiorno-minimo (5 parole, senza date: il nome di lavoro «notte-31» conteneva un giorno), unico tra journal/, tools/seo.json, registro e scartati",
+        "categoria: dati confermata (la causa è la lettura dell'Osservatorio; prezzi è l'alternativa, ma descrive l'azione e non la causa)",
+        "title_seo: «Soggiorno minimo a Capodanno negli hotel di Roma · Ricavia», 58 caratteri contati, keyword all'inizio, diverso da ogni title di tools/seo.json e di journal/",
+        "description: 159 caratteri contati, senza punto finale e senza cifre di una lettura che cambia ogni giorno; diversa da ogni altra pagina",
+        "keyword: principale «soggiorno minimo Capodanno hotel Roma» (intento dell'albergatore; «Capodanno hotel Roma» da sola porta il turista), 4 secondarie",
+        "related_intro e related: /journal/tre-errori-prezzo-vediamo-settimana-strutture/ (soggiorni minimi mai tolti) e /journal/calendario-roma-dodici-mesi-domanda-letti/ (date tra il 27 dicembre e il 2 gennaio con regole di soggiorno minimo chiare); nessuno ripete i collegamenti del corpo",
+        "Apertura, prima frase: «A Roma la notte di Capodanno ha già quasi metà degli alberghi fuori dalle ricerche di una notte sola» diventa «A Roma la notte di Capodanno non è più prenotabile per una notte sola in quasi metà degli hotel: sono pieni, non la vendono su Booking o chiedono un soggiorno minimo», per inserire la keyword; accoglie anche la segnalazione del revenue manager (prenotabilità, non visibilità). Fatti, numeri e fonti invariati: i tre casi sono quelli del metodo nel corpo",
+        "Corpo, secondo h3: «Il 30 dicembre e il 1° gennaio: nessun movimento in due settimane» diventa «Hotel di Roma e soggiorno minimo a Capodanno: le notti accanto quasi ferme», per la keyword in un h3 e con la parola esatta indicata dal revenue manager (+4 e +8 non sono «nessun movimento»)",
+        "Collegamenti interni del corpo controllati: 2 naturali (/osservatorio/, /journal/ponte-immacolata-hotel-roma-soggiorno-minimo/, pubblicato su main), più la chiusura su /revenue-management/ che non si conta; nessuno verso articoli della giornata o percorsi /osservatorio/<slug>/"
+      ],
+      "segnalazioni": [
+        "Duplicato, tema: il tema delle feste è bloccato fino al 9/12 (NO-GO del 25/11, «Tema già trattato»). Nessun articolo pubblicato su Natale o Capodanno negli ultimi 14 giorni; nessuna keyword simile nel registro oltre a «feste hotel Roma» (25/11, scartata). La bozza del 25/11 aveva come tesi la posizione delle date e il confronto con le feste giubilari, con azioni di metodo (tariffa per notte, notte equivalente alla stessa distanza dall'arrivo, base del Giubileo, nessuno sconto su un pick-up lento); questa ha come tesi la prenotabilità per una notte sola del 31 contro le notti accanto e come azioni ricerca di prova sui canali, soggiorno minimo deciso sul pick-up del 30 e del 1° gennaio con una data di revisione, canale e commissione in euro del 31. Nessuna delle azioni del 25/11 ritorna",
+        "Duplicato, tesi e azioni negli ultimi 14 giorni (dal 23/11): nessun articolo pubblicato cita il soggiorno minimo; il confronto tra canali del 30/11 (voucher fiere: ricavo netto del contratto contro l'OTA) e la lettura per canale del 4/12 sono vicini all'azione 3 solo nel metodo generico. La «data di verifica» del soggiorno minimo è uscita il 3/11 (Sei Nazioni) e il soggiorno minimo l'8/11 (Immacolata, collegato nel corpo per differenza): fuori dai 14 giorni. Per questo niente veto",
+        "Da pesare al capo redattore: il fatto nuovo è una lettura della disponibilità su Booking, non un dato sulle prenotazioni o sugli arrivi; il 25/11 chiedeva «un fatto con fonte affidabile sulla domanda di quelle notti» e citava come esempi EBTL, Federalberghi Roma, ENIT, Roma Capitale. Rispetta la lezione del 26/11 (14 letture, andamento del 31 diverso dalle notti accanto), ma il dato aggregato non distingue alberghi pieni da soggiorni minimi, come la bozza dichiara. Il NO-GO del 26/11 su Osservatorio e zona Termini (bloccato fino al 10/12) è un altro tema: non c'è sovrapposizione",
+        "Apertura, seconda e terza frase (fuori dal mio ambito): «in due settimane il numero non è cambiato» arrotonda +4 e +8 (meglio «è quasi fermo»); «sparire dalle ricerche della notte più cara» dice più del dato, che misura la prenotabilità (meglio «non risultare prenotabile nella notte più cara»), già segnalato dal revenue manager. Lo stesso per «non cambiano» nel box «In breve»",
+        "Per il virality director: il titolo di lavoro «la notte del 31 si restringe, il 30 dicembre e il 1° gennaio no» usa lo stesso schema di contrasto della description; va bene, ma il titolo-hook non deve ripetere il title_seo, che parte da «Soggiorno minimo a Capodanno»",
+        "SEO e stagionalità: l'articolo ha valore di ricerca solo fino al 31 dicembre; uno slug con «capodanno» resta occupato, e un articolo sul Capodanno del prossimo anno dovrà avere una parola che lo distingue"
+      ],
+      "ruolo_ricavia": "Per un albergatore che cerca come impostare il soggiorno minimo di Capodanno il passo successivo naturale è il servizio di revenue management (/revenue-management/), già nella chiusura: descrive l'aggiornamento quotidiano di tariffe, regole di soggiorno e mix dei canali nelle notti di picco"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare all'albergatore: la notte più richiesta delle feste si restringe mentre le notti accanto sono quasi ferme, e la decisione concreta è il soggiorno minimo del 31; titolo di tipo conseguenza (l'ultimo pubblicato, il 4/12, era una domanda), mood serio",
+      "correzioni": [
+        "titolo: il titolo di lavoro «Capodanno a Roma: la notte del 31 si restringe, il 30 dicembre e il 1° gennaio no» descriveva il mercato e non la decisione; ora «Capodanno a Roma: il soggiorno minimo sul 31 vale solo se vende il 30 o il 1° gennaio» (85 caratteri contati), tecnica conseguenza, mantenuto dal corpo («Se quel vincolo porta prenotazioni del 30 o del 1° gennaio, vale la rinuncia»), unico tra journal/, i 6 storici, tools/seo.json e gli scartati, diverso dal title_seo ma sullo stesso articolo",
+        "sottotitolo: scritto (231 caratteri), dice il fatto dell'Osservatorio con la parola esatta «quasi fermi» e cosa trova il lettore (tre controlli su soggiorno minimo, pick-up e canali), senza punto finale",
+        "mood: serio",
+        "alternative_titolo: tre tagli diversi dal titolo e tra loro: domanda (79 caratteri), dato con fonte nominata nel titolo (83), contrasto tra notti (86)",
+        "Frase citabile: «qualcuno le compra» diventa «l'ospite le compra» (soggetto preciso) e «toglie il tuo hotel dalla notte più cara» diventa «toglie il tuo hotel dalle prenotazioni di una notte sola nella notte più cara»: con un soggiorno minimo il tuo hotel vende comunque il 31 nei soggiorni di due notti, quindi la versione precedente diceva più del meccanismo (stessa segnalazione del revenue manager sull'apertura). Struttura di contrasto in due frasi mantenuta, senza numeri né nomi"
+      ],
+      "segnalazioni": [
+        "Apertura, seconda e terza frase (fuori dal mio ambito, già segnalato da revenue manager e SEO director e ancora nel testo): «in due settimane il numero non è cambiato» arrotonda +4 e +8, meglio «è quasi fermo»; «sparire dalle ricerche della notte più cara» dice più del dato, meglio «non risultare prenotabile per una notte sola nella notte più cara». Il titolo e il sottotitolo usano già le parole esatte",
+        "Box «In breve», terza voce (fuori dal mio ambito): «Le notti del 30 dicembre e del 1° gennaio non cambiano» arrotonda +4 e +8; il sottotitolo dice «quasi fermi»: meglio allineare il box",
+        "L'alternativa di tipo dato usa la lettura del 7 dicembre (514 su 990): se l'articolo esce dopo un'altra lettura, il numero resta corretto solo come dato datato del corpo; il titolo scelto non contiene cifre dell'Osservatorio per questo motivo",
+        "Tema delle feste bloccato fino al 9/12: dal punto di vista del racconto il taglio è nuovo rispetto al titolo scartato il 25/11 («Capodanno di venerdì: un pick-up lento a novembre non basta per abbassare le tariffe»): lì la tesi erano le tariffe e il pick-up lento, qui il soggiorno minimo e la prenotabilità per una notte sola; l'eccezione la decide il capo redattore"
+      ],
+      "ruolo_ricavia": "Il lettore ricorda una decisione, non un numero: il paragrafo Ricavia funziona se mostra la lettura del pick-up del 31 insieme al 30 dicembre e al 1° gennaio prima di confermare o togliere il soggiorno minimo, come già fa la chiusura"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED: il soggiorno minimo sul 31 vale solo se porta pick-up sul 30 dicembre e sul 1° gennaio, e lo dicono solo i dati del singolo hotel; azione 2 corretta nel meccanismo)",
+        "[x] Ogni numero ha fonte (tutti dall'Osservatorio Ricavia, ricontrollati da me su assets/data/indicatori.json, commit 5a6e321, e sulla storia del file dal 23/11: 514, 570, 56, 990, 735, 731, 711, 703, mediane 329, 237, 260; il 31 è il minimo di prenotabili e il massimo di mediana sulle 60 notti fino al 4 febbraio; nessuna stima)",
+        "[x] Fonti citate con link; nessuna copia (Osservatorio linkato su /osservatorio/ con data di lettura nel testo; fonte propria, valori aggregati di Roma, nessun hotel nominato, mediane su centinaia di alberghi)",
+        "[x] Ruolo di Ricavia presente (un paragrafo, pratiche 4.1 n. 1 e 2; il soggiorno minimo scritto come consiglio e non come servizio, perché non è una pratica dichiarata; chiusura su /revenue-management/)",
+        "[x] Regole di brand e di copy (dopo le correzioni di forma: frasi che arrotondavano +4 e +8 e che confondevano prenotabilità e visibilità, punto finale, tu al lettore, nessuna parola vietata)",
+        "[x] Tono coerente con la matrice (serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; tema delle feste bloccato fino al 9/12, ma la bozza porta il fatto chiesto dal NO-GO del 25/11, un fatto con fonte affidabile sulle notti delle feste, e tesi e azioni diverse: motivazione nella decisione)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate (Booking nominato solo come fonte della lettura)",
+        "[x] Rischi legali 9 ter (mediane come descrizione del mercato, nessun livello da applicare, nessun invito ad allinearsi: ogni azione sui dati del singolo hotel)",
+        "[x] Da 700 a 1.100 parole, struttura completa (1.079 parole contate come tools/journal.py, paragrafo Ricavia compreso; 4 h3, citazione, impatto, azioni, In breve)"
+      ],
+      "correzioni": [
+        "Apertura: «in due settimane il numero non è cambiato» diventa «in due settimane il numero è quasi fermo» (+4 il 30 dicembre, +8 il 1° gennaio)",
+        "Apertura: «sparire dalle ricerche della notte più cara» diventa «non risultare prenotabile per una notte sola nella notte più cara» (il dato misura la prenotabilità, non la visibilità)",
+        "In breve, terza voce: «non cambiano» diventa «sono quasi ferme»; quarta voce: «decide in quali ricerche compari» diventa «decide se sei prenotabile per una notte sola»",
+        "Metodo: «Un albergo risulta non prenotabile se è pieno…» diventa «può risultare non prenotabile perché è pieno…»: il caso del soggiorno minimo discende dal metodo dichiarato, il programma che legge Booking non è nel repository",
+        "«poco più della metà degli alberghi della città» diventa «degli alberghi seguiti dall'Osservatorio» (514 su 990 seguiti, non su tutti gli hotel di Roma)",
+        "Lunghezza: il corpo era di 1.169 parole con il paragrafo Ricavia (il giornalista ne indicava circa 970), oltre il limite; tolte frasi di contorno senza cambiare tesi, numeri e fonti: «Le notti accanto raccontano un'altra storia», il confronto con il 24 dicembre (873, 157 euro), la frase sul 2 gennaio (776), «Per il tuo hotel la differenza è concreta», nell'azione 3 la frase che ripeteva la voce dei costi di distribuzione. Ora 1.079 parole",
+        "Tolto un punto finale rimasto dopo il taglio nel paragrafo del 30 dicembre e del 1° gennaio",
+        "Paragrafo Ricavia riscritto: la bozza attribuiva a Ricavia la decisione delle regole di soggiorno, che non è una pratica dichiarata (ricavia.md, 4.2 B); ora pratiche 4.1 n. 1 e 2 e il soggiorno minimo come consiglio; tolta la frase sul mix dei canali per stare nel limite di parole (il canale è già nell'azione 3)"
+      ],
+      "segnalazioni": [
+        "Eccezione al blocco del tema delle feste (fino al 9/12): accolta, motivazione in decisione-capo-redattore.md. Il registro tiene il NO-GO del 25/11; questa voce ha un tema diverso",
+        "Editore: chiedere a Ricavia di confermare come il programma dell'Osservatorio conta un albergo con soggiorno minimo nella ricerca di una notte; il testo lo scrive come caso possibile",
+        "Editore: le cifre sono la lettura del 7 dicembre, datata nel testo; se il merge avviene dopo altre letture non vanno aggiornate, perché restano dati datati",
+        "Editore: fonti.md cita ancora 24 dicembre e 2 gennaio, tolti dal corpo per lunghezza: nessun effetto sulla build",
+        "Art director: con copertina generata realistica la nota di 9 ter punto 2 porta il corpo a 1.086 parole, sotto il limite; la libreria non ha foto di Roma nelle feste (nota del 25/11)",
+        "Azione 1 vicina come tecnica alla prova di prenotazione del 24/11 (soggiorno di quattro notti attraverso un picco): oggetto diverso (soggiorno minimo e prenotabilità di una notte), la tengo"
+      ],
+      "ruolo_ricavia": "Fuse le proposte di giornalista, revenue manager e virality director: aggiornamento quotidiano di tariffe e disponibilità e controllo settimanale del pick-up, con il 31 letto accanto al 30 dicembre e al 1° gennaio; il soggiorno minimo come consiglio"
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "Copertina scelta con mood serio: foto vera dall'archivio stock di Magnific (via della Conciliazione e San Pietro di notte), perché la libreria non ha foto di Roma di notte o nelle feste e le foto di Capodanno dell'archivio (fuochi d'artificio) non reggono mood e palette",
+      "correzioni": [
+        "immagine.fonte: stock, id 47864620 («Rome vatican at night», premium, non generata con AI), guardata in anteprima: nessuna persona riconoscibile (auto in lunga esposizione), nessun logo, nessuna scritta leggibile, blu notte dominante",
+        "Libreria scartata come prima fonte: nessuna foto pertinente alla notte di Capodanno a Roma (nota del 25/11 confermata); le foto di Roma della libreria sono tutte di giorno",
+        "Stock gratuito scartato: San Pietro di notte (160604481) ha un cielo con la Via Lattea poco credibile sopra Roma e luce calda dominante; Piazza Navona di notte (160604231) ha transenne bianche e rosse in primo piano; i fuochi d'artificio su Colosseo e Navona (40472586, 175139708, premium) hanno colori rossi e un tono di festa fuori dal mood serio; le luci di festa su strade e canali (13069677, 426019997) non sono di Roma o hanno arancio dominante. Per questo una foto premium",
+        "immagine.libreria (riserva): assets/img/0e01261517.webp, Colosseo e centro di Roma dall'alto, non usata come riserva negli ultimi 10 articoli (ultimo uso 18/11); alt_libreria scritto guardando il file",
+        "Ritaglio per l'editore: la cupola sta nella parte alta dell'anteprima (3:2), quindi il 16:9 e il social 1200×630 vanno ritagliati togliendo il selciato in basso, non il cielo sopra la cupola",
+        "Nessuna nota AI in articolo.html: la foto è vera (regole comuni 9 ter, punto 2); il corpo è di 1.079 parole"
+      ],
+      "segnalazioni": [
+        "Libreria: manca una foto di Roma di notte e una delle feste di fine anno senza persone (seconda segnalazione dopo il 25/11), utile per i prossimi articoli su Natale, Capodanno ed eventi serali",
+        "La foto mostra San Pietro e via della Conciliazione, non un luogo legato al Capodanno: racconta la città di notte, non la festa. È una scelta voluta per il mood serio; se la persona di Ricavia preferisce un soggetto senza riferimento vaticano, la riserva è il Colosseo dall'alto",
+        "Foto premium: costa più crediti della gratuita (150 contro 40); scelta perché nessuna foto gratuita adatta"
+      ],
+      "ruolo_ricavia": "Dal punto di vista visivo Ricavia guarda la notte del 31 come una notte di lavoro da leggere con i dati, non come una festa: la copertina mostra Roma di notte, ferma e ordinata, senza fuochi d'artificio"
+    }
+  ],
+  "slug": "capodanno-hotel-roma-soggiorno-minimo",
+  "title_seo": "Soggiorno minimo a Capodanno negli hotel di Roma · Ricavia",
+  "description": "Capodanno a Roma: calano gli hotel prenotabili per la sola notte del 31, non il 30 e il 1° gennaio. Quando il soggiorno minimo del tuo hotel porta notti in più",
+  "keyword": {
+    "principale": "soggiorno minimo Capodanno hotel Roma",
+    "secondarie": [
+      "notte del 31 dicembre hotel Roma",
+      "disponibilità hotel Roma Capodanno",
+      "pick-up notti di Capodanno",
+      "Osservatorio prezzi hotel Roma"
+    ]
+  },
+  "related_intro": "Per decidere le regole di soggiorno delle notti di picco, approfondisci",
+  "related": [
+    {
+      "label": "le regole di soggiorno dimenticate tra i tre errori di prezzo",
+      "url": "/journal/tre-errori-prezzo-vediamo-settimana-strutture/"
+    },
+    {
+      "label": "le date di fine anno nel calendario della domanda di Roma",
+      "url": "/journal/calendario-roma-dodici-mesi-domanda-letti/"
+    }
+  ],
+  "sottotitolo": "Nell'Osservatorio Ricavia la notte del 31 perde alberghi prenotabili per una notte sola, mentre il 30 dicembre e il 1° gennaio sono quasi fermi. Tre controlli per decidere il soggiorno minimo con il pick-up e i canali del tuo hotel",
+  "mood": {
+    "scelta": "serio",
+    "perche": "La notizia sta in due righe della matrice: dati di mercato (serio o provocatorio) ed evento di calendario (serio, divertente o ironico); vale l'intersezione più restrittiva, serio, e il corpo ha un registro di servizio su una decisione concreta (soggiorno minimo e pick-up) senza spazio per l'ironia"
+  },
+  "alternative_titolo": [
+    "Notte del 31: con il soggiorno minimo vendi notti in più o perdi la notte sola?",
+    "Osservatorio Ricavia: 514 hotel di Roma su 990 prenotabili per una notte sola il 31",
+    "Capodanno a Roma: meno hotel prenotabili il 31, quasi gli stessi il 30 e il 1° gennaio"
+  ],
+  "immagine": {
+    "fonte": "stock",
+    "stock": {
+      "id": 47864620,
+      "titolo": "Rome vatican at night",
+      "anteprima": "https://img.magnific.com/premium-photo/rome-vatican-night_950347-6.jpg"
+    },
+    "prompt": null,
+    "scheda": "Soggetto: via della Conciliazione di notte, vista dal livello della strada, con le due file di lampioni accesi che portano alla cupola di San Pietro illuminata in fondo; le auto in movimento sono scie sfocate, nessuna persona riconoscibile, nessun marchio. Inquadratura: centrale e simmetrica, prospettiva che chiude sulla cupola, ampio selciato in primo piano. Luce: notte, lunga esposizione, lampioni azzurro-bianchi e facciata calda della basilica come unico accento. Palette: blu notte e azzurro dominanti, in tono con il gradiente del brand; piccoli accenti rossi (fanali, due cartelli stradali) solo come dettaglio. Atmosfera: seria e statica, la notte di Roma senza festa né fuochi d'artificio",
+    "libreria": "assets/img/0e01261517.webp",
+    "alt_libreria": "Il Colosseo e il centro di Roma visti dall'alto in una giornata limpida, con l'Arco di Costantino in primo piano e le colline sullo sfondo",
+    "testo_sovrapposto": null
+  },
+  "alt": "Via della Conciliazione di notte con i lampioni accesi e la cupola di San Pietro illuminata in fondo, attraversata dalle scie delle auto",
+  "data": "2026-12-07",
+  "autore": "Tito · Redazione Ricavia"
+}
