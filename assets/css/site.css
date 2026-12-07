@@ -6755,3 +6755,5 @@ main.jr-pgm .jr-arp{padding-top:0!important}
 .ck-b{display:flex;gap:8px;flex:0 0 auto}
 .ck .ck-no{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.28)}
 @media (max-width:560px){.ck .ck-b{gap:6px}}
+/* su mobile il tasto fisso "Hotel Score gratuito" si nasconde finché il banner dei cookie è aperto */
+html:has(.ck.on) .z-mbar{display:none!important}
