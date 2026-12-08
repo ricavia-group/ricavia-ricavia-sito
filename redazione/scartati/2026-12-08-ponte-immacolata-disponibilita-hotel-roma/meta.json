@@ -1,0 +1,179 @@
+{
+  "titolo": "Ponte dell'Immacolata nei dati: a Roma è cambiata la domenica, non il lunedì di ferie",
+  "tesi": "Nell'Osservatorio Ricavia, con letture su Booking la sera prima di ogni notte, nel ponte dell'Immacolata la notte che si è scostata di più da una settimana normale è domenica 6 dicembre (alberghi di Roma non prenotabili per una notte sola dal 10,6% e 12,8% delle due domeniche precedenti al 42,8%, prezzo mediano da 108 a 163 euro), mentre lunedì 7, il giorno di ferie, si è scostato poco dai lunedì normali (21,4% contro 20,8% e 10,1%): in questo ponte la disponibilità è scesa nel fine settimana e nella domenica, non nella notte del giorno di ferie; il dato misura la disponibilità (pieni, fuori vendita o con soggiorno minimo), non le camere vendute. Per Pasqua 2027, un ponte di tre giorni e non di quattro, il tuo hotel dà oggi alla domenica 28 marzo una tariffa dedicata distinta dalle domeniche normali, decide con il pick-up confrontato con il sabato alla stessa distanza dall'arrivo se trattarla come notte di picco e non estende in automatico tariffa e soggiorno minimo del fine settimana alla notte di Pasquetta, che precede un giorno lavorativo",
+  "tema": "osservatorio-consuntivo-ponte-immacolata-2026-domenica-pasqua-2027",
+  "categoria": "dati",
+  "fonti": [
+    {
+      "titolo": "Osservatorio · serie delle notti lette la sera prima (alberghi non prenotabili e prezzo mediano), prezzi letti su Booking dal 21 novembre al 7 dicembre 2026",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-08"
+    },
+    {
+      "titolo": "Osservatorio · calendario delle notti, alberghi prenotabili per il 5, 6 e 7 dicembre letti dal 23 novembre al 6 dicembre 2026",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-08"
+    },
+    {
+      "titolo": "Ponte dell'Immacolata a Roma: il soggiorno minimo parte dal venerdì o dal sabato?",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/journal/ponte-immacolata-hotel-roma-soggiorno-minimo/",
+      "data": "2026-12-08"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Unica notizia di oggi che supera i tre filtri e le regole sulle fonti: consuntivo del ponte con dati propri dell'Osservatorio letti alla stessa distanza dall'arrivo, con un'applicazione a Pasqua 2027 (finestra di 3-4 mesi)",
+      "correzioni": [],
+      "segnalazioni": [
+        "Rischio fotocopia da valutare: ieri (7 dicembre) è uscito un articolo costruito sull'Osservatorio e sul soggiorno minimo (capodanno-hotel-roma-soggiorno-minimo). Ho scelto categoria «prezzi», una tesi diversa (quale notte del ponte cambia rispetto alla settimana normale) e azioni sulla tariffa della domenica, non sul soggiorno minimo; il capo redattore decide se due articoli dell'Osservatorio in due giorni sono troppi",
+        "L'applicazione a Pasqua è un'analogia, non un dato: la domenica 6 dicembre precedeva un giorno di ferie, la domenica 28 marzo precede un lunedì festivo per tutti e ha in più la domanda religiosa. L'ho scritta come condizione e rimandata al pick-up del singolo hotel; il revenue manager valuti se l'intensità «alta» sull'occupazione è eccessiva",
+        "Le mediane della serie serale cambiano con gli alberghi ancora prenotabili (regola dell'Osservatorio): nel testo le uso solo come descrizione del mercato, mai come livello da applicare; non scrivo che gli alberghi hanno abbassato le tariffe del lunedì 7 anche se la mediana del calendario è scesa da 163 a 141 euro, perché il campione cambia",
+        "Il confronto con un solo lunedì e una sola domenica normali (più una seconda domenica) è stretto: la serie dell'Osservatorio parte dal 22 novembre",
+        "Il venerdì 4 dicembre (17,3% contro 30,2%) cade nel giorno dello sciopero generale: nel testo non attribuisco la differenza allo sciopero",
+        "Paragrafo Ricavia non scritto: per regole-comuni.md sezione 5 si scrive solo per le bozze che arrivano al GO, e la regola comune prevale sul manuale",
+        "Collegamenti interni nel corpo: /osservatorio/ e /journal/ponte-immacolata-hotel-roma-soggiorno-minimo/ (articolo di novembre sullo stesso ponte, da cui viene anche il dato sullo sciopero)"
+      ],
+      "ruolo_ricavia": "Ricavia controlla ogni settimana il pick-up e l'occupazione a 90 giorni: per Pasqua 2027 mette la domenica 28 marzo accanto al sabato alla stessa distanza dall'arrivo prima di decidere se trattarla come notte di picco"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "DA RIVEDERE",
+      "motivo": "Numeri dell'Osservatorio verificati e tesi sul ponte corretta, ma il corpo leggeva la quota di alberghi non prenotabili come notti piene e confrontava il lunedì 7 con un solo lunedì; corretti, insieme a un trasferimento a Pasqua troppo forte (occupazione «alta» da un solo ponte di forma diversa); la valutazione del rischio fotocopia sulle azioni spetta al capo redattore",
+      "correzioni": [
+        "Verificati sul file indicatori.json e sui commit «Indicatori del giorno» dal 23 novembre all'8 dicembre tutti i valori della serie serale (sabato 59,7%/178 contro 37,0%/134; domenica 42,8%/163 contro 10,6%/108 e 12,8%/138; lunedì 21,4%/136; martedì 8,0%) e del calendario (sabato 5: 672 → 491; lunedì 7: 857 → 800; 990 alberghi seguiti): tutti corrispondono",
+        "Tesi in meta.json riscritta: il dato misura la disponibilità e non le camere vendute; il lunedì 7 confrontato con entrambi i lunedì normali; la regola generale «un ponte compra…» limitata a questo ponte; aggiunta la differenza tra un ponte di quattro giorni e Pasqua, che ne dura tre, e l'azione sulla notte di Pasquetta",
+        "Corpo, sabato 5: «È stata la notte più piena del ponte» → «È stata la notte del ponte con meno alberghi prenotabili» (non prenotabile comprende anche fuori vendita e soggiorno minimo); stessa correzione nella voce di «In breve»",
+        "Corpo, domenica 6: «quadruplicata» → «quadruplicata rispetto a domenica 29 novembre» (da 10,6% a 42,8% è circa quattro volte; rispetto al 12,8% del 22 novembre è circa tre volte)",
+        "Corpo, lunedì 7: «si è comportata come un lunedì qualsiasi: il 21,4% … contro il 20,8% di lunedì 23 novembre» → «si è scostata poco dai lunedì normali: il 21,4% … contro il 20,8% di lunedì 23 novembre e il 10,1% di lunedì 30 novembre» (il confronto con un solo lunedì era selettivo: il dato del 30 novembre era nella scheda fonti)",
+        "Corpo: «La domanda del ponte ha comprato il fine settimana e una parte della domenica, molto meno il lunedì» → «Il ponte ha ridotto la disponibilità del fine settimana e di una parte della domenica, molto meno quella del lunedì» (l'Osservatorio non misura gli acquisti)",
+        "Impatto, occupazione: intensità da «alta» a «media», con la ragione (un solo ponte di quattro giorni contro Pasqua di tre, conferma solo dal pick-up del tuo hotel)",
+        "Impatto, pick-up: finestra da «notti dal 26 al 29 marzo» a «dal 26 al 28 marzo» (la notte del 29 precede un giorno lavorativo ed è trattata a parte nelle azioni); ragionamento riscritto",
+        "Impatto, ADR: aggiunto che la mediana descrive il mercato",
+        "Cosa fare adesso: azioni 2 e 3 unite (tariffa dedicata della domenica e controllo settimanale del pick-up contro il sabato); «Apri oggi la notte» → «Imposta oggi … una tariffa propria»; nuova azione 3 sulla notte di Pasquetta, ricavata dal lunedì 7 dei dati; azione 1 con il controllo del proprio soggiorno minimo sulla domenica, perché l'Osservatorio conta come non prenotabile anche quel caso"
+      ],
+      "segnalazioni": [
+        "Fattore non nominato nel corpo: dal 4 all'8 dicembre la Nuvola dell'EUR ospitava Più libri più liberi (lo dice l'articolo di novembre già collegato, con fonte turismoroma.it). Il dato aggregato non separa la domanda del ponte da quella della fiera, e a Pasqua la fiera non c'è: il giornalista o il capo redattore valutino una frase nel corpo; non l'ho aggiunta perché è un fatto nuovo fuori dalle mie sezioni",
+        "Soggiorno minimo come fattore della domenica: l'articolo di novembre consigliava un soggiorno minimo calcolato sugli arrivi del sabato; se molti alberghi lo hanno applicato anche alla domenica, una parte del salto del 42,8% è chiusura delle prenotazioni di una notte sola e non camere vendute. Il corpo lo dice nella definizione; l'ho ripreso nell'azione 1, il resto è da tenere presente nel titolo («è cambiata la domenica» regge, «la domenica si è riempita» non reggerebbe)",
+        "Il trasferimento a Pasqua è un'analogia da un solo ponte: la domenica 6 precedeva un giorno di ferie con un festivo dopo, la domenica 28 marzo precede l'ultimo giorno libero (Pasquetta), come il lunedì 7 che invece si è scostato poco. La lettura è quindi ambivalente; l'ho scritta solo come condizione, con intensità media e conferma sul pick-up. Pasqua ha in più la domanda religiosa e straniera, su cui nessuna fonte dell'articolo dice nulla",
+        "Rischio fotocopia sulle azioni (lezione del 2026-11-25): «tariffa dedicata alla notte» e «pick-up confrontato alla stessa distanza dall'arrivo» sono già uscite negli ultimi 14 giorni; il fatto nuovo qui è il consuntivo con dati propri, letti alla stessa distanza dall'arrivo e con più notti uguali di confronto (lezione del 2026-11-26 rispettata). Azioni 1 e 3 sono nuove. Decide il capo redattore, anche sul secondo articolo dell'Osservatorio in due giorni",
+        "Frase citabile (ambito del virality director): «Un ponte non riempie il giorno di ferie. Riempie la notte che di solito si vende meno» generalizza da un solo ponte e usa «riempie» per un dato di disponibilità; suggerisco una formulazione limitata a questo ponte e senza «riempie»",
+        "Titolo h3 «Lunedì 7 dicembre: un lunedì come gli altri» (non mio): regge rispetto al 23 novembre, meno rispetto al 30 novembre (21,4% contro 10,1%); valutare «un lunedì vicino agli altri»",
+        "Il venerdì 4 (17,3% contro 30,2%) e lo sciopero: il corpo non attribuisce la differenza, correttamente. Le fonti primarie dello sciopero (CGSSE e MIT) oggi erano in errore; il fatto è di contorno e viene dall'articolo Ricavia di novembre",
+        "Paragrafo Ricavia non presente: da scrivere solo con GO (regole-comuni.md, sezione 5)"
+      ],
+      "ruolo_ricavia": "Ricavia controlla ogni settimana il pick-up e l'occupazione a 90 giorni: dopo un ponte rilegge notte per notte camere vendute e regole di soggiorno minimo, e per Pasqua 2027 mette la domenica 28 marzo accanto al sabato, alla stessa distanza dall'arrivo, prima di decidere se trattarla come notte di picco"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Nessuna cannibalizzazione: l'articolo del 8 novembre sullo stesso ponte (fuori dai 14 giorni) era una previsione su tariffe e soggiorno minimo, questo è un consuntivo con dati propri; keyword, title, description e slug distinti da ogni altra pagina e collegamenti interni nel corpo nel numero giusto",
+      "correzioni": [
+        "slug: ponte-immacolata-disponibilita-hotel-roma (5 parole, senza giorni né date; quello della cartella conteneva «domenica»); unico rispetto a tools/seo.json, journal/, registro e scartati",
+        "categoria: «prezzi» → «dati»: la causa della notizia è la lettura dell'Osservatorio, non un movimento di prezzo (stessa scelta dell'articolo del 7 dicembre basato sull'Osservatorio)",
+        "title_seo: «Disponibilità hotel a Roma nel ponte Immacolata · Ricavia» (57 caratteri, contati), keyword all'inizio, diverso da «Ponte Immacolata e hotel a Roma: tariffe per notte · Ricavia» dell'8 novembre",
+        "description: 157 caratteri, contati, senza punto finale e senza cifre provvisorie",
+        "keyword principale «disponibilità hotel Roma ponte Immacolata», scelta per non competere con «ponte dell'Immacolata hotel Roma» dell'8 novembre; 4 secondarie",
+        "related_intro e related: calendario della domanda di Roma (ponti e Pasqua) e articolo del 7 dicembre sul soggiorno minimo a Capodanno; nessuno ripete i due collegamenti del corpo",
+        "Apertura, prima frase: «a Roma i dati raccontano» → «a Roma i dati sulla disponibilità degli hotel raccontano» (keyword nell'apertura, nessun fatto, numero o fonte cambiati)",
+        "h3: «Ponte dell'Immacolata a Roma: le notti di sabato 5 e domenica 6» → «Ponte dell'Immacolata a Roma: disponibilità degli hotel nelle notti di sabato 5 e domenica 6» (keyword in un h3, struttura originale mantenuta)",
+        "Collegamenti interni naturali nel corpo controllati: 2 (/osservatorio/ e /journal/ponte-immacolata-hotel-roma-soggiorno-minimo/), entrambi verso pagine esistenti su main, nella forma corretta"
+      ],
+      "segnalazioni": [
+        "Confronto per i doppioni: ponte-immacolata-hotel-roma-soggiorno-minimo (8 novembre, 30 giorni fa) ha stesso ponte ma tesi previsionale su tariffa per notte e soggiorno minimo; capodanno-hotel-roma-soggiorno-minimo (7 dicembre) usa l'Osservatorio ma su un'altra notte e un altro vincolo; feste-natale-capodanno-hotel-roma (NO-GO, bloccato fino al 9 dicembre) riguarda Natale e Capodanno, non questo ponte né Pasqua. Tesi nuova sul piano SEO, nessun veto. Resta al capo redattore la lezione del 25 novembre per la parte su Pasqua: per le notti di Pasqua non c'è ancora un dato con fonte, solo l'analogia con questo ponte, e le azioni «tariffa dedicata» e «pick-up alla stessa distanza dall'arrivo» sono già uscite negli ultimi 14 giorni",
+        "Secondo articolo costruito sull'Osservatorio in due giorni (con quello del 7 dicembre): categoria uguale («dati») perché è quella corretta; il rischio fotocopia lo valuta il capo redattore",
+        "h3 «Lunedì 7 dicembre: un lunedì come gli altri» (fuori dal mio ambito, ho già usato l'unico h3 per la keyword): concordo con il revenue manager che regge rispetto al 23 novembre ma meno rispetto al 30 novembre (21,4% contro 10,1%)",
+        "Citazione dell'Osservatorio: la regola chiede «Osservatorio Ricavia, prezzi letti su Booking il GG mese AAAA»; nel corpo la data di lettura è esplicita solo per sabato 5 («la sera del 4»), per le altre notti è implicita nel metodo («la sera prima»). Il giornalista o il capo redattore valutino se basta",
+        "Paragrafo Ricavia assente (si scrive solo con GO): il collegamento di chiusura non si conta tra i due naturali del corpo"
+      ],
+      "ruolo_ricavia": "Chi arriva a questo articolo cerca come leggere un ponte nei propri numeri: il passo successivo naturale è la pagina /revenue-management/, dove Ricavia descrive il calendario con una tariffa per ogni data e il controllo settimanale del pick-up; in alternativa, per variare rispetto al 7 dicembre, /hotel-score/ per una prima lettura dei dati del proprio hotel"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare: il consuntivo ribalta l'attesa (il giorno di ferie che crea il ponte si è scostato poco, la domenica molto) con dati propri letti alla stessa distanza dall'arrivo; titolo, sottotitolo e frase citabile ora restano dentro ciò che il dato misura, cioè la disponibilità",
+      "correzioni": [
+        "titolo: «Ponte dell'Immacolata nei dati: a Roma è cambiata la domenica, non il lunedì» → «Ponte dell'Immacolata nei dati: a Roma è cambiata la domenica, non il lunedì di ferie» (85 caratteri; tecnica contrasto; «di ferie» dice perché il lunedì contava; «è cambiata» e non «si è riempita», come chiesto dal revenue manager)",
+        "sottotitolo scritto (mancava): metodo dell'Osservatorio (lettura la sera prima, confronto con le settimane normali) e cosa trova il lettore (rilettura dei propri dati, tariffa della domenica di Pasqua 2027), senza numeri e senza punto finale",
+        "mood: serio",
+        "alternative_titolo: domanda (tariffa della domenica di Pasqua, 90 caratteri), dato con fonte nel titolo (42,8% per l'Osservatorio Ricavia, dato definitivo della serie serale, 83), conseguenza (il lunedì di ferie ha cambiato poco, per Pasqua 2027 guarda la domenica 28 marzo, 89)",
+        "blockquote: «Un ponte non riempie il giorno di ferie. Riempie la notte che di solito si vende meno» → «In questo ponte il giorno di ferie ha cambiato poco la disponibilità. La differenza è arrivata la domenica, una delle notti di solito più libere» (limitata a questo ponte, «disponibilità» al posto di «riempie», niente «si vende»; «una delle notti di solito più libere» riprende «una delle notti più deboli» del corpo, perché il lunedì 30 novembre, 10,1%, era più libero della domenica 29, 10,6%)"
+      ],
+      "segnalazioni": [
+        "Varietà dei titoli: l'unico altro titolo che apre con «Ponte dell'Immacolata» è quello dell'8 novembre, di tipo domanda e fuori dai 14 giorni; gli ultimi titoli usciti sono di tipo domanda (4 dicembre) e condizione (7 dicembre): il contrasto non ripete il tipo dei giorni precedenti",
+        "Titolo-hook e title_seo descrivono lo stesso articolo (disponibilità degli hotel nel ponte): nessun allineamento necessario",
+        "Il titolo non promette nulla su Pasqua: l'analogia è condizionata e ambivalente (revenue manager), quindi Pasqua compare solo nel sottotitolo come tema della seconda parte e in un'alternativa; se il capo redattore preferisce l'alternativa di tipo conseguenza, «guarda la domenica 28 marzo» regge solo come invito al controllo del pick-up, non come previsione",
+        "h3 «Lunedì 7 dicembre: un lunedì come gli altri» (non mio): concordo con revenue manager e SEO director, «un lunedì vicino agli altri» o «poco diverso dai lunedì normali» sarebbe più fedele al confronto con il 30 novembre; lo lascio al capo redattore",
+        "Secondo articolo costruito sull'Osservatorio in due giorni: sul piano del racconto il taglio è diverso (consuntivo con sorpresa, non vincolo di soggiorno), ma il rischio fotocopia lo decide il capo redattore"
+      ],
+      "ruolo_ricavia": "Dopo un ponte Ricavia rilegge notte per notte camere vendute, pick-up e regole di soggiorno minimo, perché la notte che sorprende non è sempre quella del calendario: per Pasqua 2027 mette la domenica 28 marzo accanto al sabato, alla stessa distanza dall'arrivo, prima di decidere la tariffa"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "NO-GO",
+      "motivo": "Tema già trattato",
+      "correzioni": [],
+      "segnalazioni": [
+        "Dati verificati e corretti: serie serale di indicatori.json su main e calendario nei commit «Indicatori del giorno» (sabato 5: 672 → 491; domenica 6: 769 → 629; lunedì 7: 857 → 800); non è «dati non verificabili»",
+        "Il consuntivo conferma la previsione dell'articolo dell'8 novembre sullo stesso ponte (occupazione ↑ media il 5 e il 6, bassa il 7): apertura e titolo presentano come sorpresa un risultato atteso, e il contrasto «la domenica, non il lunedì di ferie» sbaglia il meccanismo, perché il giorno di ferie del lunedì agisce proprio sulla notte della domenica",
+        "Il trasferimento a Pasqua 2027 contraddice i dati dell'articolo: la domenica 28 marzo è la notte prima dell'ultimo giorno libero, come il lunedì 7 che si è mosso poco; impatto (occupazione, ADR e RevPAR ↑ media il 28 marzo) e azioni 2 e 3 sono costruiti nel verso opposto, e l'azione 3 mette in parallelo la notte di Pasquetta (prima di un giorno lavorativo) con il lunedì 7 (prima di un festivo). Nessun fatto con fonte sulla domanda delle notti di Pasqua 2027",
+        "Azioni che guardano avanti già uscite negli ultimi 14 giorni (tariffa dedicata alla notte, pick-up confrontato con la notte accanto alla stessa distanza dall'arrivo: lezione e NO-GO del 25/11, articolo del 7/12 sul Capodanno); stesso impianto dell'Osservatorio e stessa doppia lettura «pieno o soggiorno minimo» dell'articolo di ieri. Nuova solo l'azione 1",
+        "Più libri più liberi (4-8 dicembre) non separato dalla domanda del ponte: a Pasqua la fiera non c'è",
+        "Due motivazioni possibili (tesi debole, tema già trattato): scelta la più pesante sul registro (manuale, sezione 5). Non è RIMANDA: il problema è di sostanza. Il SEO director non ha posto veto; il NO-GO è una decisione di merito",
+        "Registro: bloccato_fino 2026-12-22, fonte_nuova_richiesta false. Proponibile prima solo con un fatto nuovo con fonte sulla domanda delle notti di Pasqua 2027 a Roma (calendario della Sala Stampa vaticana per la Settimana Santa, dati di Aeroporti di Roma o delle compagnie sui voli di fine marzo, evento con data ufficiale nella settimana santa)",
+        "Riserva vuota: nessuna sostituzione. Oggi 0 GO: nessuna pull request, email «Oggi nessun articolo»",
+        "Lezione proposta in decisione-capo-redattore.md. Nessun paragrafo Ricavia: NO-GO"
+      ],
+      "griglia": [
+        "[ ] Tesi revenue chiara e corretta (revenue manager DA RIVEDERE; restano il contrasto del titolo che sbaglia il meccanismo e il trasferimento a Pasqua che contraddice i dati dell'articolo)",
+        "[x] Ogni numero ha fonte o è dichiarato stima Ricavia come intervallo (Osservatorio verificato su indicatori.json e sui commit giornalieri)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta (dati propri, collegamento a /osservatorio/ e all'articolo dell'8 novembre)",
+        "[ ] Ruolo di Ricavia presente, al massimo 2 paragrafi (non scritto: con NO-GO non si scrive)",
+        "[x] Regole di brand e di copy di CLAUDE.md rispettate (nessun problema di forma bloccante)",
+        "[x] Tono coerente con la matrice del mood (serio)",
+        "[ ] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED sui doppioni SEO, ma azioni e impianto ripetono il 25/11 e il 7/12)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali della sezione 9 ter (mediane descritte come mercato, azioni per il singolo hotel, nessun consiglio legale o fiscale)",
+        "[x] Da 700 a 1.100 parole, struttura completa (circa 985 parole, 4 h3, impatto, azioni, In breve)"
+      ],
+      "ruolo_ricavia": null
+    }
+  ],
+  "slug": "ponte-immacolata-disponibilita-hotel-roma",
+  "title_seo": "Disponibilità hotel a Roma nel ponte Immacolata · Ricavia",
+  "description": "Disponibilità degli hotel di Roma nel ponte dell'Immacolata: è cambiata la domenica, non il lunedì. Cosa rileggere nei tuoi dati e la tariffa per Pasqua 2027",
+  "keyword": {
+    "principale": "disponibilità hotel Roma ponte Immacolata",
+    "secondarie": [
+      "domenica del ponte hotel Roma",
+      "tariffa domenica di Pasqua hotel",
+      "pick-up Pasqua 2027 hotel Roma",
+      "Osservatorio prezzi hotel Roma"
+    ]
+  },
+  "related_intro": "Per decidere tariffe e regole di soggiorno dei ponti, approfondisci",
+  "related": [
+    {
+      "label": "i ponti e la Pasqua nel calendario della domanda di Roma",
+      "url": "/journal/calendario-roma-dodici-mesi-domanda-letti/"
+    },
+    {
+      "label": "il soggiorno minimo sulla notte di Capodanno",
+      "url": "/journal/capodanno-hotel-roma-soggiorno-minimo/"
+    }
+  ],
+  "sottotitolo": "Le letture dell'Osservatorio Ricavia, fatte la sera prima di ogni notte, mettono a confronto il ponte con le settimane normali. Cosa rileggere nei tuoi dati e come decidere la tariffa della domenica di Pasqua 2027",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Consuntivo di un ponte con dati propri dell'Osservatorio: riga «dati economici, mercati» (serio o provocatorio) o «eventi» (serio, divertente, ironico); il corpo ha un registro tecnico e prudente, con un'analogia condizionata su Pasqua, e un tono provocatorio esagererebbe un dato di disponibilità letto su un solo ponte"
+  },
+  "alternative_titolo": [
+    "Dopo l'Immacolata, la domenica di Pasqua merita una tariffa diversa dalle altre domeniche?",
+    "Osservatorio Ricavia: domenica del ponte, 42,8% di alberghi di Roma non prenotabili",
+    "Il lunedì di ferie ha cambiato poco il ponte: per Pasqua 2027 guarda la domenica 28 marzo"
+  ]
+}

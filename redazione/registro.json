@@ -526,5 +526,17 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": true
+  },
+  {
+    "data": "2026-12-08",
+    "slug": "ponte-immacolata-disponibilita-hotel-roma",
+    "tema": "osservatorio-consuntivo-ponte-immacolata-2026-domenica-pasqua-2027",
+    "keyword": "disponibilità hotel Roma ponte Immacolata",
+    "categoria": "dati",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2026-12-22",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
