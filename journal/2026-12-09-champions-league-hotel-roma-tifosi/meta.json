@@ -1,0 +1,225 @@
+{
+  "titolo": "Roma-Lille il 27 gennaio: i tifosi francesi possono prenotare a classifica nota",
+  "tema": "champions-league-roma-lille-27-gennaio-2027",
+  "categoria": "eventi",
+  "tesi": "La partita Roma-Lille di mercoledì 27 gennaio 2027 alle 21 all'Olimpico, ultima giornata della fase campionato di Champions League, porta su una notte feriale di bassa stagione una domanda straniera piccola ma reale (il regolamento UEFA riserva ai tifosi ospiti almeno il 5% della capienza, cioè circa 3.000 biglietti con i 60.000 posti indicati da Il Post: è la dimensione del settore ospiti, non il numero di tifosi che arriveranno) che arriva tardi: molti tifosi del Lille possono decidere se partire quando conoscono la classifica dopo la settima giornata, che per la Roma si gioca il 19 gennaio, e il club ospite può restituire i biglietti invenduti fino a sette giorni prima, quindi il pick-up della notte del 27 può concentrarsi nell'ultima settimana, al contrario dei concerti esauriti da mesi come quello del 26 al Palazzo dello Sport. Il tuo hotel non cambia oggi la tariffa, ma segna la notte, fissa al 21 gennaio la decisione, legge dal 20 gennaio il pick-up dalla Francia contro un mercoledì di gennaio dell'anno scorso senza eventi, alla stessa distanza dall'arrivo, e tiene camere vendibili per l'ultima settimana invece di chiudere la notte a dicembre con tariffe scontate o gruppi",
+  "fonti": [
+    {
+      "titolo": "UEFA Champions League schedule",
+      "editore": "AS Roma",
+      "url": "https://www.asroma.com/en/news/75819/uefa-champions-league-schedule",
+      "data": "2026-12-09"
+    },
+    {
+      "titolo": "Regulations of the UEFA Champions League 2026/27, Article 45 Visiting team tickets",
+      "editore": "UEFA",
+      "url": "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-45-Visiting-team-tickets-Online",
+      "data": "2026-12-09"
+    },
+    {
+      "titolo": "New format for Champions League post-2024: Responses to key questions",
+      "editore": "UEFA",
+      "url": "https://www.uefa.com/uefachampionsleague/news/0268-12157d69ce2d-9f011c70f6fa-1000--new-format-for-champions-league-post-2024-responses-to-key-que/",
+      "data": "2026-12-09"
+    },
+    {
+      "titolo": "Stadio Olimpico, il progetto di riqualificazione per gli Europei 2032",
+      "editore": "Il Post",
+      "url": "https://ilpost.it/2026/10/07/stadio-olimpico-roma-riqualificazione-europei-2032",
+      "data": "2026-12-09"
+    },
+    {
+      "titolo": "Max Forever palasport 26 · Stessa storia stesso posto stesso bar",
+      "editore": "Vivo Concerti",
+      "url": "https://www.vivoconcerti.com/roster/max-pezzali/max-forever-palasport-26-stessa-storia-stesso-posto-stesso-bar",
+      "data": "2026-12-09"
+    },
+    {
+      "titolo": "Osservatorio · calendario delle notti, prezzi letti su Booking il 9 dicembre 2026",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-09"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Evento con fonte primaria (AS Roma, UEFA) e con un dato verificabile sui partecipanti da fuori città (quota ospiti del regolamento UEFA), più un meccanismo che i 14 giorni precedenti non hanno: domanda a lead time breve, decisa dalla classifica, invece di pubblico con biglietti venduti da mesi",
+      "correzioni": [],
+      "segnalazioni": [
+        "Lezioni del 19/11 e del 2/12: l'evento ha sede (Olimpico) e un dato con fonte sui partecipanti da fuori Roma (almeno il 5% della capienza ai tifosi ospiti, art. 45.01 del regolamento UEFA 2026/27); resta ignoto quanti tifosi dormono a Roma e in quali zone, e il testo lo dice",
+        "Rischio fotocopia da controllare (SEO director): l'articolo del 17/11 sui concerti di gennaio al Palazzo dello Sport (fuori dai 14 giorni) ha tesi 'notte feriale di gennaio con domanda in più'; questa bozza lo cita per differenza e cambia meccanismo e azioni (data della decisione dopo la settima giornata, pick-up dalla Francia nell'ultima settimana, camere tenute per la vendita tardiva, nessuna promozione automatica tolta, nessuna tariffa dedicata decisa oggi). Il concerto di Vasco del 4/12 (dentro i 14 giorni) ha tesi diversa: tariffa di dieci notti a sei mesi",
+        "Capienza dell'Olimpico: Il Post (7/10/2026) dice circa 60.000 posti attuali, altre fonti divulgative 70.634. Nel testo uso il dato di Il Post, fatto di contorno da una sola testata, e scrivo 'almeno 3.000 biglietti circa'; con 70.000 posti sarebbero circa 3.500. La UEFA spectator capacity su cui si calcola il 5% non è pubblica",
+        "Il calcolo 5% di 60.000 = 3.000 è aritmetico; la frase 'tremila biglietti non sono tremila camere' e le ipotesi su gruppi, notti fuori Roma e ritorno in giornata sono scritte come possibilità, senza numeri",
+        "Osservatorio: una sola lettura (9/12), ma le tre notti confrontate (26, 27, 28 gennaio) sono alla stessa distanza dall'arrivo; il dato dice solo che oggi non c'è segnale, non un andamento (lezione del 26/11). Mediane con più di 900 alberghi letti",
+        "Zone: roma.md lega l'Olimpico a Flaminio e Parioli; l'effetto su altre zone è DA COMPLETARE, quindi il testo dice che le fonti non indicano dove dormono i tifosi ospiti",
+        "Data della decisione (giovedì 21 gennaio): ricavata dal termine di restituzione dei biglietti (sette giorni prima, mercoledì 20) e dalla settima giornata; non ho verificato la data della partita del Lille nella settima giornata (la Roma gioca il 19): da controllare sul calendario UEFA prima della pubblicazione",
+        "Orario di fine partita 'verso le 23' dedotto dal calcio d'inizio alle 21; il revenue manager può togliere l'azione 4 se la ritiene fuori ambito",
+        "Indicatori in prima versione: intensità bassa per scelta prudente, nessun numero di camere stimato perché manca un dato sui pernottamenti",
+        "Termini: questa settimana nessun candidato su Termini regge (vedi note-giornalista.md)"
+      ],
+      "ruolo_ricavia": "Ricavia controlla ogni settimana pick-up e occupazione a 90 giorni e, nell'ultima settimana prima dell'evento, aggiorna ogni giorno tariffe e disponibilità: per una partita che dipende dalla classifica decide la tariffa della notte quando il pick-up si muove, non a dicembre"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "La tesi regge: una partita serale su una notte feriale di bassa stagione porta una domanda straniera piccola e a lead time breve, legata alla classifica dopo la settima giornata (19 e 20 gennaio) e al termine di restituzione dei biglietti (20 gennaio); ho corretto due frasi sul meccanismo, completato gli indicatori e ridotto le azioni a 3",
+      "correzioni": [
+        "Tesi: precisato che i 3.000 biglietti circa sono la dimensione del settore ospiti, non il numero di tifosi in arrivo, e che il confronto del pick-up si fa con un mercoledì di gennaio dell'anno scorso alla stessa distanza dall'arrivo",
+        "Corpo, sezione 'Perché le prenotazioni arrivano tardi': 'Fino a quella data il Lille vende il suo settore' diventa 'Entro quella data il Lille decide quanti biglietti del suo settore tenere' (l'art. 45.02 fissa il termine per restituire i biglietti senza pagarli, non la fine della vendita)",
+        "Corpo, sezione 'Quanti tifosi francesi possono arrivare': 'Il numero indica un ordine di grandezza' diventa 'Il numero indica la dimensione del settore ospiti, non quanti tifosi arriveranno' (il 5% è una quota di posti messi a disposizione, non una domanda attesa)",
+        "Impatto sugli indicatori: ogni voce ha ora direzione, intensità, finestra e segmento; occupazione estesa alle notti vicine al posto del solo 28; ADR da '↑ bassa' a '?' da monitorare (la direzione dipende dal pick-up dell'ultima settimana); RevPAR '↑ bassa' motivato dall'occupazione con ADR che non ha motivo di scendere; pick-up con direzione e intensità (↑ bassa), il lead time breve nella motivazione; tolta la frase sulla durata del soggiorno, senza fonte",
+        "Cosa fare adesso, azione 1: 'il Lille ha chiuso la vendita del settore ospiti' diventa 'il Lille ha deciso quanti biglietti del settore ospiti tenere' e 'Fino a quel giorno non serve cambiare la tariffa' diventa condizionato al pick-up ('se il pick-up della notte non si muove'), per non scoraggiare un hotel che vede già prenotazioni",
+        "Cosa fare adesso, azione 2: il confronto con 'un mercoledì di febbraio senza eventi' alla stessa distanza dall'arrivo non si può fare in tempo reale (a fine gennaio quel mercoledì è ancora lontano); sostituito con un mercoledì di gennaio dell'anno scorso dallo storico del gestionale; pick-up esteso alle notti vicine",
+        "Cosa fare adesso: le azioni erano 4, tolta la 4 (informazioni in francese per raggiungere l'Olimpico): utile per l'ospite ma non tocca tariffe, disponibilità o canali, ed era la più debole"
+      ],
+      "segnalazioni": [
+        "Precedente da valutare (capo redattore): per Roma-Lille di Europa League del 2 ottobre 2025 TuttoMercatoWeb (1/10/2025) scriveva di 'diverse centinaia di tifosi francesi' e la rassegna del Corriere della Sera su forzaroma.info (2/10/2025) di oltre 700 tifosi francesi arrivati a Roma, compresi ultras del Nizza. Conferma l'intensità bassa; se il giornalista lo aggiunge con fonte, rende concreto l'ordine di grandezza meglio del 5% della capienza. Non l'ho inserito io perché è un fatto nuovo nel corpo, fuori dal mio ambito",
+        "Verificato: calendario AS Roma (AEK-Roma 19/1 ore 21, Roma-Lille 27/1 ore 21 all'Olimpico, ultima giornata) e art. 45.01-45.02 del regolamento UEFA 2026/27 (almeno 5% della capienza UEFA, massimo 50 euro, restituzione senza pagamento fino a sette giorni prima). Il Lille gioca la settima giornata in casa con lo Slovan Bratislava martedì 19 gennaio (pagina squadra UEFA e Sportschau, da ricerca web); la settima giornata si chiude mercoledì 20, quindi la classifica dopo la settima è nota la sera del 20 e la data di decisione del 21 gennaio è coerente",
+        "Osservatorio verificato su assets/data/indicatori.json: 26/1 144 euro (904 alberghi), 27/1 146 (910), 28/1 144 (913), letti il 9/12/2026; usato correttamente come assenza di segnale, non come livello",
+        "Capienza: 'almeno 3.000 biglietti circa' poggia su una sola testata (Il Post, 60.000 posti); con la capienza ufficiale di circa 70.000 posti sarebbero circa 3.500. Il calcolo 5% di 60.000 torna; la UEFA spectator capacity non è pubblica",
+        "Effetto per zona non distinto: le fonti non dicono dove dormono i tifosi ospiti; roma.md lega l'Olimpico a Flaminio e Parioli, ma per il precedente del 2025 l'unico dato di contorno è il punto di raccolta a piazzale delle Canestre (Villa Borghese) con navette verso lo stadio (TuttoMercatoWeb), non un dato sugli alloggi",
+        "Rischio fotocopia con l'articolo del 17/11 sui concerti al Palazzo dello Sport (notte singola prenotabile, pick-up confrontato con notti senza evento): le azioni restano diverse nel meccanismo (data di decisione legata a classifica e restituzione dei biglietti, pick-up per provenienza, camere tenute per la vendita tardiva), ma la valutazione spetta al SEO director e al capo redattore",
+        "Paragrafo Ricavia (fuori dal mio ambito): 'Nelle settimane prima di un evento come questo controlliamo ogni settimana' ripete 'settimana'; contenuto coerente con le pratiche 1 e 2 del catalogo"
+      ],
+      "ruolo_ricavia": "Quando la domanda di una notte dipende da un risultato sportivo, Ricavia fissa prima la data in cui decidere e confronta ogni giorno il pick-up per provenienza con lo storico della stessa notte dell'anno prima, così la tariffa segue prenotazioni reali e non l'annuncio della partita"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Non è un duplicato: dentro i 14 giorni l'unico articolo vicino è quello del 4/12 su Vasco all'Olimpico, con tesi opposta (tariffa dedicata decisa oggi per notti vendute a sei mesi); l'articolo del 17/11 sul Palazzo dello Sport è fuori dai 14 giorni e la bozza cambia meccanismo (lead time breve deciso da classifica e restituzione dei biglietti) con un fatto nuovo con fonte su sede e partecipanti da fuori Roma (settore ospiti, art. 45 UEFA); keyword nuova, mai usata sul sito",
+      "correzioni": [
+        "Apertura, prima frase: unita alla seconda con i due punti per portare la keyword (Champions League, hotel, Roma) nella stessa frase; la seconda parte diventa 'La domanda è piccola, concentrata su una o due notti e decisa nell'ultima settimana'. Fatti, numeri e fonti invariati",
+        "h3 'Perché le prenotazioni arrivano tardi' diventa 'Champions League a Roma: perché le prenotazioni in hotel arrivano tardi' (keyword nell'h3)",
+        "Compilati slug, categoria, title_seo (59 caratteri), description (156 caratteri), keyword, related_intro, related; conteggi verificati con len() in Python"
+      ],
+      "segnalazioni": [
+        "Confronto duplicati. 4/12 grandi-concerti-roma-hotel-tariffe (dentro i 14 giorni): stesso luogo, tesi e azioni diverse (là tariffa dedicata subito e cancellazioni delle prenotazioni a lungo anticipo, qui decisione rinviata al 21 gennaio e camere tenute per la vendita tardiva). 17/11 concerti-palazzo-sport-hotel-roma (fuori dai 14 giorni): stessa finestra di gennaio, ma qui il lead time è opposto; in comune restano due azioni di metodo, il pick-up confrontato con una notte senza evento e la notte singola prenotabile. 3/11 sei-nazioni-hotel-roma-tariffe (fuori dai 14 giorni): tifosi stranieri all'Olimpico e pick-up per provenienza (anche Francia), tesi diversa (tariffa e soggiorno minimo decisi in anticipo). Registro: nessun tema bloccato su Olimpico, calcio o Champions League",
+        "Lezioni del 19/11, 20/11 e 2/12: la bozza ha sede e un dato con fonte sui partecipanti da fuori Roma (quota minima del settore ospiti), ma non sui pernottamenti; giudizio sulla forza del fatto nuovo al capo redattore",
+        "Paragrafo Ricavia (fuori dal mio ambito): ripete quasi alla lettera quello del 4/12 (controllo settimanale di pick-up e occupazione a 90 giorni, pagina del revenue management) e del 7/12 (aggiorna ogni giorno tariffe e disponibilità, controlla ogni settimana il pick-up, stesso collegamento): regole comuni sezione 5, lo stesso paragrafo non si ripete nella stessa settimana; conviene variare analisi e collegamento di chiusura, per esempio /hotel-score/ o /contatti/",
+        "In breve: 'almeno 3.000 biglietti circa' unisce 'almeno' e 'circa', che si contraddicono; la stessa formula è nel corpo. Da sistemare dal giornalista o dal capo redattore",
+        "Corpo: 'In una città con migliaia di strutture ricettive' è una quantità senza fonte, anche se scritta a parole; da valutare",
+        "Collegamenti interni naturali nel corpo: 2 (/journal/concerti-palazzo-sport-hotel-roma/ e /osservatorio/), più la chiusura /revenue-management/; related scelti fuori dal corpo"
+      ],
+      "ruolo_ricavia": "Chi cerca come gestire le camere nelle notti delle partite trova nella pagina del revenue management il passo successivo: il controllo quotidiano di pick-up e disponibilità nell'ultima settimana, che per una domanda a lead time breve vale più di una tariffa decisa a dicembre"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare: la conseguenza inattesa è che una partita di Champions su una notte feriale di gennaio porta prenotazioni tardive, decise dalla classifica, al contrario del concerto della sera prima; titolo di tipo conseguenza, diverso dagli ultimi (domanda il 4/12, condizione il 7/12, contrasto per i concerti del 17/11)",
+      "correzioni": [
+        "titolo: 'Roma-Lille all'Olimpico il 27 gennaio: le camere dei tifosi si prenotano dopo la classifica' diventa 'Roma-Lille il 27 gennaio: i tifosi francesi prenotano la camera a classifica nota' (81 caratteri): tolto il 'si' impersonale, soggetto esplicito, stessa promessa del corpo e coerente con il title_seo",
+        "sottotitolo, mood e alternative_titolo compilati (domanda, dato con fonte nominata, contrasto; 90, 87 e 88 caratteri)",
+        "blockquote: nessuna modifica; 'Il pubblico di un concerto prenota quando compra il biglietto. Il tifoso in trasferta prenota quando conosce la classifica' è un contrasto senza numeri né nomi, coerente con la tesi"
+      ],
+      "segnalazioni": [
+        "Titoli unici: nessun titolo pubblicato contiene Lille o 'classifica nota'; evitato 'mercoledì 27', già nel titolo del 17/11 sui concerti del Palazzo dello Sport",
+        "Il titolo dice 'prenotano' al presente come il corpo ('i tifosi scelgono se partire quando conoscono la classifica'), ma il pick-up 'rischia di concentrarsi' nell'ultima settimana: se il capo redattore vuole più prudenza, l'alternativa di tipo domanda non afferma nulla sul comportamento dei tifosi",
+        "Il blockquote arriva dopo il paragrafo dell'Osservatorio e non subito dopo quello sul concerto che lo dimostra (stile.md, sezione 1): posizione lasciata come da struttura delle regole comuni, sezione 7",
+        "Confermo le segnalazioni già aperte, fuori dal mio ambito: 'almeno 3.000 biglietti circa' (almeno e circa insieme) nel corpo e nel box, 'migliaia di strutture ricettive' senza fonte, paragrafo Ricavia simile a quelli del 4/12 e del 7/12 e 'settimane… ogni settimana' ripetuto"
+      ],
+      "ruolo_ricavia": "Per una partita che dipende da un risultato, Ricavia segna sul calendario la data in cui decidere e, da lì, legge ogni giorno le prenotazioni dalla Francia: la tariffa della notte segue le prenotazioni reali, non il calendario della Champions"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED; meccanismo nuovo con fonte primaria: quota ospiti e termine di restituzione dei biglietti dell'art. 45 UEFA, classifica della settima giornata; comportamento dei tifosi riportato al condizionale)",
+        "[x] Ogni numero ha fonte o è stima Ricavia (5% e 50 euro dal regolamento UEFA, 60.000 posti da Il Post attribuito nel testo, 3.000 come calcolo aritmetico; tolto 'almeno… circa' e tolte le 'migliaia di strutture ricettive' senza fonte)",
+        "[x] Fonti citate con link, nessuna copia (AS Roma, UEFA, Il Post, Vivo Concerti, Osservatorio; citazioni nostre)",
+        "[x] Ruolo di Ricavia presente, 1 paragrafo, non pubblicitario (riscritto: pratiche 4 e 1 del catalogo, chiusura su /hotel-score/ invece di /revenue-management/, diverso dai paragrafi del 4/12 e del 7/12)",
+        "[x] Brand e copy di CLAUDE.md (nessun punto finale, OTAs, tu, nessun 'chi', nessun 'si' impersonale; corretto 'non mostra nulla')",
+        "[x] Tono coerente con la matrice (sport: serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; 4/12 Vasco con tesi opposta, 17/11 e 3/11 fuori finestra; lezioni del 19/11, 20/11 e 2/12 non applicabili perché la tesi non è già uscita, e comunque sede e quota ospiti hanno fonte primaria)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali 9 ter (azioni per il singolo hotel con i propri dati, nessun livello di prezzo, nessun consiglio legale o fiscale)",
+        "[x] Da 700 a 1.100 parole, struttura completa (circa 1.030 parole, 4 h3, impatto, azioni, In breve)"
+      ],
+      "correzioni": [
+        "Titolo: 'i tifosi francesi prenotano la camera a classifica nota' diventa 'i tifosi francesi possono prenotare a classifica nota' (nessuna fonte descrive il comportamento dei tifosi: da fatto a possibilità)",
+        "Apertura: 'La domanda è piccola, concentrata su una o due notti e decisa nell'ultima settimana' diventa 'La domanda è piccola e concentrata su una o due notti, e può arrivare nell'ultima settimana'",
+        "Prima sezione: 'Lo sapranno solo dopo la settima giornata' diventa 'Lo sapranno al più tardi dopo la settima giornata' (la classifica può essere già chiara prima)",
+        "Seconda sezione: 'Il settore ospiti vale quindi almeno 3.000 biglietti circa' diventa 'Con questa capienza, la quota minima corrisponde a circa 3.000 biglietti' (almeno e circa si contraddicevano; il 5% è il minimo e la capienza è approssimata)",
+        "Seconda sezione: 'In una città con migliaia di strutture ricettive è una domanda piccola' diventa 'Rispetto all'offerta di Roma è una domanda piccola' (quantità senza fonte)",
+        "Terza sezione: 'i tifosi scelgono se partire quando conoscono la classifica' diventa 'molti tifosi possono aspettare la classifica della settima giornata prima di decidere se partire'; 'rischia quindi di concentrarsi' diventa 'può quindi concentrarsi'",
+        "Terza sezione: 'l'ultima data esaurita di gennaio è martedì 26' diventa 'l'ultima delle date di gennaio, tutte esaurite, è martedì 26' (la frase poteva far credere che solo quella data fosse esaurita)",
+        "Terza sezione: 'Oggi il mercato non mostra nulla' diventa 'Oggi i prezzi del mercato non mostrano un segnale' (l'Osservatorio legge prezzi, non tutto il mercato)",
+        "In breve: 'Il settore ospiti vale almeno 3.000 biglietti circa' diventa 'La quota minima per i tifosi ospiti è di circa 3.000 biglietti'; 'La classifica decide quanti tifosi partono' diventa 'La classifica pesa sulla decisione dei tifosi'; 'Le prenotazioni arrivano nell'ultima settimana' diventa 'Le prenotazioni possono arrivare nell'ultima settimana'",
+        "Tesi in meta.json allineata al corpo (circa 3.000 biglietti, comportamento dei tifosi e pick-up al condizionale)",
+        "Paragrafo Ricavia riscritto (fusione delle frasi dei quattro ruoli, voci 4.1: 4 e 1; chiusura su /hotel-score/, voce 7) e ripetizione 'settimane… ogni settimana' eliminata"
+      ],
+      "segnalazioni": [
+        "Precedente Roma-Lille di Europa League del 2 ottobre 2025 (centinaia di tifosi secondo TuttoMercatoWeb, oltre 700 secondo una rassegna del Corriere su un sito di tifosi): non aggiunto, perché è un fatto nuovo (non è forma) e le fonti sono deboli; conferma l'intensità bassa scritta negli indicatori",
+        "Capienza dell'Olimpico da una sola testata (Il Post, 60.000; altre fonti 70.634): fatto di contorno attribuito nel testo, ammesso dalla sezione 4 delle regole comuni; da ricontrollare dall'editore",
+        "Per l'editore: vedi decisione-capo-redattore.md, sezione 'Per l'editore'"
+      ],
+      "ruolo_ricavia": "Quando la domanda di una notte è legata a una classifica, Ricavia segna la notte tra le date con evento ma non fissa la tariffa a dicembre. Nell'ultima settimana Ricavia rivede ogni giorno tariffa e disponibilità di quella notte sulle prenotazioni in arrivo e sulle tariffe del competitive set, perché la domanda dei tifosi ospiti può comparire tardi. Per sapere come si presentano oggi prezzi, canali e vendita diretta del tuo hotel, a partire dai soli dati pubblici, il primo passo è l'Hotel Score"
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "La libreria non ha foto di stadi; dall'archivio stock scelgo una foto vera e gratuita di uno stadio di calcio vuoto con le torri dei riflettori, che racconta la partita senza persone, maglie o stemmi ed è diversa dalla tribuna blu del 4/12",
+      "correzioni": [
+        "Compilati immagine (fonte stock, id 1375115, scheda, libreria e alt_libreria di riserva) e alt"
+      ],
+      "segnalazioni": [
+        "Libreria: nessuna foto di stadi o dell'Olimpico; le foto pertinenti mancano anche nell'archivio stock (nessuna foto vera dell'Olimpico o del Foro Italico tra le gratuite e le premium). Soggetto da aggiungere alla libreria: lo Stadio Olimpico visto da lontano, senza persone e senza loghi",
+        "La foto non è l'Olimpico ma uno stadio generico: l'alt non lo nomina e la scheda non lo dichiara come Olimpico",
+        "Per l'editore: sul bordo sinistro c'è un piccolo settore di sedute rosso-arancio, lontano e marginale; nel ritaglio 16:9 si può spostare la finestra di poco verso destra, senza tagliare la torre dei riflettori di sinistra. Tabellone al centro spento e senza scritte: controllare sul file in alta risoluzione che resti senza scritte leggibili",
+        "Scartate: tribune vuote in primo piano (troppo simili alla 32502889 del 4/12), stadi con sedute rosse dominanti (3398409, 3398417), fasci di luce su campo buio dall'aspetto di render (426969556, 430478028), Ponte Milvio (59968147, premium, non racconta la partita), traliccio di luce senza stadio (1089876); il riflettore contro il cielo 138066475 era adatto ma premium, non necessario con una gratuita valida",
+        "Riserva dd641d2c79 (suite con vista su Roma): usata come copertina il 18/11, fuori dagli ultimi 10 articoli"
+      ],
+      "ruolo_ricavia": "Una copertina che mostra lo stadio prima della serata, vuoto e in attesa, porta l'attenzione sulla notte ancora da decidere e non sulla partita: è il momento in cui Ricavia legge il pick-up, non quello in cui fissa la tariffa"
+    }
+  ],
+  "slug": "champions-league-hotel-roma-tifosi",
+  "title_seo": "Champions League e hotel a Roma: tifosi del Lille · Ricavia",
+  "description": "Roma-Lille all'Olimpico: perché i tifosi ospiti prenotano dopo la classifica, quando decidere la tariffa della notte e come leggere il pick-up dalla Francia",
+  "keyword": {
+    "principale": "Champions League hotel Roma",
+    "secondarie": [
+      "Roma-Lille Olimpico hotel",
+      "tifosi in trasferta hotel Roma",
+      "partite Olimpico hotel Roma",
+      "pick-up lead time breve"
+    ]
+  },
+  "related_intro": "Per preparare le notti delle partite e degli eventi di bassa stagione, approfondisci",
+  "related": [
+    {
+      "label": "le tariffe delle notti del Sei Nazioni all'Olimpico",
+      "url": "/journal/sei-nazioni-hotel-roma-tariffe/"
+    },
+    {
+      "label": "le tariffe per data della bassa stagione a Roma",
+      "url": "/journal/bassa-stagione-hotel-roma-tariffe/"
+    }
+  ],
+  "sottotitolo": "La partita di Champions League porta una domanda straniera piccola e tardiva su una notte feriale di gennaio: quando decidere la tariffa, come leggere il pick-up dalla Francia e perché tenere camere vendibili fino all'ultima settimana",
+  "alternative_titolo": [
+    "Roma-Lille il 27 gennaio: decidi la tariffa della notte adesso o dopo la settima giornata?",
+    "Almeno il 5% dell'Olimpico al Lille per la UEFA: il pick-up del 27 gennaio arriva tardi",
+    "Max Pezzali il 26, Roma-Lille il 27 gennaio: due notti vicine, due tempi di prenotazione"
+  ],
+  "mood": {
+    "scelta": "serio",
+    "perche": "Sport (matrice: serio, divertente o ironico), ma il corpo ha un registro serio e la domanda attesa è piccola e incerta: mood e titolo seguono il corpo, nessuna ironia sui tifosi"
+  },
+  "immagine": {
+    "fonte": "stock",
+    "stock": {
+      "id": 1375115,
+      "titolo": "sports stadium",
+      "anteprima": "https://img.magnific.com/free-photo/sports-stadium_1308-4848.jpg"
+    },
+    "scheda": "Soggetto: uno stadio di calcio vuoto visto dal prato, con la curva bassa delle tribune sullo sfondo, due torri dei riflettori bianche che salgono nel cielo e un tabellone scuro spento al centro; nessuna persona, nessun marchio, nessuno stemma, nessuna scritta leggibile\nInquadratura: larga e quasi simmetrica, dal livello del campo, con il cielo che occupa la metà alta e dà molto spazio negativo; il ritaglio 16:9 e quello social tolgono una striscia di cielo in alto e di prato in basso, tribune e teste delle torri restano nella fascia centrale\nLuce: luce naturale di giorno, nuvole alte e leggere, nessun controluce\nPalette: azzurro del cielo e blu delle sedute vicini a #3CCDFA e #1F2DD0, bianco delle torri, verde del prato come neutro; un piccolo settore di sedute rosso-arancio sul bordo sinistro, lontano e marginale, mai dominante\nAtmosfera: seria e statica, lo stadio prima della partita: la serata deve ancora decidersi, come le camere della notte del 27; soggetto diverso dalle sedute blu in primo piano del 4/12 (foto 32502889, qui lo stadio è intero e il protagonista è il cielo con i riflettori), da via della Conciliazione del 7/12 e dalla camera d'hotel del Sei Nazioni del 3/11",
+    "libreria": "assets/img/dd641d2c79.webp",
+    "alt_libreria": "Suite d'hotel luminosa con letto matrimoniale bianco, panca grigio-azzurra ai piedi del letto e una vetrata sulla terrazza con una cupola di Roma sullo sfondo",
+    "testo_sovrapposto": null
+  },
+  "alt": "Stadio di calcio vuoto visto dal prato, con le tribune basse, due torri dei riflettori e un ampio cielo azzurro",
+  "data": "2026-12-09",
+  "autore": "Tito · Redazione Ricavia"
+}
