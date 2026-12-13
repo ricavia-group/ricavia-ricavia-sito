@@ -1,0 +1,168 @@
+{
+  "titolo": "«Roma – The Infinite City» parla agli ospiti che tornano: i tuoi sono nel gestionale",
+  "tesi": "La campagna «Roma – The Infinite City» di Roma Capitale (dal 1° dicembre 2026 al 31 marzo 2027, nove Paesi tra cui Stati Uniti, Regno Unito, Germania e Italia, 1.835 impianti anche in otto aeroporti esteri e a Fiumicino, 1,188 milioni di euro, oltre 62 milioni di contatti attesi) porta visibilità a Roma nei mesi più tranquilli dell'anno, ma non indica obiettivi di arrivi né periodi: per il tuo hotel non è domanda da mettere nel budget del primo trimestre né una ragione per alzare le tariffe d'inverno, che seguono calendario e pick-up; il pubblico dichiarato (visitatori che tornano, quartieri meno noti) indica dove il tuo hotel può raccoglierne l'effetto, cioè gli ospiti degli anni passati dei nove mercati, ricontattati a gennaio sul canale diretto con un vantaggio di servizio e non di prezzo, e misurati con un codice tariffa dedicato e con il pick-up per mercato confrontato con il 2024 e il 2026 alla stessa distanza dall'arrivo",
+  "tema": "campagna-roma-infinite-city-ospiti-ritorno-canale-diretto-2027",
+  "categoria": "mercato",
+  "fonti": [
+    {
+      "titolo": "The Infinite City, la nuova brand identity di Roma",
+      "editore": "Roma Capitale",
+      "url": "https://www.comune.roma.it/web/it/notizia/the-infinite-city-nuova-brand-identity-roma.page",
+      "data": "2026-12-13"
+    },
+    {
+      "titolo": "Turismo, Federalberghi Roma plaude al nuovo brand «Roma – The Infinite City»",
+      "editore": "IlFaroOnline",
+      "url": "https://www.ilfaroonline.it/2026/12/11/turismo-federalberghi-roma-plaude-al-nuovo-brand-roma-the-infinite-city/663146",
+      "data": "2026-12-13"
+    },
+    {
+      "titolo": "Turismo da record a Roma nel 2025",
+      "editore": "Turismo Roma (Roma Capitale), dati Ente Bilaterale del Turismo del Lazio",
+      "url": "https://turismoroma.it/it/notizie/turismo-da-record-roma-nel-2025",
+      "data": "2026-12-13"
+    },
+    {
+      "titolo": "Dove conviene avere una struttura ricettiva a Roma: guida ragionata ai quartieri",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/journal/conviene-avere-struttura-ricettiva-roma-guida/",
+      "data": "2026-12-13"
+    },
+    {
+      "titolo": "Per il CNR la bassa stagione di Roma è più lieve che a Firenze e Venezia: tariffe per data",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/journal/bassa-stagione-hotel-roma-tariffe/",
+      "data": "2026-12-13"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Unica notizia di oggi che supera i tre filtri con una fonte primaria fresca: campagna di Roma Capitale presentata il 10 dicembre, attiva fino al 31 marzo 2027, con pubblico e mercati dichiarati; tesi revenue contro l'attesa ingenua (visibilità non è domanda) e azioni sul canale diretto",
+      "correzioni": [],
+      "segnalazioni": [
+        "Rischio tesi debole da valutare: l'effetto della campagna sulla domanda non è misurato da nessuna fonte, quindi occupazione e RevPAR sono «↑ bassa» per ragionamento e non per dato; la lezione del 03/12 (indicatori quasi tutti «?», azioni valide in ogni giorno) va confrontata con questa bozza. Il fatto nuovo che regge le azioni è il pubblico dichiarato (ospiti di ritorno, quartieri meno noti) e il periodo preciso (gennaio-marzo, mercati nominati)",
+        "Somiglianza con articoli usciti: «mostra Velázquez» del 28/11 (15 giorni fa, fuori dai 14) proponeva messaggi in lingua e notte in più sul sito diretto ai già prenotati; «Champions League» del 09/12 il pick-up dalla Francia alla stessa distanza dall'arrivo. Qui l'azione nuova è il ricontatto degli ospiti degli anni passati (non dei già prenotati) con un vantaggio di servizio e un codice tariffa per misurarlo; il pick-up per mercato compare come strumento di misura, non come tesi. Il revenue manager valuti se l'azione 3 sia da ridurre",
+        "L'azione 2 tocca la privacy (consenso al marketing): ho scritto solo «che hanno dato il consenso» e la frase di rinvio al consulente (regole comuni 9 ter, punto 6)",
+        "Federalberghi Roma è citata solo tramite IlFaroOnline (fatto di contorno, una testata, attribuita); i numeri della campagna vengono tutti dalla pagina di Roma Capitale. Discrepanza: Roscioli cita «quasi 2.000» impianti, il Comune 1.835: uso il dato del Comune",
+        "Paragrafo Ricavia non scritto: regole comuni sezione 5, si scrive solo dopo il GO. 1.007 parole senza paragrafo Ricavia: con il paragrafo la bozza può superare le 1.100, da accorciare"
+      ],
+      "ruolo_ricavia": "Ricavia lavora sul mix dei canali e sulla parità tra sito e OTA: davanti a una campagna di città guarda quante notti degli ospiti di ritorno arrivano dal sito diretto e a quale costo, prima di toccare la strategia tariffaria"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "La tesi regge sulla fonte primaria (Roma Capitale, 10 dicembre: date, nove Paesi, pubblico dichiarato dei visitatori che tornano, nessun obiettivo di arrivi): una campagna di visibilità non è domanda da mettere a budget né una ragione per alzare le tariffe d'inverno, e l'unico effetto che il tuo hotel può raccogliere e misurare passa dagli ospiti degli anni passati sul canale diretto",
+      "correzioni": [
+        "Apertura, terza frase: «una parte di loro ha già dormito da te» diventa «può avere già dormito da te» (nessun dato lo dice per il singolo hotel)",
+        "Sezione «Gli ospiti che tornano»: «spesso cerca un quartiere diverso» diventa «può scegliere un quartiere diverso» (la guida Ricavia dice solo che i quartieri meno noti sono amati da chi torna, non quanto spesso); «ha già soggiornato» diventa «può avere già soggiornato»",
+        "Impatto, Occupazione: aggiunto «da monitorare sul pick-up di ogni mercato» e la distinzione di zona (quartieri meno noti contro centro storico), perché l'ospite di ritorno può lasciare l'hotel della prima visita",
+        "Impatto, Mix di canale: il ragionamento ora dice che l'effetto dipende dall'azione del tuo hotel, non dalla campagna",
+        "Impatto, Costi di distribuzione: precisato «per camera venduta» (in valore assoluto i costi possono salire se aumentano anche le prenotazioni OTA)",
+        "Azione 2: «protegge l'ADR e la parità tariffaria con le OTA» diventa «protegge l'ADR e lascia invariata su tutti i canali la tariffa pubblicata», per non suggerire un obbligo contrattuale di parità",
+        "Tesi in meta.json confermata senza modifiche"
+      ],
+      "segnalazioni": [
+        "Fatti verificati il 13/12 sulla pagina di Roma Capitale: date (1° dicembre 2026 - 31 marzo 2027), passaggio internazionale dicembre-febbraio e nazionale gennaio-marzo, nove Paesi, 1.835 impianti, nove aeroporti, oltre 40.000 spot in sei città, 1,188 milioni, oltre 62 milioni di contatti, pubblico dichiarato e quartieri meno noti: tutto corrisponde; nessun obiettivo numerico di arrivi. Turismo Roma: 22,9 milioni di arrivi, 12 dall'estero, 52,92 milioni di presenze confermati; la pagina non mostra una data di pubblicazione leggibile (fonti.md la ricava da LaPresse e Wanted in Rome). IlFaroOnline conferma Roscioli e la destagionalizzazione, con «quasi 2.000» impianti: corretto usare il dato del Comune",
+        "Rischio lezione 03/12: l'azione 2 (ricontatto degli ospiti degli anni passati) è utile in molti periodi; la lega alla notizia il calendario (gennaio, durante i due passaggi della campagna), i nove mercati nominati e il pubblico dichiarato. Occupazione e RevPAR restano ↑ bassa per ragionamento, non per dato. Valuta il capo redattore se basta",
+        "Azione 3: il codice tariffa dedicato è già uscito nel Black Friday (18/11) e il pick-up per mercato alla stessa distanza dall'arrivo nella Champions League (09/12). Qui è lo strumento di misura dell'azione 2, non la tesi: l'ho tenuta, ma se il capo redattore la giudica ripetitiva si può ridurre alla sola prima frase sul codice tariffa",
+        "Azione 2 e privacy (consenso al marketing): rinvio al consulente presente; resta da valutare al capo redattore",
+        "Lunghezza: la bozza supera le 1.000 parole senza paragrafo Ricavia; le mie modifiche aggiungono circa 30 parole nell'elenco degli indicatori"
+      ],
+      "ruolo_ricavia": "Quando una campagna di città non indica obiettivi di arrivi, Ricavia lascia invariata la strategia tariffaria e controlla ogni settimana il pick-up per mercato di provenienza, insieme al mix dei canali, per vedere se gli ospiti dei nove Paesi prenotano di più e da quale canale"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Non è un duplicato: nessun articolo degli ultimi 14 giorni né del registro tratta campagne di promozione della città o il ricontatto degli ospiti degli anni passati; il più vicino, Velázquez del 28/11 (fuori dai 14 giorni), lavora sulla notte in più per gli ospiti già prenotati, mentre qui la tesi è che una campagna di visibilità non è domanda da mettere a budget e che l'effetto si raccoglie solo sul canale diretto; keyword nuova, mai usata sul sito",
+      "correzioni": [
+        "Apertura, prima frase: unita alla seconda con i due punti per portare la keyword (Roma The Infinite City, hotel) nella stessa frase: «…con la campagna «Roma – The Infinite City», presentata dal Comune il 10 dicembre: per il tuo hotel cade nei mesi più tranquilli dell'anno, ma non porta un numero di arrivi da mettere nel budget». Fatti, numeri e fonti invariati",
+        "h3 «Più visibilità per Roma non vuol dire più camere vendute» diventa ««Roma – The Infinite City» e il tuo hotel: più visibilità non vuol dire più camere vendute» (keyword nell'h3, stessa affermazione)",
+        "Compilati slug (campagna-roma-ospiti-ritorno-hotel, 5 parole, senza date, unico), title_seo (59 caratteri), description (157 caratteri, senza punto finale e senza cifre provvisorie), keyword, related_intro e related; categoria «mercato» confermata (la causa della notizia è la promozione della destinazione, non un evento); conteggi verificati con len() in Python"
+      ],
+      "segnalazioni": [
+        "Confronto duplicati. 28/11 mostra-velazquez-roma-hotel (15 giorni, fuori dai 14): stessa idea di un motivo di viaggio diffuso con ADR stabile e canale diretto, ma azione diversa (notte in più ai già prenotati contro ricontatto degli ospiti degli anni passati). 09/12 champions-league-hotel-roma-tifosi e 18/11 promozione-black-friday-hotel-notti: pick-up per mercato e codice tariffa compaiono qui solo come strumento di misura (già segnalato dal revenue manager). 13/11 bassa-stagione-hotel-roma-tariffe: tariffe d'inverno per data, qui richiamato con un collegamento, non ripetuto come tesi. Registro: nessun tema bloccato su campagne, canale diretto o ospiti di ritorno",
+        "Collegamenti interni naturali nel corpo: 2 (/journal/bassa-stagione-hotel-roma-tariffe/ e /journal/conviene-avere-struttura-ricettiva-roma-guida/), entrambi verso articoli pubblicati su main; related scelti fuori dal corpo. Il paragrafo Ricavia non c'è ancora: il collegamento di chiusura non deve ripetere i due related",
+        "Lunghezza oltre le 1.000 parole senza paragrafo Ricavia (già segnalata da giornalista e revenue manager): le mie modifiche non aggiungono parole al corpo"
+      ],
+      "ruolo_ricavia": "Per il lettore che vuole trasformare una campagna di città in prenotazioni, il passo successivo naturale è la pagina del revenue management: il controllo del mix dei canali e del costo di distribuzione per ogni prenotazione degli ospiti di ritorno"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare con un taglio preciso: la campagna dichiara come pubblico gli ospiti che tornano a Roma, e il tuo hotel ha già una parte di loro nel gestionale; il titolo porta all'albergatore questa conseguenza concreta invece della sola notizia",
+      "correzioni": [
+        "Titolo: il titolo di lavoro (108 caratteri, oltre il limite di 90) diventa ««Roma – The Infinite City» parla agli ospiti che tornano: i tuoi sono nel gestionale» (84 caratteri, tipo conseguenza, unico; nessun articolo pubblicato cita la campagna). Promessa mantenuta dalla sezione «Gli ospiti che tornano sono già nel tuo gestionale» e dall'azione 2",
+        "Alternative: contrasto («La campagna di Roma invita a tornare in città, non nel tuo hotel: quel messaggio è tuo», 86), domanda (««Roma – The Infinite City» fino a marzo: alzi le tariffe o scrivi agli ospiti di ritorno?», 89), dato con fonte nominata («Roma Capitale: oltre 62 milioni di contatti, nessun obiettivo di arrivi per il tuo budget», 88)",
+        "Sottotitolo scritto: dice le due cose che il lettore trova (tariffe e budget invariati, ricontatto degli ospiti degli anni passati con misura delle prenotazioni dirette), senza punto finale",
+        "Mood: serio (riga «dati economici, mercati, normativa»; corpo di registro serio)",
+        "Frase citabile: «Una campagna di città fa tornare la voglia di Roma. Il tuo canale diretto decide dove arriva la prenotazione» diventa «Una campagna di città promuove la destinazione, non il tuo hotel. Agli ospiti che ti conoscono già scrivi tu». La prima prometteva un effetto non misurato (la voglia di Roma che torna) e dava al canale diretto una decisione che il corpo attribuisce all'azione dell'hotel (senza messaggio la prenotazione arriva dal canale che l'ospite usa già); la nuova è un contrasto senza numeri né nomi, chiude il paragrafo che la precede e porta all'azione 2"
+      ],
+      "segnalazioni": [
+        "Varietà: tra gli ultimi titoli pubblicati prevale la forma «fatto: conseguenza» con i due punti; il titolo scelto la usa ancora, ma con una tecnica (conseguenza sugli ospiti di ritorno) diversa dalle domande del 04/12 e del 18/11. Se il capo redattore vuole uscire dalla forma con i due punti, l'alternativa di contrasto è la più vicina alla tesi",
+        "Titolo-hook e title_seo («Roma The Infinite City e hotel: ospiti di ritorno») descrivono lo stesso articolo: nessun allineamento necessario",
+        "Nel titolo l'hotel ha «i tuoi» ospiti nel gestionale: è vero per gli ospiti degli anni passati; il corpo (revenue manager) precisa che solo una parte degli ospiti di ritorno può avere già dormito nel tuo hotel, e il titolo non dice di più"
+      ],
+      "ruolo_ricavia": "Dal punto di vista del racconto, il paragrafo Ricavia funziona se descrive un controllo che l'albergatore riconosce: Ricavia separa nel pick-up le prenotazioni degli ospiti di ritorno dei nove mercati e guarda da quale canale arrivano, per capire se la campagna sposta qualcosa nel tuo hotel e a quale costo di distribuzione"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "NO-GO",
+      "motivo": "Tesi revenue debole o sbagliata",
+      "griglia": [
+        "[ ] Tesi revenue chiara e corretta (la tesi è corretta ma debole: la notizia, per ammissione dell'articolo, non cambia in modo misurabile occupazione, ADR e RevPAR; mix di canale e costi di distribuzione dipendono da un'azione dell'hotel e non dalla campagna; le azioni sono valide in qualsiasi gennaio, lezione del 03/12)",
+        "[x] Ogni numero ha fonte (verificati il 13/12 sulla pagina di Roma Capitale: date, nove Paesi, 1.835 impianti, aeroporti, 40.000 spot, 1,188 milioni, 62 milioni di contatti; su Turismo Roma: 22,9 milioni di arrivi, 12 dall'estero, 52,92 milioni di presenze)",
+        "[x] Fonti citate con link, nessuna copia (Roscioli parafrasato e attribuito a IlFaroOnline, fatto di contorno)",
+        "[ ] Ruolo di Ricavia (non scritto: con NO-GO non si scrive)",
+        "[x] Regole di brand e di copy rispettate",
+        "[x] Tono coerente con la matrice (serio, dati economici e mercati)",
+        "[x] Non ripete un tema degli ultimi 14 giorni come tema (SEO APPROVED), ma l'azione 3 riprende il pick-up per provenienza del 09/12 e il codice tariffa del 18/11",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende",
+        "[x] Rischi legali 9 ter: nessun invito ad allinearsi, vantaggio di servizio e non di prezzo, rinvio al consulente sulla privacy",
+        "[ ] Lunghezza: 1.059 parole senza paragrafo Ricavia, oltre 1.100 con il paragrafo; sistemabile con tagli, non decisivo"
+      ],
+      "correzioni": [],
+      "segnalazioni": [
+        "Fatti verificati sulla fonte primaria: tutti corretti; la pagina di Roma Capitale non indica obiettivi di arrivi o presenze né settimane attese di effetto, quindi l'effetto sulle notti degli hotel non ha fonte",
+        "I nove Paesi della campagna comprendono l'Italia e quasi tutti i mercati principali di Roma: il filtro dell'azione 2 coincide in pratica con tutti gli ospiti degli anni passati, e l'azione diventa un ricontatto generico valido in ogni gennaio",
+        "Turismo Roma mostra sulla pagina «dal 25 gennaio 2026», fonti.md indica il 20 gennaio da LaPresse e Wanted in Rome: da allineare se la bozza viene riproposta",
+        "Riproponibile dopo il 20/12 solo con un fatto con fonte che leghi la campagna alla domanda delle notti di Roma: un obiettivo di arrivi o presenze del Comune o della Fondazione Roma & Partners, un dato sulle prenotazioni o sugli arrivi dai mercati della campagna, o un bilancio intermedio del primo flight"
+      ],
+      "ruolo_ricavia": null
+    }
+  ],
+  "slug": "campagna-roma-ospiti-ritorno-hotel",
+  "title_seo": "Roma The Infinite City e hotel: ospiti di ritorno · Ricavia",
+  "description": "Campagna Roma The Infinite City in nove Paesi: perché non cambia tariffe e budget del tuo hotel e come portare sul sito diretto gli ospiti degli anni passati",
+  "related_intro": "Per portare sul sito diretto la domanda che arriva in città, approfondisci",
+  "related": [
+    {
+      "label": "dove cercare la domanda di Roma dopo il Giubileo",
+      "url": "/journal/roma-dopo-giubileo-cambia-chi-ospita/"
+    },
+    {
+      "label": "la notte in più sul sito diretto per la mostra su Velázquez",
+      "url": "/journal/mostra-velazquez-roma-hotel/"
+    }
+  ],
+  "keyword": {
+    "principale": "Roma The Infinite City hotel",
+    "secondarie": [
+      "campagna promozione turistica Roma",
+      "ospiti di ritorno hotel Roma",
+      "prenotazioni dirette hotel",
+      "commissioni OTA sito diretto"
+    ]
+  },
+  "sottotitolo": "Perché la campagna di Roma Capitale in nove Paesi non cambia tariffe e budget del primo trimestre, e come scrivere a gennaio agli ospiti degli anni passati e misurare le prenotazioni dirette",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Una campagna di promozione della città con investimento e contatti dichiarati rientra in «dati economici, mercati, normativa» (serio o provocatorio): il corpo ha un registro serio e la tesi smonta un'attesa (visibilità non è domanda) senza bisogno di provocare, quindi serio"
+  },
+  "alternative_titolo": [
+    "La campagna di Roma invita a tornare in città, non nel tuo hotel: quel messaggio è tuo",
+    "«Roma – The Infinite City» fino a marzo: alzi le tariffe o scrivi agli ospiti di ritorno?",
+    "Roma Capitale: oltre 62 milioni di contatti, nessun obiettivo di arrivi per il tuo budget"
+  ]
+}

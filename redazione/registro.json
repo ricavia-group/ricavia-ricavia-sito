@@ -550,5 +550,17 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": true
+  },
+  {
+    "data": "2026-12-13",
+    "slug": "campagna-roma-ospiti-ritorno-hotel",
+    "tema": "campagna-roma-infinite-city-ospiti-ritorno-canale-diretto-2027",
+    "keyword": "Roma The Infinite City hotel",
+    "categoria": "mercato",
+    "esito": "NO-GO",
+    "motivo": "Tesi revenue debole o sbagliata",
+    "bloccato_fino": "2026-12-20",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
