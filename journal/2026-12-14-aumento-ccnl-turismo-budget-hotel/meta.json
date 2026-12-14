@@ -1,0 +1,204 @@
+{
+  "titolo": "CCNL Turismo: ad aprile 2027 il personale costa di più, le notti di Pasqua cadono a marzo",
+  "tesi": "Da aprile 2027 scatta la quarta tranche del CCNL Turismo Federalberghi-Faita (al quarto livello la paga base nazionale passa da 1.695,69 a 1.730,69 euro, poi 1.750,69 da novembre; art. 152 nelle tabelle dell'accordo del 5 luglio 2024), quindi lo stesso dipendente costa di paga base circa il 4% in più rispetto ad aprile 2026 (calcolo Ricavia: 1.730,69 contro 1.660,69); nello stesso mese il calendario di Roma perde le notti di Pasqua (28 marzo 2027 contro 5 aprile 2026, con i giorni dal giovedì santo al lunedì dell'Angelo tutti in aprile nel 2026 e tutti in marzo nel 2027) e la vigilia del ponte del 1° maggio (giovedì 30 aprile 2026): il RevPAR di aprile 2027 scende rispetto ad aprile 2026 per effetto del calendario, non necessariamente della domanda, e con il costo del personale più alto GOP e GOPPAR di aprile peggiorano più dell'aumento in busta paga, mentre marzo si muove al contrario; per questo il tuo hotel costruisce ora il budget del personale mese per mese con le due date delle tranche, confronta i ricavi sul bimestre marzo-aprile e il pick-up delle notti di Pasqua alla stessa distanza dall'arrivo invece del singolo mese, e decide turni e contratti stagionali sul calendario 2027 (Pasqua domenica 28 marzo, lunedì dell'Angelo 29) invece di copiare le date del 2026",
+  "tema": "ccnl-turismo-tranche-aprile-2027-budget-personale-pasqua",
+  "categoria": "regole",
+  "fonti": [
+    {
+      "titolo": "Accordo per il rinnovo del CCNL Turismo del 5 luglio 2024 (pagina e PDF dell'ipotesi di accordo, tabelle della paga base, art. 152)",
+      "editore": "Federalberghi",
+      "url": "https://www.federalberghi.it/pages/accordo-per-il-rinnovo-del-ccnl-turismo-del-5-luglio-2024.aspx",
+      "data": "2026-12-14"
+    },
+    {
+      "titolo": "Accordo di rinnovo del CCNL nel settore turistico tra Federalberghi e Faita e Filcams Cgil, Fisascat Cisl, Uiltucs Uil (comunicato)",
+      "editore": "Federalberghi Lombardia - Confcommercio Milano",
+      "url": "https://www.confcommerciomilano.it/doc/news_comunicati/pdf/2024/Fabio-Primerano-presidente-Federalberghi-Lombardia-su-accordo-per-nuovo-contratto_CS_5_luglio_2024_OK.pdf",
+      "data": "2026-12-14"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Fatto con fonte primaria letta sulle tabelle dell'accordo (Federalberghi), con data precisa nella finestra 2 settimane-6 mesi (aprile 2027) e un meccanismo nuovo rispetto agli articoli usciti: aumento del costo del personale nello stesso mese in cui il calendario 2027 sposta la Pasqua a marzo e toglie il ponte del 1° maggio",
+      "correzioni": [],
+      "segnalazioni": [
+        "Fonte primaria: il PDF dell'accordo su federalberghi.it è una scansione senza testo; ho letto le tabelle come immagine (pagina 42, art. 152, paga base nazionale; pagina 42 in alto, aumenti mensili per livello; pagina 43, alberghi a una e due stelle). Il link nel testo punta alla pagina Federalberghi che ospita il PDF (https://intranet.federalberghi.it/pubblicazioni/Documenti%20Generali/ccnl%20turismo%20-%20ipotesi%20di%20accordo%205%20luglio%202024.pdf). Le cifre del quarto livello (1.730,69 ad aprile 2027, 1.750,69 a novembre 2027) coincidono con quelle riportate da guide e testate",
+        "Edotto segnala un'errata corrige delle parti sulle tabelle retributive dell'ipotesi di accordo, e la pagina 43 del PDF porta in filigrana la scritta «corrige»: il capo redattore verifichi che i valori di art. 152 (pagina 42) siano quelli definitivi. Gli aumenti per livello (35 euro al quarto ad aprile 2027, 20 a novembre) sono confermati da più fonti",
+        "Date di decorrenza: le tabelle indicano il mese (apr 2027, nov 2027), non il giorno; nel testo scrivo «da aprile 2027»",
+        "Calcolo Ricavia: aprile 2026 = valore in vigore da giugno 2025 (1.660,69), aprile 2027 = 1.730,69; differenza 70 euro, 4,2%, scritto «circa il 4%». È solo paga base del quarto livello degli alberghi da tre stelle in su: contributi, ratei, scatti e superminimi non sono calcolati e il testo rimanda al consulente del lavoro",
+        "Date di calendario (Pasqua 5 aprile 2026 e 28 marzo 2027; 25 aprile e 1° maggio nei due anni) verificate con il calcolo del calendario; non hanno link a una fonte esterna. Il 1° maggio 2027 di sabato e il 25 aprile di domenica sono già nell'articolo pubblicato sugli Internazionali di tennis",
+        "Somiglianza con l'articolo del 19/11 (alloggio del personale e 15% sugli straordinari, 25 giorni fa): stessa voce di costo e un'azione vicina (costo del lavoro letto sui ricavi di ogni mese). Il fatto nuovo è la tranche di aprile con l'importo e il suo incrocio con lo spostamento della Pasqua; lo cito con un collegamento interno. Il SEO director valuti il rischio fotocopia",
+        "Il trattamento integrativo del 15% è nel disegno di legge di bilancio non ancora approvato: scritto al condizionale («se il testo viene confermato»), come nell'articolo del 19/11",
+        "L'aggancio di attualità è debole: l'accordo è del 2024 e la notizia recente è solo l'articolo di Direzione Hotel dell'11 dicembre (pagina con errore 503 alla seconda lettura, contenuto non letto per intero); la bozza entra come evento futuro annunciato da mesi che cade tra 2 settimane e 6 mesi (manuale, sezione 3)",
+        "Indicatori in prima versione: intensità bassa per prudenza, nessun numero sui ricavi perché manca un dato con fonte sull'effetto della Pasqua sulle notti di aprile a Roma. Il revenue manager valuti se il GOP di marzo merita una voce a parte",
+        "Paragrafo Ricavia non scritto: regole comuni sezione 5, si scrive solo dopo il GO. 952 parole senza paragrafo",
+        "Termini: questa settimana nessun candidato su Termini regge (note-giornalista.md)"
+      ],
+      "ruolo_ricavia": "Ricavia riclassifica il conto economico secondo lo standard USALI mese per mese e tratta il costo del lavoro come voce prioritaria letta sui ricavi: per aprile 2027 metterebbe la tranche del contratto accanto al ricavo atteso senza la Pasqua, prima di fissare organico e tariffe minime"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "La tesi regge (costo del personale fissato dall'accordo con date certe, ricavi di aprile spostati a marzo dal calendario) e le cifre coincidono con la fonte primaria; ho corretto due date del meccanismo, reso coerenti gli indicatori e ridotto le azioni a 3",
+      "correzioni": [
+        "Verifica sulla fonte primaria (PDF dell'accordo su intranet.federalberghi.it, letto come immagine): pag. 42, aumenti per livello (quarto 70, 40, 35, 35, 20; livello A 49,88 e settimo 29,16 ad aprile 2027) e art. 152 (quarto livello 1.660,69 da giugno 2025, 1.695,69 da maggio 2026, 1.730,69 da aprile 2027, 1.750,69 da novembre 2027): tutto coincide. Calcolo ricontrollato: 70 / 1.660,69 = 4,2%, «circa il 4%» corretto; 35 e 20 euro corretti",
+        "Errata corrige: secondo Edotto (18 luglio 2024) riguarda solo le tabelle degli alberghi a una e due stelle e dei campeggi piccoli (pag. 43, quella con la filigrana); i valori dell'art. 152 usati nell'articolo non sono toccati. Federalberghi Lombardia ricontrollato: 81%, 28.000 aziende e scadenza 31 dicembre 2027 coincidono",
+        "Corpo, calendario: «la settimana santa era tutta in aprile» era sbagliato (domenica delle Palme 2026 il 29 marzo); ora «i giorni dal giovedì santo al lunedì dell'Angelo erano tutti in aprile» (2-6 aprile 2026)",
+        "Apertura, seconda frase: «perde la Pasqua e il ponte del 1° maggio» diventa «perde la Pasqua e la vigilia del ponte del 1° maggio»: del ponte 2026 solo la notte di giovedì 30 aprile cadeva in aprile, le altre erano notti di maggio. Aggiunto nel paragrafo sui ponti «che partiva dalla notte di giovedì 30 aprile»",
+        "Corpo, terzo paragrafo: «Sui turni festivi e notturni del 2027 può pesare anche il trattamento integrativo del 15%» contraddiceva il meccanismo dell'articolo pubblicato il 19/11 (l'hotel anticipa il 15% e lo recupera in compensazione, nessun costo in più); ora la frase dice che, se confermato, non aumenta il costo del tuo hotel. Collegamento interno invariato",
+        "Impatto sugli indicatori: RevPAR da «?» a «↓ media, aprile 2027 contro aprile 2026», perché il «?» era incoerente con il GOP in calo motivato dal calo dei ricavi; il confronto annuo di aprile scende di sicuro per lo spostamento delle notti di Pasqua, e la voce dice che sul bimestre non indica un calo della domanda. Intensità media scritta a parole, senza numeri",
+        "Impatto sugli indicatori: GOP e GOPPAR da «bassa» a «media», coerenti con RevPAR in calo e costo in aumento nello stesso mese; tolto dal GOP il ponte del 1° maggio come causa; segmento «tutti i segmenti» su costi, GOP e GOPPAR (manuale, sezione 2); RevPAR spostato prima del GOP per la glossa; voci in ordine costi, RevPAR, GOP, GOPPAR",
+        "Cosa fare adesso: da 4 a 3 azioni. Tolta «Calcola il costo del personale per camera venduta… tariffa minima per notte»: il personale è in gran parte un costo fisso e ripartirlo sulla camera venduta per fissare una soglia di tariffa rischia di far rifiutare notti che aggiungono margine; la soglia sui costi è già uscita il 03/11 e il 13/11",
+        "Azione 3: tolto «la domanda in più si concentra tra il 24 e il 29 marzo» (intervallo di notti senza fonte), sostituito con le date di calendario verificate (Pasqua domenica 28, lunedì dell'Angelo 29) e con il forecast del singolo hotel",
+        "Azione 2: «pick-up della settimana santa 2027 contro quella del 2026» diventa «pick-up delle notti di Pasqua 2027 con quello delle notti di Pasqua 2026», perché la settimana santa 2026 era a cavallo tra marzo e aprile",
+        "Tesi in meta.json riscritta per allinearla alle correzioni: vigilia del ponte invece del ponte, RevPAR di aprile in calo per il calendario, tolta la tariffa minima per camera venduta, date di Pasqua al posto dell'intervallo 24-29 marzo"
+      ],
+      "segnalazioni": [
+        "Somiglianza con l'articolo del 19/11 (alloggio del personale): la frase «Il costo del lavoro letto sui ricavi del mese, l'indicatore che conta» e l'azione 3 (contratti stagionali decisi sul forecast, Pasqua 28 marzo) ripetono concetti e azioni già pubblicati 25 giorni fa. Le azioni nuove sono la 1 (tranche con le loro date nel budget) e la 2 (bimestre marzo-aprile). Il SEO director e il capo redattore valutino il rischio fotocopia; per il revenue management la tesi regge comunque",
+        "Le azioni davvero nuove sono 2; la terza è utile perché lega i contratti stagionali allo spostamento della Pasqua, ma è vicina al 19/11. Non ho inventato un'azione più debole per sostituirla",
+        "Intensità «media» del calo di RevPAR, GOP e GOPPAR di aprile: è una lettura a parole senza dato con fonte sul peso delle notti di Pasqua nei ricavi di aprile a Roma; il calo del confronto annuo è certo, l'intensità dipende dal singolo hotel",
+        "Aggancio di attualità debole (accordo del 2024, pagina di Direzione Hotel non letta): fuori dal mio ambito, decide il capo redattore",
+        "Date di calendario (Pasqua 2026 e 2027, giorni della settimana del 25 aprile, 1° maggio e 30 aprile) ricontrollate con il calcolo del calendario gregoriano: corrette, ma senza link esterno",
+        "Antitrust: nessun livello di prezzo né percentuale da applicare; l'unica azione che toccava la tariffa (tariffa minima per notte) è stata tolta. La quota del 15% e i contratti a termine rimandano al consulente (sezione 9 ter, punto 6)"
+      ],
+      "ruolo_ricavia": "Ricavia anticipa nelle previsioni della domanda le festività del 2027, con le notti di Pasqua spostate a marzo, e controlla ogni settimana pick-up e occupazione a 90 giorni: il ricavo atteso di marzo e di aprile diventa il termine di confronto per il costo del personale dopo la tranche di aprile (collegamento: /revenue-management/)"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Nessun duplicato: l'articolo del 19/11 sul personale è fuori dalla finestra di 14 giorni (25 giorni) e ha tesi e keyword diverse (alloggio e 15% come leve per i turni dei picchi, contro tranche del CCNL Turismo con data fissa e Pasqua spostata nel confronto annuo di aprile); nei 14 giorni nessun articolo pubblicato o scartato su personale o CCNL. Campi SEO compilati, keyword inserita nella prima frase dell'apertura e in un h3",
+      "correzioni": [
+        "Apertura, prima frase: «la paga base del personale degli alberghi sale di nuovo, con la quarta tranche del contratto nazionale del turismo» diventa «la paga base del personale degli hotel sale di nuovo, con la quarta tranche di aumento del CCNL Turismo (contratto collettivo nazionale del turismo)», per avere nella stessa frase le parole della keyword principale (aumento CCNL Turismo hotel); fatti, date e fonti invariati",
+        "Primo h3: «CCNL Turismo: cosa cambia da aprile 2027» diventa «Aumento del CCNL Turismo: cosa cambia per il tuo hotel da aprile 2027»",
+        "Campi scritti: slug aumento-ccnl-turismo-budget-hotel (5 parole, senza date, unico), categoria regole (la causa è l'accordo contrattuale con date fissate, come voucher e decreto energia; la bozza proponeva mercato), keyword, title_seo (58 caratteri), description (157 caratteri, senza punto finale), related_intro, related",
+        "Collegamenti interni nel corpo: 2 naturali (articolo del 19/11 e calendario di Roma), entrambi verso articoli pubblicati su main, nel numero giusto; related non li ripete (/indicatori/ e articolo SiGMA World del 11/11, stesso meccanismo del confronto annuo falsato dal calendario)"
+      ],
+      "segnalazioni": [
+        "Confronto con il 19/11 (alloggio-personale-hotel-straordinari-festivi): keyword diverse (alloggio personale hotel contro aumento CCNL Turismo hotel; ho evitato «costo del personale hotel», secondaria del 19/11), title e description diversi. Sovrapposizioni di contenuto: la frase «Il costo del lavoro letto sui ricavi del mese, l'indicatore che conta» e l'azione 3 (contratti stagionali sul forecast, Pasqua 28 marzo) riprendono l'azione 2 e l'azione 1 del 19/11. Non è veto (fuori dai 14 giorni e tesi nuova), ma il capo redattore valuti se alleggerire quei due punti per ridurre l'effetto fotocopia",
+        "Glossa ripetuta: con la keyword nell'apertura la sigla CCNL ha la glossa alla prima menzione; nel primo paragrafo dopo l'h3 resta «(contratto collettivo nazionale del turismo)», ora doppia. Non è del mio ruolo toccarla: il capo redattore può togliere la seconda",
+        "Ricerca: la query «aumenti CCNL Turismo 2027» porta anche i dipendenti; il title e la description puntano sul budget dell'hotel per tenere l'intento dell'albergatore",
+        "Paragrafo Ricavia ancora da scrivere dopo il GO: il collegamento di chiusura non si conta tra i naturali. Se il capo redattore sceglie /consulenza/ o /revenue-management/, non c'è conflitto con related"
+      ],
+      "ruolo_ricavia": "La ricerca sull'aumento del CCNL Turismo arriva da un hotel che prepara il budget 2027: il passo successivo naturale è la consulenza di Ricavia, che legge il costo del personale accanto ai ricavi attesi di marzo e aprile e mostra in quale mese la tranche pesa sul GOP (collegamento: /consulenza/, oppure /revenue-management/ se il capo redattore sceglie la frase del revenue manager)"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare: il costo del personale sale ad aprile 2027 nello stesso mese che perde le notti di Pasqua, un incrocio che il lettore non vede se confronta aprile con aprile; titolo di tipo contrasto (mese dei costi contro mese dei ricavi), diverso dagli ultimi due titoli pubblicati (conseguenza il 07/12 e il 09/12)",
+      "correzioni": [
+        "Titolo: «Personale in hotel: da aprile 2027 la paga base sale, ma la Pasqua cade a marzo» diventa «CCNL Turismo: ad aprile 2027 il personale costa di più, le notti di Pasqua cadono a marzo» (89 caratteri, contrasto, unico tra pubblicati e registro): porta in testa la keyword del title_seo, toglie il «ma» che metteva in opposizione due fatti che spingono nella stessa direzione e dice «le notti di Pasqua», l'oggetto che conta per i ricavi",
+        "Sottotitolo scritto: date delle tranche, calcolo sulla paga base, tre azioni sul bimestre marzo-aprile; senza punto finale",
+        "Alternative: domanda (con quale mese confronti il budget di aprile 2027), dato con fonte nominata (35 euro al quarto livello per il CCNL Turismo), conseguenza al condizionale («può pesare di più sul margine», come il corpo); tutte entro 90 caratteri",
+        "Frase citabile: «L'aumento in busta paga arriva in una data fissa. La Pasqua no: per questo aprile 2027 non è aprile 2026 più qualcosa» diventa «Il costo del personale segue le date del contratto, i ricavi seguono il calendario delle feste»: la vecchia frase conteneva anni (gli aforismi della voce Ricavia non hanno numeri) e chiudeva con «più qualcosa», colloquiale; la nuova è un contrasto in una frase, coerente con la tesi e ripetibile tra colleghi",
+        "Mood: serio (matrice: normativa, serio o provocatorio)"
+      ],
+      "segnalazioni": [
+        "Titolo e title_seo descrivono lo stesso articolo (CCNL Turismo e Pasqua nel budget): nessun allineamento necessario",
+        "Somiglianza di titolo con il 19/11 («Alloggio per il personale: lo stesso contratto incide poco a Pasqua e molto a gennaio»): stesse parole personale e Pasqua, ma il taglio è diverso (lì un contratto letto su due mesi, qui il mese del costo contro il mese dei ricavi); se il capo redattore alleggerisce i punti in comune con il 19/11 segnalati da revenue manager e SEO director, il titolo regge comunque",
+        "Il dato dell'alternativa 2 (35 euro) vale solo per il quarto livello degli alberghi da tre stelle in su: il titolo lo dice («al quarto livello»); se il capo redattore la sceglie, non togliere quella precisazione",
+        "Glossa doppia di CCNL (apertura e primo paragrafo) già segnalata dal SEO director: fuori dal mio ambito"
+      ],
+      "ruolo_ricavia": "Nel racconto il paragrafo Ricavia chiude il contrasto del titolo: Ricavia mette nello stesso prospetto il costo del personale con le date delle tranche e il ricavo atteso di marzo e aprile con la Pasqua al suo posto, e mostra al tuo hotel in quale mese l'aumento pesa davvero sul margine (collegamento: /consulenza/)"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "correzioni": [
+        "Primo paragrafo dopo il primo h3: tolta la seconda glossa «(contratto collettivo nazionale del turismo)», già presente nell'apertura (segnalazione del SEO director)",
+        "Sezione «Aprile 2027 contro aprile 2026», terzo paragrafo: «Il costo del lavoro letto sui ricavi del mese, l'indicatore che conta, può peggiorare più di quanto dica l'aumento in busta paga» diventa «Il peso del personale sui ricavi di aprile può crescere più di quanto dica l'aumento in busta paga»: stesso senso, senza riprendere la formula dell'articolo del 19/11 (segnalazione di revenue manager e SEO director)",
+        "Sottotitolo: «tre azioni per confrontare marzo e aprile insieme nel budget del tuo hotel» diventa «tre azioni per il budget del tuo hotel, con marzo e aprile letti insieme»: solo la seconda azione confronta i due mesi",
+        "Paragrafo Ricavia scritto in fondo al corpo, dopo il box: fonde le frasi di revenue manager (forecast con la Pasqua a marzo, occupazione a 90 giorni ogni settimana) e virality director (costo con le date delle tranche accanto ai ricavi di marzo e aprile), pratiche 4.1 n. 4, 2 e 12; un solo collegamento di chiusura, /revenue-management/, diverso dal paragrafo USALI e /consulenza/ del 19/11",
+        "Verifica personale dei fatti centrali: PDF dell'accordo (intranet.federalberghi.it, 58 pagine) letto come immagine a pag. 42 (aumenti 35 e 20 euro al quarto livello ad aprile e novembre 2027; 49,88 al livello A e 29,16 al settimo; art. 152: 1.660,69, 1.695,69, 1.730,69, 1.750,69) e pag. 43 (alberghi a una e due stelle, filigrana «errata corrige»); Edotto del 18 luglio 2024: l'errata corrige riguarda solo gli alberghi a una e due stelle e i campeggi piccoli; comunicato Federalberghi Lombardia: 81%, 28.000 aziende, scadenza 31 dicembre 2027, 200 euro a regime al quarto livello; calendario: Pasqua domenica 5 aprile 2026 e 28 marzo 2027, Palme 29 marzo 2026, 25 aprile 2026 sabato, 30 aprile 2026 giovedì, 1° maggio 2026 venerdì, 25 aprile 2027 domenica, 1° maggio 2027 sabato. Tutto coincide. Calcolo 70 / 1.660,69 = 4,2%: «circa il 4%» corretto"
+      ],
+      "segnalazioni": [
+        "Per l'editore: il comunicato di Federalberghi Lombardia dice «applicato ad oltre l'81% dei dipendenti» nel contesto del settore turistico; il testo scrive «dei dipendenti del settore». Ricontrolla la formulazione prima del merge",
+        "Per l'editore: lo stato del disegno di legge di bilancio 2027 (voto della Camera atteso dopo il 16 dicembre). Se prima del merge la legge viene approvata o l'articolo 8 cambia, la frase sul 15% al condizionale va aggiornata e segnalata nella pull request (regole comuni, sezione 9 bis)",
+        "Per l'editore: le date di calendario (Pasqua, 25 aprile, 1° maggio nei due anni) non hanno un link esterno; sono calcolate e coerenti con gli articoli già pubblicati",
+        "Per l'editore: il collegamento nel testo punta alla pagina Federalberghi dell'accordo (risponde, 200, e contiene il link al PDF); il PDF è una scansione senza testo",
+        "Rischio fotocopia con il 19/11 valutato: fuori dalla finestra di 14 giorni (25 giorni), fatto nuovo con fonte primaria e data fissa (tranche di aprile 2027), due azioni nuove (budget con le date delle tranche, confronto sul bimestre marzo-aprile); l'azione 3 sui contratti stagionali resta vicina al 19/11 ma è legata allo spostamento della Pasqua. Formula ripresa tolta (vedi correzioni)",
+        "Aggancio di attualità: rientra nell'estensione «evento futuro annunciato da mesi» del manuale del giornalista (tranche tra 2 settimane e 6 mesi, mai trattata); la pagina di Direzione Hotel dell'11 dicembre non è citata nel testo e non regge alcun fatto"
+      ],
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED: costo con data fissa ad aprile e ricavi di aprile senza le notti di Pasqua; date del meccanismo corrette in war room)",
+        "[x] Ogni numero ha fonte o è dichiarato «stima Ricavia» come intervallo (cifre dalle tabelle dell'accordo linkate e ricontrollate da me sulla pag. 42; 81% e 28.000 dal comunicato linkato; 4% dichiarato «calcolo Ricavia»; intensità di RevPAR, GOP e GOPPAR a parole)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta (Federalberghi e Federalberghi Lombardia linkate; testo con parole proprie)",
+        "[x] Ruolo di Ricavia presente, al massimo 2 paragrafi, utile e non pubblicitario (un paragrafo di due frasi, pratiche 4.1 n. 4, 2 e 12, un solo collegamento a /revenue-management/)",
+        "[x] Regole di brand e di copy di CLAUDE.md rispettate (glossa doppia tolta; nessun punto finale, nessun verbo vietato, lettore con il tu)",
+        "[x] Tono coerente con la matrice del mood (normativa e costo del lavoro: serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; il 19/11 ha 25 giorni e tesi diversa, sovrapposizione alleggerita)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali della sezione 9 ter: nessun invito ad allinearsi sui prezzi (tolta in war room l'unica azione sulla tariffa), rimando al consulente del lavoro per costo aziendale e contratti a termine, nessuna citazione letterale",
+        "[x] Da 700 a 1.100 parole, struttura completa (circa 1.070 parole con il paragrafo Ricavia; apertura, 4 h3, citazione, impatto, 3 azioni, In breve, paragrafo Ricavia)"
+      ],
+      "ruolo_ricavia": "Paragrafo finale scritto: forecast con la Pasqua 2027 a marzo, occupazione a 90 giorni di marzo e aprile letta insieme ogni settimana, report mensile che separa l'effetto del calendario sui ricavi da quello della tranche sui costi (collegamento: /revenue-management/)"
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "Copertina dall'archivio stock: un addetto di sala che allaccia il grembiule prima del turno racconta il personale e il suo costo senza volti, buste paga o dati personali, come chiesto dal capo redattore",
+      "correzioni": [
+        "Fonte stock (foto vera, gratuita, non generata con AI): id 5241167, anteprima guardata; nessuna persona riconoscibile, nessuna scritta, nessun logo, palette bianco e nero senza rosso",
+        "Libreria scartata come copertina: le foto con il personale (24c6c2ec3f, 0e749f9c85, 75fc3b5dfc, 925d41e651, f04cab0a0f) mostrano volti riconoscibili in primo piano; le hall e le camere senza persone in primo piano non fanno capire il tema del personale",
+        "Riserva della libreria: assets/img/d264766f83.webp (hall con reception, figure piccole e lontane), mai usata come libreria negli ultimi 10 articoli del Journal; alt_libreria scritto guardando il file",
+        "Soggetto diverso dal 19/11 (addetta alle pulizie che entra in camera, stock 5577534): qui sala e ristorazione, nessun carrello né camera"
+      ],
+      "segnalazioni": [
+        "Per l'editore: con il ritaglio 16:9 e 1200×630 tieni al centro le mani sul nodo del grembiule; lo spazio bianco a destra può ridursi",
+        "Libreria: manca una foto del personale dell'hotel senza volti riconoscibili (di spalle o dettagli di mani e divise); serve per i temi su lavoro e costi del personale",
+        "Nessuna nota AI da aggiungere: la copertina non è generata"
+      ],
+      "ruolo_ricavia": "Ricavia mostra il costo del personale come persone al lavoro e mai come numeri in busta paga: la copertina dice personale, il dato lo dà il testo con la fonte"
+    }
+  ],
+  "slug": "aumento-ccnl-turismo-budget-hotel",
+  "keyword": {
+    "principale": "aumento CCNL Turismo hotel",
+    "secondarie": [
+      "tranche CCNL Turismo aprile 2027",
+      "budget del personale hotel 2027",
+      "Pasqua 2027 hotel Roma"
+    ]
+  },
+  "title_seo": "Aumento CCNL Turismo e Pasqua: budget dell'hotel · Ricavia",
+  "description": "Aumento del CCNL Turismo da aprile 2027 e Pasqua a marzo: come costruire il budget del personale del tuo hotel mese per mese e leggere marzo e aprile insieme",
+  "related_intro": "Per costruire il budget 2027 del tuo hotel mese per mese, approfondisci",
+  "related": [
+    {
+      "label": "GOP, GOPPAR e costi operativi di un hotel",
+      "url": "/indicatori/"
+    },
+    {
+      "label": "il budget di novembre 2027 senza il summit SiGMA World",
+      "url": "/journal/sigma-world-fiera-roma-hotel/"
+    }
+  ],
+  "sottotitolo": "Le date delle due tranche del 2027, il calcolo sulla paga base del quarto livello e tre azioni per il budget del tuo hotel, con marzo e aprile letti insieme",
+  "alternative_titolo": [
+    "CCNL Turismo e Pasqua a marzo: con quale mese confronti il budget di aprile 2027?",
+    "Per il CCNL Turismo 35 euro in più al quarto livello da aprile 2027, un mese senza Pasqua",
+    "Pasqua a marzo: l'aumento del CCNL Turismo di aprile 2027 può pesare di più sul margine"
+  ],
+  "mood": {
+    "scelta": "serio",
+    "perche": "Normativa e costo del lavoro (contratto collettivo): la matrice ammette serio o provocatorio; il corpo ha un registro di servizio su budget e consulente del lavoro, e il tema tocca le buste paga dei dipendenti, per cui un tono provocatorio rischierebbe di sembrare una lettura contro l'aumento"
+  },
+  "immagine": {
+    "fonte": "stock",
+    "stock": {
+      "id": 5241167,
+      "titolo": "Server tying apron behind back",
+      "anteprima": "https://img.magnific.com/free-photo/server-tying-apron-back_23-2148244952.jpg"
+    },
+    "prompt": null,
+    "scheda": "Soggetto: un addetto di sala in camicia bianca e pantaloni neri allaccia dietro la schiena il grembiule nero prima del turno; si vedono solo busto, mani e fianchi, nessun volto, nessuna scritta, nessun marchio\nInquadratura: ravvicinata, di spalle e di tre quarti, soggetto nella fascia centrale con le mani sul nodo del grembiule; ampio spazio negativo bianco a destra, ritaglio 16:9 e social sicuro sul nodo\nLuce: naturale, diffusa e neutra, senza ombre dure\nPalette: bianco e nero su fondo chiaro, nessun colore dominante, nessun rosso\nAtmosfera: seria e sobria, il lavoro del personale dell'hotel visto come costo e come persone senza mostrare nessuno; nessuna busta paga, nessun dato personale",
+    "libreria": "assets/img/d264766f83.webp",
+    "alt_libreria": "Hall di un hotel con il banco della reception in marmo chiaro, una receptionist e un'ospite con il trolley lontane, e oltre un arco la cupola di una chiesa di Roma",
+    "testo_sovrapposto": null
+  },
+  "alt": "Un addetto di sala in camicia bianca, ripreso di spalle, allaccia il grembiule nero prima del turno",
+  "data": "2026-12-14",
+  "autore": "Tito · Redazione Ricavia"
+}
