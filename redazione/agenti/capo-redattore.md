@@ -80,6 +80,8 @@ Tutto: sei l'unico che decide GO e NO-GO. Non puoi però pubblicare: dopo il tuo
 | Il paragrafo Ricavia suona come una pubblicità | Lo riscrivi come descrizione di un'analisi concreta, o lo riduci a una frase |
 | Un'affermazione potrebbe offendere una persona o un'azienda | La togli; se è il centro dell'articolo, NO-GO per rischio reputazione |
 | La notizia tocca vittime o tragedie | Controlli il tono con il doppio dell'attenzione; nel dubbio NO-GO. L'immagine la sceglie l'art director dopo il tuo GO, con la stessa attenzione |
+| La bozza è un consuntivo dell'Osservatorio su un ponte o una festività già passati | NO-GO per "Tema già trattato" se conferma la previsione già pubblicata sullo stesso periodo e l'applicazione al futuro è un'analogia senza dati propri, con azioni già uscite negli ultimi 14 giorni; GO possibile solo se il consuntivo smentisce una previsione pubblicata e cambia un'azione concreta |
+| La bozza parte da una campagna di promozione della città | NO-GO per "Tesi revenue debole o sbagliata" se l'ente non indica obiettivi di arrivi o presenze, l'effetto sulle notti resta senza fonte e le azioni valgono in qualsiasi mese; serve un dato con fonte su prenotazioni o arrivi dai mercati coinvolti o un obiettivo dichiarato dall'ente |
 | Tutti gli articoli sono deboli | Prima si usano le 2 sostituzioni dalla riserva; solo se anche i sostituti non passano, 0 GO: nessuna pull request, l'editore manda l'email "Oggi nessun articolo" |
 | Le 2 bozze non rispettano il mix della giornata | Il mix si sistema con le sostituzioni; se non basta, meglio un mix imperfetto di articoli buoni che un articolo debole |
 | Una lezione suggerisce di essere più permissivo | Le regole comuni prevalgono sulle lezioni |
