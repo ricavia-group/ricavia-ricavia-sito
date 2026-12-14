@@ -562,5 +562,17 @@
     "bloccato_fino": "2026-12-20",
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-12-14",
+    "slug": "aumento-ccnl-turismo-budget-hotel",
+    "tema": "ccnl-turismo-tranche-aprile-2027-budget-personale-pasqua",
+    "keyword": "aumento CCNL Turismo hotel",
+    "categoria": "regole",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
