@@ -574,5 +574,29 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": true
+  },
+  {
+    "data": "2026-12-15",
+    "slug": "corali-vaticano-hotel-roma",
+    "tema": "corali-vaticano-5-7-febbraio-2027-prati-gruppi",
+    "keyword": "corali Vaticano hotel Roma",
+    "categoria": "eventi",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
+  },
+  {
+    "data": "2026-12-15",
+    "slug": "italia-irlanda-hotel-roma-disponibilita",
+    "tema": "osservatorio-venerdi-12-febbraio-2027-italia-irlanda-san-valentino",
+    "keyword": "Italia-Irlanda hotel Roma",
+    "categoria": "dati",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2026-12-29",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
