@@ -1,0 +1,189 @@
+{
+  "titolo": "Nuovi cardinali il 22 febbraio: nel tuo pick-up New York può arrivare prima di Parigi",
+  "tesi": "L'annuncio ufficiale di Leone XIV (Angelus e bollettino della Sala Stampa del 13 dicembre 2026) che lunedì 22 febbraio 2027, primo giorno del concistoro straordinario del 22-25 febbraio, creerà sette nuovi cardinali (New York, Parigi, Westminster, Zagabria, Saurimo, Addis Abeba e un prefetto di Curia) trasforma una riunione a porte chiuse in un rito pubblico che può portare a Roma familiari, sacerdoti e fedeli da mercati lontani e vicini in notti feriali di bassa stagione: senza numeri pubblicati la domanda in più è bassa per Roma e può essere visibile tra Prati, Borgo e la metro A; per il tuo hotel le notti di domenica 21 e lunedì 22 hanno una domanda propria, da trattare con una tariffa dedicata, da leggere nel pick-up per provenienza (Stati Uniti prima, Europa dopo, per il diverso lead time) e da servire con una risposta pronta alle richieste dirette, mentre notte del 23 e soggiorno minimo aspettano il programma ufficiale delle celebrazioni",
+  "tema": "concistoro-creazione-sette-cardinali-22-febbraio-2027-provenienze",
+  "categoria": "eventi",
+  "fonti": [
+    {
+      "titolo": "Annuncio di Concistoro il 22 febbraio per la creazione di nuovi Cardinali (bollettino B1017)",
+      "editore": "Sala Stampa della Santa Sede",
+      "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2026/12/13/1017/01877.html",
+      "data": "2026-12-16"
+    },
+    {
+      "titolo": "Papa Leone XIV annuncia la creazione di 7 nuovi cardinali",
+      "editore": "Vatican News",
+      "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-angelus-concistoro-cardinali-sette.html",
+      "data": "2026-12-16"
+    },
+    {
+      "titolo": "Leone XIV convoca il suo terzo concistoro straordinario di cardinali per il 22 febbraio 2027",
+      "editore": "Infovaticana (dal National Catholic Register)",
+      "url": "https://infovaticana.com/it/2026/12/01/leone-xiv-convoca-il-suo-terzo-concistoro-straordinario-di-cardinali-per-il-22-febbraio-2027/",
+      "data": "2026-12-16"
+    },
+    {
+      "titolo": "Notificazione dell'Ufficio delle Celebrazioni liturgiche, concistoro del 7 dicembre 2024 e Messa dell'8 dicembre 2024",
+      "editore": "Santa Sede, Ufficio delle Celebrazioni liturgiche",
+      "url": "https://www.vatican.va/news_services/liturgy/2024/documents/ns_lit_doc_20241207-08_notificazione_it.html",
+      "data": "2026-12-16"
+    },
+    {
+      "titolo": "Osservatorio · calendario delle notti, prezzi letti su Booking il 16 dicembre 2026",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-16"
+    },
+    {
+      "titolo": "Delta anticipa due rotte su Roma a marzo: le notti prima di Pasqua si prenotano in inverno",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/journal/rotte-fiumicino-nord-america-hotel/",
+      "data": "2026-12-16"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Fatto nuovo con fonte primaria rispetto al NO-GO del 05/12: il bollettino della Sala Stampa del 13 dicembre annuncia data e creazione di sette nuovi cardinali, cioè il rito pubblico che la decisione del capo redattore indicava come condizione; evento a 10 settimane, mai trattato in questa forma, con un angolo nuovo (provenienze e lead time diversi) e senza numeri inventati",
+      "correzioni": [],
+      "segnalazioni": [
+        "Registro: il tema del concistoro (05/12) ha fonte_nuova_richiesta true e bloccato_fino nullo. Fonte nuova affidabile e non usata: bollettino B1017 della Sala Stampa della Santa Sede (livello 1), più Vatican News. La lezione del 05/12 chiedeva il bollettino con date e programma e un fatto che porti domanda, come la creazione di nuovi cardinali: date e creazione ci sono, il programma (orari, luoghi, Messa) no, e il testo lo dice",
+        "Rischio fotocopia con l'articolo di ieri (corali in Vaticano, 15/12): stessa categoria eventi e stessa zona Prati-Vaticano. Differenze: notti feriali (domenica-lunedì) e non un weekend, ospiti individuali e delegazioni da sette Paesi e non gruppi di coristi iscritti, azione centrale sul pick-up per provenienza e sul lead time, nessun dato dell'Osservatorio (le notti non ci sono ancora), paragrafo Ricavia su mix dei canali e non sul pick-up settimanale. Restano simili la tariffa dedicata a due notti e la data di rilascio delle camere non confermate: il SEO director valuti",
+        "Nessun numero di partecipanti o di camere: nessuna diocesi ha annunciato un pellegrinaggio con numeri e date nelle mie ricerche del 16/12 (New York, Parigi, Westminster, Zagabria). Intensità scritta a parole: bassa per Roma, media per gli hotel tra Prati, Borgo e la metro A. È una mia valutazione qualitativa, il revenue manager la controlli",
+        "«Molti ospiti dall'estero probabilmente arrivano entro domenica 21» e «la notte di martedì 23 conta solo se il programma prevede una celebrazione il giorno dopo» sono deduzioni dal calendario, scritte come condizione; il modello del 2024 (rito alle 16, visite di cortesia, Messa il giorno dopo) è attribuito alla notificazione del 2024 e dichiarato non vincolante per il 2027",
+        "Orari dei lavori del concistoro straordinario (mattina del 22, pranzo del 25) da una sola testata di settore (Infovaticana, che riprende il National Catholic Register): fatto di contorno, attribuito; la durata 22-25 è confermata da Vatican News",
+        "Il bollettino non scrive l'anno del 22 febbraio: l'anno 2027 è confermato da Vatican News e da tutte le testate",
+        "Collegamenti interni nel corpo: /journal/rotte-fiumicino-nord-america-hotel/ e /osservatorio/ (citazione dell'Osservatorio, come chiede la sezione 4 delle regole comuni); /revenue-management/ nel paragrafo Ricavia. Ho tolto il collegamento alla guida ai quartieri per restare in 2",
+        "Parole del corpo: circa 1.020"
+      ],
+      "ruolo_ricavia": "Se una parte delle richieste arriva da famiglie e parrocchie che scrivono all'hotel, Ricavia guarda il mix dei canali di quelle notti: quante arrivano dal canale diretto, che non paga commissioni, e quante dalle OTA, con la parità tra sito e OTA"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "Tesi corretta e verificata sulla fonte primaria (bollettino B1017: creazione di sette cardinali il 22 febbraio, lunedì 22 febbraio 2027): il rito pubblico porta una domanda propria, piccola e da misurare per provenienza, sulle notti di domenica 21 e lunedì 22; ho riportato l'intensità a bassa, l'unica sostenibile senza numeri, e ridotto le azioni a 3",
+      "correzioni": [
+        "Tesi: confermata senza modifiche (già dice domanda bassa per Roma, visibile solo tra Prati, Borgo e la metro A, notte del 23 e soggiorno minimo legati al programma ufficiale)",
+        "Impatto, Occupazione: «bassa per Roma, media per gli hotel tra Prati e Borgo» diventa «bassa», con l'effetto più visibile tra Prati, Borgo e la metro A e in crescita solo se le diocesi annunciano pellegrinaggi con date: «media» non ha nessun dato su partecipanti o alloggi che la regga (regole comuni, sezione 10, punto 2)",
+        "Impatto, Occupazione: segmento «leisure religioso» diventa «religioso e pellegrini», il segmento di roma.md, sezione 5",
+        "Impatto, Pick-up: intensità da «media» a «bassa», coerente con l'occupazione (un pick-up medio su notti con occupazione in aumento basso non torna); finestra da «da gennaio» a «da dicembre a metà febbraio», coerente con il corpo che scrive di richieste dagli Stati Uniti già tra dicembre e gennaio; aggiunti i mercati e il perché",
+        "Impatto, Lead time: voce tolta. Non aveva intensità né finestra e la direzione era doppia (più lungo per gli Stati Uniti, più breve per l'Europa): la notizia non cambia il lead time dei segmenti, cambia il mix delle provenienze. Il contenuto entra nella voce Pick-up",
+        "Cosa fare adesso: 4 azioni diventano 3. La quarta (programma ufficiale prima della notte del 23 e del soggiorno minimo) è unita alla prima, perché decide sulle stesse notti e sulla stessa tariffa; dalla prima tolto «finché il Vaticano non pubblica il programma», che ora è nella seconda frase",
+        "Azione 2: aggiunto il termine di confronto (prenotazioni degli stessi Paesi per le notti da sabato a martedì delle settimane vicine): senza un confronto il conteggio per provenienza non dice se il segnale è dell'evento",
+        "Azione 3: «arrivano spesso via email o al telefono» diventa «possono arrivare via email o al telefono, fuori dalle OTA»: la frequenza non ha fonte"
+      ],
+      "segnalazioni": [
+        "Nessuna fonte dice dove alloggiano le delegazioni dei nuovi cardinali; per conoscenza generale non verificata una parte dei pellegrinaggi diocesani passa da case religiose e agenzie di pellegrinaggio. La tesi regge perché scrive intensità bassa e condizioni, ma l'effetto per un hotel indipendente medio resta piccolo: la scelta di pubblicarlo è del capo redattore",
+        "Lezione del 05/12: chiedeva bollettino ufficiale con date e programma e un fatto che porti domanda, come la creazione di nuovi cardinali. Bollettino, data e creazione ci sono (verificato oggi su press.vatican.va); programma, orari e alloggi no. Lezioni del 19/11 e del 20/11: il fatto nuovo qui è la creazione con sette diocesi nominate, non numeri su partecipanti o blocchi di camere",
+        "Vicinanza con l'articolo del 15/12 (corali): tariffa dedicata a due notti, nessuna promozione su quelle notti e data di rilascio delle camere non confermate sono già uscite ieri. Le parti nuove sono il pick-up per provenienza con un confronto per Paese e la risposta in inglese e francese. Valuti il SEO director e decide il capo redattore",
+        "Osservatorio: le notti del 21 e del 22 febbraio non sono ancora nel calendario (ultima notte letta il 13 febbraio nella lettura del 16 dicembre, verificato su indicatori.json): nessun dato proprio nell'articolo, corretto così",
+        "Restano solo 3 azioni; nessuna tocca GOP o costi, quindi GOP e GOPPAR fuori dagli indicatori"
+      ],
+      "ruolo_ricavia": "Nelle notti del 21 e del 22 febbraio Ricavia legge da quale canale arriva ogni prenotazione: una richiesta diretta di una famiglia o di una diocesi non paga commissioni, e la parità tra sito e OTA evita che lo stesso ospite trovi altrove un prezzo diverso"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "VETO",
+      "motivo": "Tema già trattato: rispetto al NO-GO del 05/12 il fatto nuovo con fonte primaria c'è (bollettino B1017, creazione di sette cardinali), ma tesi e azioni ripetono articoli pubblicati negli ultimi 14 giorni con un altro evento (corali in Vaticano del 15/12, Champions League del 09/12) e la creazione senza sede, partecipanti, pernottamenti o blocchi di camere pubblicati non cambia la domanda di Roma nel senso del manuale del giornalista (sezione 5) e della lezione del 19/11",
+      "correzioni": [
+        "slug: concistoro-nuovi-cardinali-hotel-roma (5 parole, senza date; diverso da concistoro-cardinali-hotel-prati del 05/12 e da ogni slug di journal/ e tools/seo.json)",
+        "title_seo: «Concistoro, nuovi cardinali e hotel a Roma · Ricavia» (52 caratteri, conteggio reale), keyword all'inizio, diverso da ogni title del sito e dal title del 05/12",
+        "description: 158 caratteri (conteggio reale), senza punto finale e senza cifre provvisorie; diversa da quella delle corali e del 05/12",
+        "keyword: principale «concistoro nuovi cardinali hotel Roma», 4 secondarie",
+        "categoria: eventi (la causa della notizia è un evento vaticano)",
+        "related: corali in Vaticano (/journal/corali-vaticano-hotel-roma/) e guida ai quartieri per Prati e Vaticano (/journal/conviene-avere-struttura-ricettiva-roma-guida/), nessuno dei due già nel corpo; related_intro nello stile di tools/seo.json",
+        "Apertura, prima frase: «Lunedì 22 febbraio 2027 Papa Leone XIV crea in Vaticano i primi sette cardinali del suo pontificato, e tre di loro guidano le diocesi di New York, Parigi e Westminster» diventa «Lunedì 22 febbraio 2027, primo giorno del concistoro, Papa Leone XIV crea in Vaticano i primi sette nuovi cardinali del suo pontificato: per il tuo hotel a Roma conta che tre di loro guidano le diocesi di New York, Parigi e Westminster», per inserire la keyword; fatti, date e fonti invariati («primo giorno del concistoro» è nel bollettino B1017)",
+        "Primo h3: «Concistoro del 22 febbraio: cosa è ufficiale» diventa «Concistoro, nuovi cardinali e hotel a Roma: cosa è ufficiale»"
+      ],
+      "segnalazioni": [
+        "Confronto con il NO-GO del 05/12 (concistoro-cardinali-hotel-prati, keyword «concistoro hotel Roma», fonte_nuova_richiesta true, nessun blocco a data): il motivo era «Dati non verificabili» e la fonte nuova richiesta c'è (bollettino B1017 della Sala Stampa, verificato da giornalista e revenue manager). Su questo fronte la bozza è riproponibile e non è un doppione dell'articolo del 05/12, che non è mai stato pubblicato: nessuna cannibalizzazione nell'indice",
+        "Confronto con le corali del 15/12 (corali-vaticano-hotel-roma, pubblicato ieri): stessa categoria, stessa zona (Prati, Vaticano, metro A), stesso tipo di evento (appuntamento vaticano in bassa stagione) e stessa tesi di fondo (due notti con una domanda propria, da separare dal resto della settimana). Azione 1 (tariffa dedicata a due notti, nessuna promozione) e azione 3 (risposta scritta alle richieste dirette con una data di rilascio delle camere non confermate) sono le azioni 1 e 2 delle corali; la lingua della risposta (inglese e francese) è l'unica differenza",
+        "Confronto con la Champions League del 09/12 (champions-league-hotel-roma-tifosi): l'azione 2 (pick-up letto per provenienza, confrontato con notti senza evento) è l'azione 2 di quell'articolo, uscito 7 giorni fa, e anche la tesi del lead time per mercato (domanda che arriva in tempi diversi) è già lì; il paragrafo Ricavia sul canale diretto e sulle commissioni è vicino all'azione 3 di Capodanno del 07/12 (canale della notte più cara). L'unico elemento nuovo resta la lettura per provenienza legata alle sette diocesi",
+        "Lezione del 19/11 (vincolante, regole comuni sezione 10 punto 6): un evento in bassa stagione senza dati su sede e partecipanti non regge un articolo nuovo se la tesi (notti fuori dagli sconti, pick-up confrontato con le notti vicine) è già uscita per un altro evento negli ultimi 14 giorni. Qui orari e luoghi della cerimonia non sono pubblicati, il numero dei partecipanti nemmeno, e nessuna diocesi ha annunciato pellegrinaggi: la lezione si applica. La lezione del 05/12 indica la creazione di nuovi cardinali come fatto che può portare domanda, ma non supera la regola sui duplicati. Il veto cade se arriva un fatto pubblicato su sede e programma (notificazione dell'Ufficio delle Celebrazioni liturgiche) o su pellegrinaggi diocesani con date, oppure, da fine dicembre, una lettura dell'Osservatorio sulle notti del 21 e del 22 febbraio diversa da quella delle notti vicine: in quel caso la bozza può tornare con lo stesso slug, ancora libero",
+        "Copy, fuori dal mio ambito: dopo la mia correzione la prima e la seconda frase dell'apertura contengono entrambe «per il tuo hotel a Roma». Propongo che la seconda frase cominci con «È una domanda nuova in una settimana feriale di fine febbraio», per evitare la ripetizione (decide il capo redattore)",
+        "Collegamenti interni naturali nel corpo: 2 (/journal/rotte-fiumicino-nord-america-hotel/ e /osservatorio/), più /revenue-management/ nel paragrafo Ricavia, che non si conta; tutte pagine esistenti su main. Keyword presente nell'apertura e nel primo h3, una volta per paragrafo",
+        "Il mio esito giudica solo il rischio di doppione: il revenue manager ha dato APPROVED sul suo ambito e la decisione resta al capo redattore, che può dare GO sopra il veto con una motivazione scritta"
+      ],
+      "ruolo_ricavia": "Per un lettore che arriva cercando il concistoro il passo successivo naturale è la pagina del revenue management (/revenue-management/), dove il mix dei canali e la parità tra sito e OTA spiegano perché una richiesta diretta di una diocesi o di una famiglia vale più della stessa notte venduta su una OTA"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare e mantenibile: le diocesi dei nuovi cardinali (New York, Parigi, Westminster, Zagabria) portano ospiti con tempi di prenotazione diversi, ed è l'unico angolo che l'articolo non condivide con le corali del 15/12 e con la Champions League del 09/12; titolo costruito su quello, mood serio",
+      "correzioni": [
+        "titolo: «Nuovi cardinali il 22 febbraio: per il tuo hotel contano domenica 21 e lunedì 22, e il Paese di provenienza» (106 caratteri, oltre il limite di 90, e stessa costruzione «per il tuo hotel contano…» del titolo delle corali di ieri) diventa «Nuovi cardinali il 22 febbraio: nel tuo pick-up New York può arrivare prima di Parigi» (86 caratteri, conteggio reale). Tipo conseguenza, diverso dal contrasto delle corali (15/12) e del CCNL (14/12); «può» perché il corpo scrive le prenotazioni al condizionale e l'intensità è bassa; il pick-up per provenienza è l'azione 2 del corpo, New York e Parigi sono nel corpo con i tempi di prenotazione",
+        "sottotitolo: scritto (mancava): dice il fatto con fonte e le tre cose che il lettore trova (notti, pick-up per provenienza, ciò che dipende dal programma), senza punto finale",
+        "mood: serio",
+        "alternative_titolo: tre tagli diversi, tutti sotto i 90 caratteri e senza punto finale: domanda (81), dato con fonte nominata, la Sala Stampa vaticana (88), contrasto tra riunione a porte chiuse e rito pubblico (88)",
+        "blockquote: «La cerimonia occupa un giorno. Le prenotazioni arrivano per settimane, e ogni Paese ha i suoi tempi» diventa «Un evento ha una data sola. Le prenotazioni che porta seguono i tempi di ogni Paese di provenienza». La vecchia frase affermava come certe prenotazioni «per settimane» che il corpo scrive al condizionale, dava una durata («un giorno») al rito, di cui orari e programma del 2027 non sono pubblicati, e ripeteva lo schema giorno contro notte della citazione delle corali di ieri. La nuova è un contrasto senza numeri né nomi, generale e vero, subito dopo il paragrafo sulle provenienze che la dimostra"
+      ],
+      "segnalazioni": [
+        "Unicità: titolo e alternative diversi da tutti i titoli di journal/, tools/seo.json e delle bozze scartate, comprese quelle del concistoro del 05/12 («Concistoro di febbraio: …»); nessun altro titolo nomina New York, Parigi o la provenienza",
+        "Titolo-hook e title_seo («Concistoro, nuovi cardinali e hotel a Roma · Ricavia») descrivono lo stesso articolo: nessun allineamento necessario",
+        "Sul veto del SEO director il mio esito giudica solo il racconto. Segnalo al capo redattore che l'angolo raccontabile è uno solo, la provenienza con i tempi di prenotazione: tariffa dedicata a due notti e risposta alle richieste dirette non hanno un titolo nuovo rispetto alle corali, e il titolo che regge si appoggia sull'unica parte nuova",
+        "Fuori dal mio ambito (copy dell'apertura): dopo la correzione SEO «per il tuo hotel a Roma» è ripetuto nella prima e nella seconda frase della jr-lede; condivido la proposta del SEO director di aprire la seconda frase con «È una domanda nuova…». Decide il capo redattore"
+      ],
+      "ruolo_ricavia": "Il racconto dell'articolo sono i tempi diversi delle provenienze: Ricavia separa il pick-up delle notti del 21 e del 22 febbraio per Paese e canale, per riconoscere se le richieste dagli Stati Uniti arrivano prima di quelle europee e da quale canale passano"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "NO-GO",
+      "motivo": "Tema già trattato",
+      "correzioni": [],
+      "segnalazioni": [
+        "Veto del SEO director accolto: non è sbagliato in modo dimostrabile. La fonte nuova richiesta il 05/12 c'è (bollettino B1017 riletto oggi: creazione di sette cardinali il 22 febbraio, nessun orario, luogo o celebrazione pubblica), ma tesi e azioni sono già uscite con le corali del 15/12 (due notti di bassa stagione con domanda propria, tariffa dedicata senza promozioni, risposta scritta con data di rilascio delle camere) e con la Champions League del 09/12 (pick-up per provenienza confrontato con notti senza evento)",
+        "Lezione del 19/11 e tabella del manuale applicate: nessun dato pubblicato su sede, partecipanti, pernottamenti o blocchi di camere; nessuna diocesi ha annunciato pellegrinaggi (ricerca ripetuta oggi). La condizione della lezione del 05/12 toglie il blocco per dati non verificabili, non supera la regola sui temi ripetuti",
+        "bloccato_fino 2026-12-30; fonte_nuova_richiesta false. Il tema torna con lo stesso slug solo con il programma ufficiale dell'Ufficio delle Celebrazioni liturgiche, pellegrinaggi diocesani con date o numeri, o le notti del 21 e del 22 febbraio lette nell'Osservatorio in più giorni con un andamento diverso dalle notti vicine",
+        "Riserva controllata (Consiglio europeo, sciopero ENAV del 15 gennaio, regolamento sugli affitti brevi): nessuna condizione soddisfatta oggi, nessuna sostituzione; 0 GO nella giornata",
+        "Paragrafo Ricavia non scritto (NO-GO). Copy non corretto perché la bozza non passa: «per il tuo hotel a Roma» ripetuto nelle prime due frasi dell'apertura"
+      ],
+      "ruolo_ricavia": null,
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED; effetto piccolo, intensità bassa)",
+        "[x] Ogni numero ha fonte o è stima Ricavia (nessun numero senza fonte)",
+        "[x] Fonti citate con link, nessuna copia (bollettino B1017 riletto oggi; orari della riunione da una sola testata, attribuiti, fatto di contorno)",
+        "[ ] Ruolo di Ricavia (non scritto: NO-GO)",
+        "[x] Regole di brand e di copy (una ripetizione nell'apertura, correggibile come forma)",
+        "[x] Tono coerente con la matrice del mood (serio)",
+        "[ ] Non ripete un tema degli ultimi 14 giorni (veto SEO fondato: corali 15/12, Champions League 09/12)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende",
+        "[x] Rischi legali della sezione 9 ter (azioni per il singolo hotel, citazione breve e attribuita)",
+        "[x] Da 700 a 1.100 parole, struttura completa (circa 1.050 parole, 5 h3)"
+      ]
+    }
+  ],
+  "slug": "concistoro-nuovi-cardinali-hotel-roma",
+  "title_seo": "Concistoro, nuovi cardinali e hotel a Roma · Ricavia",
+  "description": "Concistoro con sette nuovi cardinali il 22 febbraio: perché per il tuo hotel a Roma contano le notti del 21 e del 22 e come leggere il pick-up per provenienza",
+  "keyword": {
+    "principale": "concistoro nuovi cardinali hotel Roma",
+    "secondarie": [
+      "nuovi cardinali 22 febbraio 2027",
+      "hotel Prati Vaticano",
+      "pick-up per provenienza hotel",
+      "richieste dirette hotel diocesi"
+    ]
+  },
+  "related_intro": "Per preparare le notti del calendario vaticano, approfondisci",
+  "related": [
+    {
+      "label": "le corali in Vaticano e le notti dei gruppi",
+      "url": "/journal/corali-vaticano-hotel-roma/"
+    },
+    {
+      "label": "Prati e Vaticano nella guida ai quartieri di Roma",
+      "url": "/journal/conviene-avere-struttura-ricettiva-roma-guida/"
+    }
+  ],
+  "sottotitolo": "Leone XIV crea sette nuovi cardinali, tra cui gli arcivescovi di New York, Parigi e Westminster. Quali notti guardare, come leggere il pick-up per provenienza e cosa dipende ancora dal programma ufficiale",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Evento religioso (riga eventi della matrice: serio, divertente o ironico), ma è un rito per persone e fedeli, il corpo ha un registro serio e l'intensità è bassa e condizionata: mood e titolo seguono il registro del corpo, nessuna ironia"
+  },
+  "alternative_titolo": [
+    "Sette nuovi cardinali da New York a Zagabria: quali notti guardare nel tuo hotel?",
+    "Per la Sala Stampa vaticana, sette nuovi cardinali il 22 febbraio: due notti da guardare",
+    "Il concistoro è a porte chiuse, la creazione dei cardinali no: le notti del 21 e del 22"
+  ]
+}
