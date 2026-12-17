@@ -610,5 +610,17 @@
     "bloccato_fino": "2026-12-30",
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-12-17",
+    "slug": "prezzi-sito-hotel-ota-prenotazioni-dirette",
+    "tema": "canale-diretto-ota-confronto-prezzi-federalberghi-primavera-2027",
+    "keyword": "prezzi sito hotel e OTA",
+    "categoria": "prezzi",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2026-12-31",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]

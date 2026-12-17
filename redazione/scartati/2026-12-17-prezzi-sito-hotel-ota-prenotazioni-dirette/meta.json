@@ -1,0 +1,157 @@
+{
+  "titolo": "Studio diffuso da Federalberghi: nel 42% dei confronti il sito non costa meno delle OTA",
+  "tesi": "Un'analisi di VistaLink diffusa da Federalberghi il 16 dicembre (63.575 confronti su più di 2.000 strutture ricettive italiane, arrivi dal 1° al 13 dicembre 2026, tariffe equivalenti) trova il sito ufficiale più economico di Booking.com o Expedia nel 58% dei casi, ma in parità nel 22% e più caro nel 20%: in quel 42% l'ospite che confronta non ha un motivo di prezzo per lasciare l'OTA e la notte paga la commissione di distribuzione; poiché le notti di primavera 2027 (Pasqua 28 marzo, 24-25 aprile, 1° maggio) si vendono in queste settimane, soprattutto agli ospiti dal lungo raggio che prenotano prima, il tuo hotel confronta adesso sito e OTA su quelle notti a condizioni uguali, corregge la causa delle differenze e rende visibile un vantaggio diretto il cui costo per notte è inferiore alla commissione risparmiata, misurando poi il pick-up per canale; l'effetto è sul mix di canale, sui costi di distribuzione e sul GOP, non sull'occupazione",
+  "tema": "canale-diretto-ota-confronto-prezzi-federalberghi-primavera-2027",
+  "categoria": "prezzi",
+  "fonti": [
+    {
+      "titolo": "Prenotare direttamente conviene",
+      "editore": "Federalberghi",
+      "url": "https://www.federalberghi.it/comunicati/prenotare-direttamente-conviene.aspx",
+      "data": "2026-12-17"
+    },
+    {
+      "titolo": "Federalberghi, prenotando su sito hotel si risparmia nel 58% casi rispetto a Booking",
+      "editore": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/federalberghi-prenotando-su-sito-hotel-si-risparmia-nel-58-casi-rispetto-a-booking_4aee8a23-7132-40af-963c-a54b9c9d7a1d.html",
+      "data": "2026-12-17"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Notizia di ieri con dato nazionale verificato su comunicato e agenzia, meccanismo sui costi di distribuzione, azioni per il singolo hotel sulle notti di primavera 2027",
+      "correzioni": [],
+      "segnalazioni": [
+        "Lo studio è di VistaLink, società che vende il collegamento tra agenti di intelligenza artificiale e siti degli hotel: il testo lo dice come fatto, senza giudizio; nessuna fonte di livello 1 esiste per questo dato, la fonte più alta è il comunicato di Federalberghi (livello 3) con ANSA (livello 2)",
+        "Il dato è nazionale e riguarda arrivi di inizio dicembre: nessun dato per Roma né per le notti di picco; il testo lo dichiara due volte. Il legame con Roma passa dalla primavera 2027 e dalla guida interna sui voli",
+        "Il 13% di risparmio medio è un dato dello studio, non un livello da applicare: il testo non indica nessuna differenza di prezzo da praticare (regole comuni 9 ter, punto 1). Il revenue manager controlli che anche le azioni non lo suggeriscano",
+        "Nessun articolo su canali e parità negli ultimi 14 giorni; il 18/11 (Black Friday) citava il mix dei canali solo nel paragrafo Ricavia, con la pratica 4.1 n. 5: il paragrafo di oggi la riprende insieme alla n. 7 (Hotel Score), il capo redattore valuti se variare",
+        "Indicatori in prima versione: ADR lasciato «?», occupazione invariata; il revenue manager completi",
+        "Categoria proposta prezzi; in alternativa mercato"
+      ],
+      "ruolo_ricavia": "Ricavia legge dai dati pubblici, con l'Hotel Score, se il sito dell'hotel dà all'ospite una ragione per prenotare diretto, e nel revenue management segue il mix dei canali e la coerenza dei prezzi tra sito e OTA"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "Tesi corretta e numeri conformi all'ANSA (comunicato Federalberghi in 503 stamattina): la parità e il sito più caro lasciano la notte sul canale con commissione; effetto su mix di canale, costi di distribuzione e GOP, non sulla domanda; azioni per il singolo hotel senza livelli di prezzo",
+      "correzioni": [
+        "Tesi: precisato che il vantaggio diretto conviene solo se il suo costo per notte è inferiore alla commissione risparmiata, e aggiunto il mix di canale tra gli effetti",
+        "Corpo, sezione «Primavera 2027»: tolto «cioè notti di bassa stagione vendute a ridosso dell'arrivo», che le fonti non dicono (l'ANSA non indica quando sono stati letti i prezzi e riporta che per Boni il fenomeno non riguarda solo la bassa stagione); ora «guarda arrivi delle prime due settimane di dicembre e non dice in quale giorno ha letto i prezzi»",
+        "Impatto sugli indicatori: aggiunta la voce Mix di canale (↑ bassa la quota del sito diretto), che è il meccanismo della tesi; tolta la voce Occupazione «invariata», fuori formato (né direzione né finestra né segmento) e non toccata dalla notizia, con il suo ragionamento spostato nella voce Mix di canale",
+        "Impatto sugli indicatori: segmento aggiunto a Costi di distribuzione, ADR e GOP; nella voce GOP aggiunto il costo dei servizi offerti in più accanto alla differenza di prezzo; nei costi di distribuzione il peso in euro sulle notti più care",
+        "Cosa fare adesso: da 4 a 3 azioni; unite «Confronta il tuo sito con le OTA» e «Cerca la causa prima di toccare il prezzo»; l'azione sul vantaggio diretto ora chiede prima di confrontarne il costo per notte con la commissione risparmiata; nell'azione di misura «il problema è la visibilità del sito, non il prezzo» diventa un controllo da fare per primo, perché il solo pick-up per canale non prova la causa",
+        "Azione 1: «la settimana di Pasqua» diventa «due notti della settimana di Pasqua», coerente con «poche notti precise»"
+      ],
+      "segnalazioni": [
+        "Fonti: il comunicato Federalberghi oggi alle verifiche risponde 503; tutti i numeri, il metodo e la frase di Nucara sono confermati parola per parola sull'ANSA. Il fatto regge la tesi su una fonte di settore (associazione, studio di una società con interesse nel tema) più un'agenzia: la sufficienza la decide il capo redattore",
+        "Ripetizione: l'articolo del 7/12 sul Capodanno (10 giorni fa) aveva già l'azione «tariffa del sito diretto con le stesse condizioni delle OTA e un vantaggio chiaro, come la colazione… può spostare una parte delle prenotazioni sul canale che costa meno» e il confronto sito-OTA cercando il proprio hotel; ho spostato l'azione 2 sul calcolo del costo del vantaggio rispetto alla commissione e la misura per canale è nuova, ma il SEO director e il capo redattore valutino la vicinanza delle azioni",
+        "Dato nazionale, nessun dato per Roma né per le notti di picco: il testo lo dichiara; l'intensità bassa di tutti gli indicatori dipende da questo e dal fatto che l'effetto nasce solo dalle azioni del singolo hotel",
+        "Corpo fuori dal mio ambito: «Ogni notte venduta da quel canale paga una commissione di distribuzione, che sul canale diretto non c'è» è coerente con l'articolo storico sul Giubileo, ma anche il sito diretto ha costi (motore di prenotazione, pagamenti): valuti il capo redattore se precisare «che sul sito diretto non paghi all'OTA»",
+        "In breve: le prime due voci dicono la stessa cosa (58% e 42% sono complementari); segnalo per chi cura il box",
+        "Calendario verificato: Pasqua domenica 28 marzo 2027, sabato 24 aprile, domenica 25 aprile, sabato 1° maggio 2027"
+      ],
+      "ruolo_ricavia": "Ricavia lavora sul mix dei canali, quante notti arrivano da ogni canale e a quale costo, e sulla coerenza dei prezzi tra sito e OTA: sulle notti di primavera il confronto parte dalla commissione in euro di ogni notte, non dalla percentuale"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Non è un duplicato: nessun articolo degli ultimi 14 giorni né del registro ha per tesi il confronto di prezzo tra sito e OTA; il Capodanno del 7/12 (tesi: soggiorno minimo sul 31) usa il canale solo nella terza azione e la campagna del 13/12 (NO-GO, tesi: campagna di visibilità) il ricontatto sul canale diretto; keyword nuova, mai usata sul sito, con intento dell'albergatore",
+      "correzioni": [
+        "Apertura, prima frase: «non hanno sempre lo stesso prezzo: dipende dal canale» diventa «non hanno sempre lo stesso prezzo sul sito ufficiale e sulle OTA», per inserire la keyword principale senza cambiare fatti, numeri e fonti",
+        "Primo h3: «Sito ufficiale e OTA: lo studio su 63.575 confronti» diventa «Prezzi sul sito dell'hotel e sulle OTA: lo studio su 63.575 confronti», per la keyword",
+        "meta.json: compilati slug, categoria (prezzi confermata: la causa è uno studio sui prezzi per canale), title_seo (60 caratteri), description (160 caratteri), keyword, related_intro e related; lunghezze contate con uno script",
+        "Collegamenti interni del corpo verificati: due naturali verso articoli pubblicati su main (/journal/aumento-ccnl-turismo-budget-hotel/, che riporta davvero la Pasqua al 28 marzo, e la guida ai voli), più /hotel-score/ in chiusura; related non ripete nessuno dei tre"
+      ],
+      "segnalazioni": [
+        "Paragrafo Ricavia, dato sbagliato (dati prima della SEO): scrive «tra i sei voti ci sono i canali e il sito con la vendita diretta», ma la pagina /hotel-score/ su main oggi dice «quattro aree, prezzi, reputazione, foto e contenuti, posizionamento» e «Canali, sito e vendita diretta entreranno nel metodo con i prossimi aggiornamenti». Anche il ruolo_ricavia del giornalista lo riprende. Il capo redattore corregga il paragrafo; se il legame con l'Hotel Score cade, la chiusura più pertinente è /revenue-management/, che descrive le due leve «il mix» e «la parità» tra sito e OTA (i related scelti restano validi con entrambe le chiusure)",
+        "conoscenze/ricavia.md (sezione Hotel Score, riga dei sei voti, e pratica 4.1 n. 7) è più vecchio della pagina pubblicata: da correggere nella pull request settimanale sui manuali",
+        "Vicinanza con il Capodanno del 7/12 (10 giorni fa): tesi e keyword diverse, ma la terza azione di quell'articolo («tariffa del sito diretto con le stesse condizioni delle OTA e un vantaggio chiaro, come la colazione») è vicina all'azione 2 di oggi; il revenue manager l'ha già spostata sul costo del vantaggio confrontato con la commissione. Per me non è duplicato, decide il capo redattore",
+        "Il titolo di lavoro dice «in quattro confronti su dieci», mentre corpo e description dicono «in più di quattro» (42%): da allineare per chi riscrive il titolo",
+        "Il dato è nazionale: per questo Roma non compare in slug, title_seo, description e keyword principale (manuale, sezione 3, punto 3); il legame con Roma resta nel corpo"
+      ],
+      "ruolo_ricavia": "Dal punto di vista della ricerca il passo successivo naturale per l'albergatore che legge è la pagina del revenue management, che descrive le due leve sui canali, il mix e la parità tra sito e OTA: Ricavia confronta le notti canale per canale e ne calcola la commissione in euro"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare all'albergatore: il dato che fa notizia (58%) nasconde quello che pesa sul suo margine (42% in parità o più caro), con un'azione concreta sulle notti di primavera che vende adesso",
+      "correzioni": [
+        "Titolo: «Sito dell'hotel e OTA: in quattro confronti su dieci l'ospite non ha un motivo per prenotare diretto» (100 caratteri, oltre il limite di 90) diventa «Studio diffuso da Federalberghi: nel 42% dei confronti il sito non costa meno delle OTA» (87 caratteri). Tipo dato, con la fonte nominata; numero esatto (22% parità più 20% sito più caro, come corpo e description) al posto di «quattro su dieci»; tolto «non ha un motivo per prenotare diretto», che il corpo limita al motivo di prezzo",
+        "Sottotitolo scritto (mancava): due frasi, senza punto finale, con il limite del dato (nazionale, niente Roma) e le tre azioni del corpo",
+        "Mood: serio",
+        "Alternative del titolo: tre tagli diversi dal titolo e tra loro (domanda, contrasto tra prezzo e visibilità, conseguenza sulla primavera 2027), tutte entro 90 caratteri",
+        "Frase citabile: «Un prezzo migliore sul sito non porta prenotazioni dirette se l'ospite non lo trova. Prima del prezzo conta la strada per arrivarci» diventa «Se il sito costa come l'OTA, l'ospite non ha un motivo di prezzo per prenotare diretto. La commissione, però, la paghi tu». La vecchia contraddiceva il corpo («Il prezzo è quindi la prima condizione, non l'unica»), usava una metafora («la strada per arrivarci») e riprendeva da vicino la frase attribuita a Nucara; la nuova chiude la tesi della sezione con un contrasto ospite-albergatore, senza numeri né nomi"
+      ],
+      "segnalazioni": [
+        "Titolo: «diffuso da Federalberghi» perché lo studio è di VistaLink; «Per Federalberghi» attribuirebbe l'analisi all'associazione. Il title_seo («Prezzi tra sito dell'hotel e OTA: cosa controllare») descrive lo stesso articolo: nessun allineamento necessario",
+        "Varietà: gli ultimi titoli pubblicati (7, 9, 14 e 15 dicembre) e gli scartati del 15 e 16 sono conseguenza, contrasto e domanda; un titolo dato con fonte nominata non compare dal 29 novembre",
+        "Condivido le segnalazioni già aperte, fuori dal mio ambito: paragrafo Ricavia con i «sei voti» dell'Hotel Score non allineato alla pagina pubblicata (SEO director); prime due voci di «In breve» complementari, che dicono la stessa cosa (revenue manager); «commissione… che sul canale diretto non c'è» da precisare (revenue manager)",
+        "La frase citabile è nella posizione attuale, dopo il paragrafo sulle condizioni: chiude la sezione sul 42%; se il capo redattore preferisce, può stare subito dopo il primo paragrafo della sezione, che la dimostra"
+      ],
+      "ruolo_ricavia": "Dal punto di vista del racconto, la frase che l'albergatore ripete al collega è il costo in euro della commissione sulle notti in parità: Ricavia confronta le stesse notti canale per canale e mostra quanto costa ogni notte lasciata all'OTA senza un motivo per prenotare diretto"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "NO-GO",
+      "motivo": "Tema già trattato",
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED: la parità lascia la notte sul canale con commissione; ma l'effetto nasce solo da azioni del singolo hotel, tutti gli indicatori sono a intensità bassa o «?», e lo studio non riguarda Roma, le notti di picco né la primavera)",
+        "[x] Ogni numero ha fonte (riletti oggi alle verifiche del capo redattore: comunicato Federalberghi raggiungibile, 63.575 confronti, più di 2.000 strutture ricettive, arrivi 1-13 dicembre 2026, 58%, 13%, 22%, 20%; ANSA conferma numeri, metodo e frasi di Nucara parola per parola; calendario 2027 verificato)",
+        "[x] Fonti citate con link (sufficienti solo perché attribuite: studio non pubblicato di una società con interesse nel tema, diffuso da un'associazione di categoria; l'ANSA riprende lo stesso comunicato e non è una conferma indipendente). Nessuna copia, ma la prima frase dell'apertura ricalca da vicino l'attacco del comunicato («Stesso hotel, stessa notte, stesse condizioni»): da riscrivere se il tema torna",
+        "[ ] Ruolo di Ricavia (non scritto: NO-GO; la bozza del giornalista attribuisce all'Hotel Score «sei voti» con canali e sito, ma la pagina /hotel-score/ su main dal 25/11 ha quattro aree e dice che canali, sito e vendita diretta entreranno più avanti)",
+        "[x] Regole di brand e di copy (difetti di forma correggibili, non corretti perché la bozza non passa: prime due voci di «In breve» che dicono la stessa cosa, «commissione… che sul canale diretto non c'è» imprecisa perché anche il sito ha costi)",
+        "[x] Tono coerente con la matrice (serio, dati di mercato)",
+        "[ ] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED sulla tesi e sulla keyword, ma meccanismo e azioni sono già usciti il 07/12 nel Capodanno: ricerca del proprio hotel su OTA e sito diretto alle stesse condizioni, prenotazioni divise per canale con la commissione in euro, tariffa diretta con le stesse condizioni delle OTA e un vantaggio come la colazione per spostare prenotazioni sul canale che costa meno, commissione che pesa di più in euro sulle notti più care; il 04/12 le stesse condizioni di cancellazione su sito e OTA)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende (VistaLink descritta come fatto)",
+        "[x] Rischi legali della sezione 9 ter (il 13% è riportato come dato dello studio, nessuna differenza di prezzo da applicare, azioni per il singolo hotel, citazioni brevi e attribuite)",
+        "[ ] Da 700 a 1.100 parole (1.043 parole senza paragrafo Ricavia, 1.128 con quello della bozza: sistemabile con tagli, non decisivo)"
+      ],
+      "correzioni": [],
+      "segnalazioni": [
+        "Override motivato del SEO director: il suo APPROVED guarda tesi e keyword ed è corretto su quelle; il manuale del capo redattore (sezione 5) dà NO-GO per «Tema già trattato» anche quando tesi e azioni sono già uscite con un altro numero, salvo un fatto nuovo con fonte che cambia la domanda di Roma. Qui il fatto nuovo è uno studio nazionale su arrivi di inizio dicembre, senza dati per Roma: non cambia domanda né costi degli hotel di Roma. Il revenue manager stesso ha segnalato la vicinanza con il 07/12 e ha solo spostato l'azione 2 sul calcolo costo del vantaggio contro commissione",
+        "Tutte e tre le azioni sono valide in qualsiasi mese e il legame con la primavera 2027 è dichiarato debole dal corpo stesso («Le notti che il tuo hotel vende in queste settimane sono altre»): è lo stesso caso del NO-GO del 13/12 (effetto che dipende solo da un'azione dell'hotel, azioni valide in ogni gennaio) e della lezione del 03/12",
+        "Dopo un NO-GO del 13/12 sul canale diretto e l'azione 3 del 07/12, un terzo articolo sul canale diretto in dieci giorni rischia gli anti-obiettivi 2 e 7 (fotocopia, prodotto in serie)",
+        "Riproponibile dal 31/12 solo con un fatto con fonte che cambia la lettura per Roma: la ricerca completa di VistaLink su Turismo d'Italia con dati per città o per notti di picco, una modifica di commissioni o regole di parità delle OTA con fonte primaria, o un dato con fonte sul mix di canale degli hotel di Roma; e con azioni diverse da quelle del 07/12",
+        "Hotel Score: anche l'articolo pubblicato il 09/12 (Champions League) scrive che l'Hotel Score mostra «prezzi, canali e vendita diretta», dopo il cambio della pagina del 25/11 (commit d3a5545); da valutare per la persona di Ricavia una rettifica (regole comuni, sezione 9 bis). L'articolo del 18/11 era corretto alla data di pubblicazione. conoscenze/ricavia.md (sezione Hotel Score e pratica 4.1 n. 7) da allineare nella pull request settimanale",
+        "Riserva verificata: Consiglio europeo a Roma ancora senza data ufficiale (le testate indicano 18 o 25 marzo); scioperi di gennaio senza fonte primaria. Nessuna sostituzione"
+      ],
+      "ruolo_ricavia": null
+    }
+  ],
+  "slug": "prezzi-sito-hotel-ota-prenotazioni-dirette",
+  "title_seo": "Prezzi tra sito dell'hotel e OTA: cosa controllare · Ricavia",
+  "description": "Studio diffuso da Federalberghi: in più di quattro confronti su dieci il sito dell'hotel non costa meno delle OTA. Come controllare prezzi e canali in primavera",
+  "keyword": {
+    "principale": "prezzi sito hotel e OTA",
+    "secondarie": [
+      "prenotazioni dirette hotel",
+      "commissioni OTA hotel",
+      "mix di canale hotel",
+      "confronto prezzi sito ufficiale Booking"
+    ]
+  },
+  "related_intro": "Per leggere il costo di ogni canale di vendita, approfondisci",
+  "related": [
+    {
+      "label": "quanto pesano le commissioni OTA sul margine",
+      "url": "/indicatori/commissioni-ota/"
+    },
+    {
+      "label": "le politiche di cancellazione diverse tra canali nei tre errori di prezzo",
+      "url": "/journal/tre-errori-prezzo-vediamo-settimana-strutture/"
+    }
+  ],
+  "sottotitolo": "L'analisi di VistaLink su 63.575 confronti è nazionale e non dà dati per Roma. Per le notti di primavera 2027, che vendi adesso, trovi come confrontare il tuo sito con le OTA, calcolare il vantaggio diretto e misurare il pick-up per canale",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Dati di mercato da uno studio di settore: la matrice ammette serio o provocatorio, ma la fonte ha un interesse nel tema e il dato è nazionale, quindi un tono provocatorio caricherebbe un numero che il corpo tratta con prudenza; il corpo ha registro serio"
+  },
+  "alternative_titolo": [
+    "Sito dell'hotel o OTA: l'ospite che confronta i prezzi ha un motivo per prenotare diretto?",
+    "Sito più economico dell'OTA: il prezzo diretto non basta se l'ospite non lo trova",
+    "Primavera 2027: se il sito costa come l'OTA, la notte che vendi adesso paga la commissione"
+  ]
+}
