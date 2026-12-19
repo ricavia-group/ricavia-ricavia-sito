@@ -1,0 +1,332 @@
+{
+  "titolo": "Osservatorio Ricavia: il 12 e il 26 dicembre Roma supera i 160 euro, la zona Termini no",
+  "tesi": "Nelle letture dell'Osservatorio Ricavia (prezzi letti su Booking, confrontati alla stessa distanza dall'arrivo, da 1 a 7 giorni prima), la mediana della zona Stazione Termini vale tra 94 e 96 euro ogni 100 di Roma nel sabato normale del 19 dicembre (Termini 126-137, Roma 133-142), ma tra 72 e 80 nel sabato di picco del 12 (Termini 119-136, Roma 164-173) e 78 nel sabato di picco del 26 a sette giorni dall'arrivo (Termini 133 con 199 alberghi prenotabili, Roma 171); a 12-13 giorni dall'arrivo i tre sabati non si distinguono e la differenza si apre negli ultimi dieci giorni, il periodo in cui l'hotel decide la tariffa, mentre l'Immacolata è l'eccezione, con gli alberghi prenotabili in zona dimezzati negli ultimi giorni e la mediana salita quasi fino a Roma: per il tuo hotel vicino alla stazione il picco della città non è automaticamente il picco della zona, quindi decidi la tariffa delle notti di picco dal tuo pick-up e dai comparabili di zona, non dal livello di Roma, e negli ultimi giorni conta quanti comparabili sono ancora prenotabili prima di valutare uno sconto",
+  "tema": "osservatorio-zona-termini-sabati-picco-roma-dicembre-2026",
+  "categoria": "zone",
+  "fonti": [
+    {
+      "titolo": "Osservatorio Ricavia, prezzi degli alberghi per zona letti su Booking (zone_date, letture dal 23 novembre al 19 dicembre 2026)",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-19"
+    },
+    {
+      "titolo": "Dove conviene avere una struttura ricettiva a Roma: guida ragionata ai quartieri",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/journal/conviene-avere-struttura-ricettiva-roma-guida/",
+      "data": "2026-12-19"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Candidato settimanale sulla zona Termini (nessun articolo su Termini nella settimana 14-20 dicembre): letture ripetute dell'Osservatorio sugli stessi sabati con un andamento della zona diverso da quello di Roma, la condizione chiesta dalla lezione del 26/11 e dal capo redattore nel NO-GO del 26/11",
+      "correzioni": [],
+      "segnalazioni": [
+        "Tema vicino al NO-GO del 26/11 (osservatorio-zona-termini-esquilino-premio-weekend, bloccato fino al 10/12, ora scaduto): il fatto nuovo è quello chiesto allora, cioè lo stesso giorno della settimana in più letture e un andamento di Termini diverso da Roma (sabato normale circa 95 su 100, sabati di picco 72-78 su 100). Le azioni evitano di ripetere solo il profilo per giorno della settimana: confronto dei picchi della città con quelli della zona sui propri sabati di dicembre e controllo dei comparabili ancora in vendita negli ultimi tre giorni. Il pick-up e i comparabili compaiono come base della decisione: il capo redattore valuti se è ripetizione",
+        "I dati vengono dalla storia dei commit di indicatori.json su main, non solo dal file di oggi: tabella completa in letture-osservatorio.txt. Tre coppie di commit contengono la stessa lettura (2-3, 9-10, 13-14 dicembre): contate una volta",
+        "La lettura dell'Immacolata è un solo caso: nel testo è presentata come tale, senza generalizzare. Il 12 dicembre la zona non ha recuperato negli ultimi giorni",
+        "Nessuna fonte esterna: l'articolo regge solo sull'Osservatorio, come ammesso da regole-comuni sezione 4. Le mediane descrivono il mercato e non sono un livello da applicare; nessuna azione indica prezzi o percentuali (9 ter, punto 1)",
+        "La finestra che guarda avanti è breve (26 dicembre, poi i sabati più cari del calendario di Roma, senza date: i sabati del 12-13 febbraio non li cito perché il tema Italia-Irlanda è bloccato fino al 29/12): questa bozza non soddisfa da sola la regola del mix 'guarda avanti'",
+        "Parole del corpo: circa 1.090 compreso il paragrafo Ricavia"
+      ],
+      "ruolo_ricavia": "Ricavia confronta tariffe e calendario dell'hotel con il suo competitive set di zona, non con la media di Roma, e aggiorna ogni giorno tariffe e disponibilità in base all'andamento delle prenotazioni (pratiche 4.1 n. 1 e 6)"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "DA RIVEDERE",
+      "motivo": "La tesi regge ed è anzi più netta del testo (a una settimana dall'arrivo la mediana di Termini è 133-135 euro sia nel sabato normale sia nei due sabati di picco, mentre Roma sale di circa 30 euro), ma nel corpo due dati non corrispondono alle letture di indicatori.json (data di inizio delle letture del 12 dicembre e intervallo degli alberghi prenotabili) e alcune finestre di lettura sono scelte in modo da nascondere letture meno favorevoli: da correggere prima del GO",
+      "correzioni": [
+        "Tesi in meta.json riscritta: il confronto principale è ora a parità di distanza dall'arrivo (una settimana: Termini 135, 134, 133 euro; Roma 141, 173, 171), più solido del rapporto su finestre diverse; l'Immacolata è descritta con gli alberghi in vendita dimezzati, non con il prezzo partito dal minimo del 2 dicembre",
+        "Impatto sugli indicatori: ADR da '↑ bassa' a '=' con i valori a una settimana dall'arrivo (letture del 12, del 5 e del 19 dicembre); il dato non mostrava una crescita della zona nei sabati di picco",
+        "Impatto sugli indicatori: tolta la voce Lead time (↓ media), non dimostrata: un calo della disponibilità negli ultimi giorni c'è anche nel sabato normale (19 dicembre: da 221 a 189 alberghi) e per il 12 (da 181 a 151 nell'ultimo giorno), quindi non è un accorciamento del lead time legato ai picchi; sostituita con Pick-up ? sugli ultimi tre giorni",
+        "Impatto sugli indicatori: Occupazione con la finestra esplicita e il confronto a una settimana degli alberghi prenotabili (12: 209; 26: 199; Immacolata: 156; sabato normale del 19: 215)",
+        "Impatto sugli indicatori: RevPAR con lo stesso segmento delle altre voci (era 'tutti i segmenti') e la conseguenza della tariffa scritta come rischio, non come certezza",
+        "Impatto sugli indicatori: ordine Occupazione, ADR, RevPAR, Pick-up",
+        "Cosa fare adesso, azione 1: aggiunto 'Domani, chiusa la notte del 19' (la notte del 19 è oggi e non ha ancora dati di consuntivo) e resa la frase finale un'indicazione al lettore",
+        "Cosa fare adesso, azione 3: titolo riferito agli alberghi comparabili ancora prenotabili (è ciò che il dato misura, non le camere); 'ti fa vendere' diventa 'rischia di farti vendere'; aggiunto il caso opposto (comparabili ancora in vendita, come per il 12: decide il pick-up)",
+        "Corpo, paragrafo 'Il dato ha un limite preciso': 'solo all'Immacolata la sua domanda è arrivata negli ultimi giorni' diventa 'solo all'Immacolata gli alberghi in vendita nella zona si sono dimezzati negli ultimi giorni': la disponibilità scende negli ultimi giorni anche per il 12 e il 19, la differenza dell'Immacolata è l'entità"
+      ],
+      "segnalazioni": [
+        "Dato da correggere (non corretto da me): 'Per sabato 12 dicembre, nelle letture dal 28 novembre al 1° dicembre' non torna. La lettura del 28 novembre (letto_il 2026-11-28T00:06, commit ff53dc6) ha come 'prossimo' il 5 dicembre, non il 12; le letture del 12 dicembre a quella distanza sono del 29 e 30 novembre e del 1° dicembre (Roma 142-146, Termini 132-138: i valori sono giusti). Va scritto 'dal 29 novembre al 1° dicembre'",
+        "Dato da correggere (non corretto da me): 'Gli alberghi prenotabili in zona sono tra 181 e 209 fino all'11 dicembre' non torna sull'intero periodo citato: la lettura del 1° dicembre ha 212 alberghi (29 novembre 205, 30 novembre 207). Va scritto 'tra 181 e 212' oppure indicata la finestra 'dal 2 all'11 dicembre' (181-209)",
+        "Finestre di lettura selettive, da valutare: per il sabato normale del 19 il testo usa le letture dall'8 al 17 dicembre (rapporto 94-96 su 100) e omette quelle del 6 e 7 dicembre (Termini 121 e 124, Roma 144 e 146: 84-85 su 100, come il 26 a 13 giorni) e del 18 (126 e 133); per il 12 omette la lettura del 2 dicembre (Termini 116, Roma 143: 81 su 100); per l'Immacolata parte dalla lettura del 2 dicembre, che è il minimo di Termini (127), mentre il 23 novembre la zona era a 181 contro 194 di Roma e il 30 novembre a 158 contro 182. I numeri scritti sono giusti per le finestre dichiarate, ma il rapporto 'circa 95 su 100' dipende dalla distanza dall'arrivo. Il confronto a una settimana (Termini 135, 134, 133; Roma 141, 173, 171), che ho usato nella voce ADR, regge senza questa scelta: il capo redattore valuti se portarlo anche nei paragrafi del giornalista",
+        "Ricalcoli verificati e corretti: sabato 19 Termini 133-138 e Roma 141-145 (letture 8-17), rapporti 93,7-96,5 su 100, 'circa 95' corretto; lettura del 19: 125 e 136; sabato 12 dal 5 all'11 Roma 164-173, Termini dal 4 all'11 119-136, dal 7 all'11 119-122 (71,8-72,6 su 100, '72-73' corretto); lettura del 12: 149 e 123; sabato 26 Roma 159 (13) e 171 (19), Termini 131-140, 133 e 199 alberghi, rapporto 84,9 e 77,8 ('da 85 a 78' corretto); Immacolata 127/178 con 136 alberghi, 162/202 con 88, 179/182 con 65 ('più di metà': 136 a 65, meno 52%, corretto). Tutte le mediane hanno più di 5 alberghi letti. La lettura del 19 dicembre (commit a220542) è su origin/main",
+        "Tema vicino a temi bloccati: il paragrafo sull'Immacolata è un consuntivo dell'Osservatorio sul ponte, tema del NO-GO dell'8/12 (osservatorio-consuntivo-ponte-immacolata-2026, bloccato fino al 22/12): qui è un caso a supporto della tesi su Termini, non la tesi, ma il capo redattore valuti; il giornalista segnala già la vicinanza al NO-GO del 26/11 su Termini",
+        "Azioni: le 3 azioni non sono dannose e sono per il singolo hotel (nessun livello di prezzo, nessun invito ad allinearsi, 9 ter punto 1). Pick-up e comparabili sono azioni di metodo già uscite; la parte nuova è il confronto dei propri sabati 5, 12 e 19 e il conteggio dei comparabili prenotabili negli ultimi tre giorni",
+        "Il sabato del 12 è chiamato 'di picco' solo perché la mediana di Roma sale: nessuna fonte dice quale evento o domanda lo ha spinto. Non cambia la tesi, ma l'articolo non deve suggerire una causa",
+        "Per il virality director: la frase citabile 'Roma piena non vuol dire Termini piena' parla di camere piene, ma il dato è una mediana di prezzo degli alberghi ancora prenotabili, non un'occupazione; valuti una formulazione sul prezzo o sulla disponibilità",
+        "Mix: la bozza guarda avanti solo al 26 dicembre e ai 'prossimi sabati di picco' senza date: la finestra delle voci di impatto è quindi breve e generica, come già segnalato dal giornalista"
+      ],
+      "ruolo_ricavia": "Per le notti che il calendario di Roma segna come picco, Ricavia legge il pick-up dell'hotel e i comparabili della sua zona prima di confermare la tariffa e la aggiorna ogni giorno in base a concorrenza e andamento delle prenotazioni, invece di seguire la media della città (pratiche 4.1 n. 1 e 6)"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Tema non duplicato: il NO-GO del 26/11 su Termini (bloccato fino al 10/12, scaduto) chiedeva lo stesso giorno della settimana in più letture, alla stessa distanza dall'arrivo, con un andamento della zona diverso da Roma, e la bozza lo porta (a una settimana dall'arrivo Termini 135, 134 e 133 euro, Roma 141, 173 e 171); nessun articolo pubblicato o proposto negli ultimi 14 giorni ha la tesi 'il picco della città non è il picco della zona'. Keyword inserita nell'apertura e in un h3, 2 collegamenti interni naturali",
+      "correzioni": [
+        "slug: hotel-zona-termini-notti-picco (5 parole, senza date né nomi di giorno), diverso da hotel-zona-termini-premio-weekend (NO-GO del 26/11) e da hotel-zona-termini-alta-velocita-napoli (NO-GO del 5/12); la cartella di lavoro 1-hotel-zona-termini-sabati-picco non coincide con lo slug: l'editore usa 2026-12-19-hotel-zona-termini-notti-picco",
+        "categoria: zone confermata. Non c'è una notizia esterna: il fatto è l'andamento della zona diverso da quello di Roma, come nell'articolo del 27/11 sulla zona Termini (zone); dati era l'alternativa, scelta il 26/11 e il 7/12 quando l'Osservatorio misurava tutta Roma",
+        "title_seo: 'Hotel zona Termini nei sabati di picco di Roma · Ricavia' (56 caratteri contati con Python), keyword all'inizio, senza date, diverso da ogni title di tools/seo.json, di journal/ e degli scartati (in particolare 'Hotel zona Termini: il premio del weekend' e 'Hotel zona Termini e alta velocità Roma-Napoli')",
+        "description: 158 caratteri contati con Python, senza punto finale e senza '…'; nessuna cifra (le mediane restano nel corpo); diversa da ogni altra pagina",
+        "keyword: principale 'hotel zona Termini' (forma indicata da giornalista.md per la rubrica settimanale), secondarie 'sabati di picco hotel Roma', 'tariffe hotel zona Termini', 'alberghi prenotabili zona Termini', 'Osservatorio prezzi hotel Roma'. Title, slug e description la orientano all'albergatore con 'notti di picco', 'tariffa', 'pick-up' e 'comparabili'",
+        "related_intro e related: /journal/affitti-brevi-zona-termini-camere-hotel/ (27/11, competitive set dell'hotel in zona Termini) e /journal/tre-errori-prezzo-vediamo-settimana-strutture/ (sconto dell'ultimo minuto, comparabili invece dell'hotel vicino); nessuno ripete i collegamenti del corpo (/osservatorio/, guida alle zone) né la chiusura (/revenue-management/), nessuno è un articolo di oggi",
+        "Corpo, prima frase dell'apertura: 'i sabati più cari della zona Termini' diventa 'i sabati più cari negli hotel della zona Termini', per inserire la keyword (fatti, numeri e fonti invariati)",
+        "Corpo, secondo h3: 'Sabato 12 e sabato 26: Roma sale, Termini no' diventa 'Hotel zona Termini nei sabati di picco: Roma sale, la zona no' (le date restano nel primo periodo del paragrafo; nessun altro h3 toccato)"
+      ],
+      "segnalazioni": [
+        "Confronto con gli ultimi 14 giorni (5-18 dicembre): pubblicati 7/12 Capodanno (soggiorno minimo sul 31 deciso con il pick-up delle notti accanto), 9/12 Champions League (pick-up tardivo per provenienza, tariffa decisa con i tuoi dati e il competitive set), 14/12 CCNL, 15/12 corali (tariffa dedicata a venerdì e sabato, Osservatorio sugli alberghi prenotabili); NO-GO 5/12 Termini e alta velocità (altro tema, blocco fino al 19/12), 8/12 consuntivo Immacolata, 15/12 Italia-Irlanda, 17/12 sito e OTA. Nessuno ha la tesi della bozza. L'azione 1 (rileggere i propri sabati 5, 12 e 19 per separare i picchi della città da quelli della zona) è nuova; l'azione 3 (quanti comparabili sono ancora prenotabili) era nel NO-GO del 26/11, mai pubblicata; l'azione 2 (tariffa dal pick-up e dai comparabili, non dal livello di Roma) è di metodo, vicina alla frase finale dell'azione 2 del 9/12. Per questo niente veto",
+        "Immacolata (NO-GO dell'8/12, tema osservatorio-consuntivo-ponte-immacolata-2026, bloccato fino al 22/12): la bozza non ripropone quel tema (non usa la serie serale di Roma né il trasferimento a Pasqua; legge zone_date di Termini), ma dedica all'Immacolata un h3 e fonda l'azione 3 su quel solo caso, un consuntivo che conferma il picco atteso (lezione dell'8/12). Il capo redattore valuti se basta come caso di supporto o se va ridotto a una frase",
+        "Fuori dal mio ambito, ancora nel corpo: i due dati segnalati dal revenue manager non sono corretti ('dal 28 novembre al 1° dicembre' invece di 'dal 29 novembre'; 'tra 181 e 209 fino all'11 dicembre' mentre il 1° dicembre erano 212)",
+        "Fuori dal mio ambito: il terzo h3 'L'Immacolata: la zona si riempie negli ultimi due giorni' parla di camere piene, ma il dato è il numero di alberghi prenotabili (dimezzati in tre giorni, come dice il paragrafo); stesso problema della frase citabile già segnalato dal revenue manager. L'apertura dice ancora 'si muove poco, almeno fino agli ultimi giorni', mentre per il 12 la zona non ha recuperato negli ultimi giorni",
+        "Ricerca e durata: l'articolo guarda soprattutto indietro (sabati di dicembre già passati, poi il 26 e 'i prossimi sabati di picco' senza date). Title, slug e description non contengono date, così la pagina resta valida come metodo; il valore di ricerca dipende però dalla parte di metodo, non dal consuntivo",
+        "Rubrica settimanale su Termini: 'hotel zona Termini' è la keyword principale anche dei due NO-GO del 26/11 e del 5/12 e secondaria dell'articolo pubblicato il 27/11; con un articolo su Termini ogni settimana conviene distinguere ogni volta title e slug con il tema (qui 'notti di picco') per evitare pagine in concorrenza tra loro"
+      ],
+      "ruolo_ricavia": "Dal punto di vista della ricerca, l'albergatore della zona Termini che cerca come decidere le notti di picco trova il passo successivo naturale nel revenue management (/revenue-management/, già chiusura del paragrafo Ricavia): il confronto quotidiano con i comparabili della zona invece che con la mediana di Roma; l'Hotel Score è l'alternativa se il capo redattore preferisce una pagina di ingresso gratuita"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "La storia c'è ed è concreta: un dato proprio, letto più volte alla stessa distanza dall'arrivo, mostra che il picco di prezzo della città non arriva alla zona della stazione; titolo di tipo dato con fonte nominata, diverso dai due contrasti pubblicati il 14 e il 15 dicembre, mood serio",
+      "correzioni": [
+        "Titolo: da 'Hotel zona Termini: nei sabati di picco di Roma la zona della stazione sale meno della città' (titolo di lavoro) a 'Osservatorio Ricavia: nei sabati di picco Roma sale di circa 30 euro, la zona Termini no' (88 caratteri contati con Python). Tipo dato con fonte nominata nel titolo; gli ultimi due pubblicati (14/12 CCNL e 15/12 corali) sono contrasti, il 9/12 e il 7/12 conseguenze, il 4/12 domanda; l'ultimo titolo di tipo dato è del 24/11. Il dato viene dal confronto a una settimana dall'arrivo nella voce ADR (Roma 141 nel sabato normale, 173 e 171 nei sabati del 12 e del 26: più 32 e più 30 euro; Termini 135, 134, 133): 'circa 30' e non un numero preciso",
+        "Sottotitolo scritto (non c'era): due frasi, senza punto finale; dice 'prezzo mediano degli alberghi ancora prenotabili', non occupazione né ADR, e porta le due azioni nuove (pick-up e comparabili, comparabili ancora in vendita negli ultimi tre giorni)",
+        "Mood: serio (matrice: dati di mercato, serio o provocatorio; corpo di servizio, limiti del dato dichiarati, tema di prezzi tra hotel della stessa zona)",
+        "alternative_titolo: tre tagli diversi dal titolo, tutti entro 90 caratteri e unici: domanda ('Sabato di picco a Roma: la tariffa del tuo hotel in zona Termini segue la città o la zona?', 90), contrasto ('Il sabato più caro di Roma non è il sabato più caro della zona Termini', 70), conseguenza ('Nei sabati più cari di Roma la zona Termini ha prezzi da sabato normale: parti dal pick-up', 90)",
+        "Frase citabile: 'Roma piena non vuol dire Termini piena. Il segnale della tua zona arriva tardi, e arriva dalle camere ancora in vendita' diventa 'Una notte cara per Roma può essere una notte normale nella tua zona. Il segnale arriva dagli alberghi vicini ancora prenotabili, non dalla mediana della città': la vecchia frase parlava di camere piene (occupazione) e di camere in vendita, mentre il dato misura prezzi mediani e alberghi prenotabili (segnalato da revenue manager e SEO director); tolto anche 'arriva tardi', non vero per il 12 dicembre. Contrasto senza numeri né assoluti ('può essere'), verbi attivi, niente punto finale, dopo il paragrafo che la dimostra"
+      ],
+      "segnalazioni": [
+        "Il numero del titolo ('circa 30 euro') regge sul confronto a una settimana dall'arrivo, oggi solo nella voce ADR di 'Impatto sugli indicatori': se il capo redattore porta quel confronto anche nei paragrafi (come propone il revenue manager), il titolo resta valido; se il confronto a una settimana viene tolto, il titolo va sostituito con l'alternativa a domanda o di contrasto, che non contengono numeri",
+        "Fuori dal mio ambito, ancora nel corpo: il terzo h3 'L'Immacolata: la zona si riempie negli ultimi due giorni' parla di camere piene, mentre il dato è il numero di alberghi prenotabili (da 136 a 65); una formulazione coerente sarebbe per esempio 'L'Immacolata: gli alberghi in vendita si dimezzano negli ultimi giorni'. L'apertura dice 'si muove poco, almeno fino agli ultimi giorni', ma per il 12 la zona non ha recuperato negli ultimi giorni",
+        "Fuori dal mio ambito, ancora nel corpo: i due dati segnalati dal revenue manager ('dal 28 novembre' invece di 'dal 29 novembre'; 'tra 181 e 209' mentre il 1° dicembre erano 212). Il titolo e il sottotitolo non usano questi numeri",
+        "Il titolo-hook e il title_seo ('Hotel zona Termini nei sabati di picco di Roma · Ricavia') descrivono lo stesso articolo: nessun allineamento necessario",
+        "La frase citabile ha un tono più neutro della precedente: la scelta tra impatto e precisione è andata alla precisione (regole comuni, sezione 10, punto 1)"
+      ],
+      "ruolo_ricavia": "Dal punto di vista del racconto, il paragrafo Ricavia funziona se mostra il gesto concreto che il titolo promette: per la notte di picco della città, Ricavia guarda prima il pick-up dell'hotel e i comparabili della zona ancora prenotabili, poi decide la tariffa, invece di seguire il prezzo di Roma"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "RIMANDA",
+      "motivo": "Forma (titolo, tono, lunghezza, copy)",
+      "correzioni": [],
+      "segnalazioni": [
+        "Fatti ricontrollati da me su zone_date in tutti i commit «Indicatori del giorno» su main (ff53dc6 … a220542): i due dati segnalati sono sbagliati. La lettura del 28 novembre ha come prossimo sabato il 5 dicembre, quindi le letture del 12 a quella distanza partono dal 29 novembre; il 1° dicembre gli alberghi prenotabili in zona per il 12 sono 212, non 209. Tutti gli altri numeri del corpo corrispondono alle finestre dichiarate",
+        "Non è GO: oltre ai due numeri, il corpo confronta sabati a distanze diverse dall'arrivo ('lo stesso rapporto del 19': sabato 12 a 11-13 giorni contro sabato 19 a 2-11 giorni) e sceglie finestre favorevoli (sabato 19 senza le letture del 6 e del 7 dicembre, 84-85 su 100; Immacolata a partire dal minimo del 2 dicembre). Apertura e titolo generalizzano a tutti i sabati di picco, mentre all'Immacolata Termini è salita quasi fino a Roma; il terzo h3 parla di zona che 'si riempie' su un dato di disponibilità; 'sabato senza eventi particolari' non ha fonte; il corpo supera le 1.100 parole (1.199 con il paragrafo Ricavia, conteggio di tools/journal.py). Sistemare tutto questo richiede di riscrivere due sezioni, non un ritocco",
+        "Non è NO-GO: la tesi regge meglio del testo. Alla stessa distanza dall'arrivo, da 1 a 7 giorni prima, il sabato 19 ha Termini tra 94 e 96 euro ogni 100 di Roma, il sabato 12 tra 72 e 80, il sabato 26 78 a una settimana; a 12-13 giorni i tre sabati non si distinguono e la differenza si apre negli ultimi dieci giorni. È la condizione posta dal NO-GO e dalla lezione del 26/11 (stesso giorno della settimana in più letture, andamento della zona diverso da Roma). I dati sono verificabili e verificati: non è 'dati non verificabili'",
+        "Tema: SEO director APPROVED senza veto, valutazione condivisa. Negli ultimi 14 giorni (5-18 dicembre) nessun articolo pubblicato ha la tesi 'il picco della città non è il picco della zona'; l'azione 1 (rileggere i propri sabati 5, 12 e 19) e l'azione 3 (contare i comparabili ancora prenotabili negli ultimi tre giorni) non sono uscite; l'azione 2 è di metodo, vicina al 9/12. Diversamente dal 16/12, la condizione della lezione qui porta anche azioni nuove, non solo un dato nuovo",
+        "Immacolata: il consuntivo del ponte è il tema del NO-GO dell'8/12, bloccato fino al 22/12. Come caso di supporto è ammesso, ma senza h3 proprio e in un solo paragrafo breve (istruzioni 8-10 in rimanda-1.md)",
+        "Guarda al passato: la finestra in avanti è il 26 dicembre e i prossimi sabati di picco senza date; con una sola bozza il mix della giornata non ha un articolo tra 2 settimane e 6 mesi. È una regola del quadro della giornata, non della griglia: meglio un mix imperfetto che un articolo debole, e la riserva (EBTL su testate, CNR con tesi già uscita il 7/11) non è più forte. Nessuna sostituzione: la bozza non ha NO-GO",
+        "Istruzioni per la riscrittura in /tmp/redazione-2026-12-19/rimanda-1.md, una per riga; dopo la riscrittura la bozza ripassa da tutta la war room, poi GO o NO-GO definitivo. Paragrafo Ricavia finale non scritto: si scrive solo al GO"
+      ],
+      "griglia": [
+        "[ ] Tesi revenue chiara e corretta (revenue manager DA RIVEDERE; la tesi regge sui dati alla stessa distanza dall'arrivo, ma apertura, titolo e paragrafi la generalizzano a tutti i sabati di picco, Immacolata compresa, e la appoggiano su finestre a distanze diverse)",
+        "[ ] Ogni numero ha fonte o è dichiarato stima Ricavia (fonte Osservatorio presente e verificata, ma due numeri non corrispondono: 28 invece di 29 novembre, 209 invece di 212; finestre selettive per il 19, il 12 e l'Immacolata)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta (/osservatorio/ e guida alle zone; dati propri)",
+        "[ ] Ruolo di Ricavia presente, al massimo 2 paragrafi, utile e non pubblicitario (bozza del giornalista accettabile; il paragrafo finale si scrive al GO)",
+        "[ ] Regole di brand e di copy di CLAUDE.md rispettate (terzo h3 'si riempie' su un dato di disponibilità, 'camere in vendita' per alberghi prenotabili, 'sabato senza eventi particolari' senza fonte, 'Domani' nell'azione 1 che diventa falso alla pubblicazione)",
+        "[x] Tono coerente con la matrice del mood (serio, dati di mercato)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; condizione del 26/11 soddisfatta; azioni 1 e 3 nuove; Immacolata da ridurre a caso di supporto)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali della sezione 9 ter (solo mediane aggregate con più di 5 alberghi, nessun livello di prezzo da applicare, azioni per il singolo hotel)",
+        "[ ] Da 700 a 1.100 parole, struttura completa (struttura completa, ma 1.199 parole con il paragrafo Ricavia e 1.136 senza, conteggio di tools/journal.py)"
+      ]
+    },
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "riscrittura dopo RIMANDA",
+      "correzioni": [
+        "Istruzione 1: tolta la frase sulle letture dal 28 novembre al 1° dicembre per il sabato 12 (confrontava distanze diverse dall'arrivo); la finestra dal 29 novembre resta solo per gli alberghi prenotabili",
+        "Istruzione 2: 'tra 181 e 209 fino all'11 dicembre' diventa 'tra 181 e 212 dal 29 novembre all'11 dicembre' (212 nella lettura del 1° dicembre)",
+        "Istruzione 3: 'la zona ha ancora molte camere in vendita' diventa 'la zona ha ancora molti alberghi prenotabili'",
+        "Istruzione 4: prime due sezioni ricostruite sul confronto da 1 a 7 giorni prima: sabato 19 (letture 12-18 dicembre) Termini 126-137, Roma 133-142, 94-96 ogni 100; sabato 12 (letture 5-11 dicembre) Termini 119-136, Roma 164-173, 72-80 ogni 100; sabato 26 (lettura del 19 dicembre) Termini 133 con 199 alberghi prenotabili, Roma 171, 78 ogni 100. Ricalcolati da zone_date in tutti i commit",
+        "Istruzione 5: tolti 'circa 95 euro ogni 100' sulle letture dall'8 al 17 dicembre, 'lo stesso rapporto del 19' e la lettura della mattina del 19 per il sabato 19",
+        "Istruzione 6: aggiunto il paragrafo sulla finestra: a 12-13 giorni dall'arrivo nessuno dei due sabati di picco era sotto il sabato normale (12: 92-95; 26: 85; 19: 84-85); la differenza si apre negli ultimi dieci giorni, il periodo in cui il tuo hotel decide la tariffa",
+        "Istruzione 7: tolto 'Sabato 19 dicembre è un sabato senza eventi particolari'; 'sabato normale' (19) e 'sabati di picco' (12 e 26) definiti solo con la mediana di Roma (133-142 euro contro più di 160), senza causa del picco",
+        "Istruzione 8: eliminato l'h3 'L'Immacolata: la zona si riempie negli ultimi due giorni'; l'Immacolata è un solo paragrafo di 68 parole nella seconda sezione, aperto come eccezione",
+        "Istruzione 9: nel paragrafo sull'Immacolata i dati indicati: 28 novembre Termini 142 contro 166 di Roma con 156 alberghi prenotabili; dal 2 al 5 dicembre alberghi da 136 a 65 e mediana da 127 (valore più basso della serie per quella notte) a 179 contro 182 di Roma",
+        "Istruzione 10: 'la zona si riempie' diventa 'gli alberghi prenotabili si dimezzano'",
+        "Istruzione 11: prima frase dell'apertura limitata ai sabati del 12 e del 26 dicembre, con 'hotel della zona Termini'",
+        "Istruzione 12: tolto 'almeno fino agli ultimi giorni' dall'apertura",
+        "Istruzione 13: 'nei sabati di picco di dicembre' diventa 'il 12 e il 26 dicembre'; verbo al presente ('ha prezzi') perché il 26 è una notte futura; tolta la coda sull'Immacolata, già nel paragrafo precedente, per la lunghezza",
+        "Istruzione 14: paragrafo sulla zona della stazione ridotto a ciò che dice la guida collegata ('la più affollata di offerta e la più pratica per l'ospite che arriva e riparte in treno o dagli aeroporti'); tolte 'la zona con più alberghi della città' e 'Una notte che riempie il centro non sempre arriva fino alla stazione', senza fonte",
+        "Istruzione 15: azione 1, 'Domani, chiusa la notte del 19' diventa 'Chiusa la notte del 19'",
+        "Istruzione 16: box 'In breve', 'Nei sabati normali la zona segue la città da vicino' diventa 'La mediana di Termini segue quella di Roma nel sabato 19'; 'Le camere in vendita in zona anticipano la domanda degli ultimi giorni' diventa 'Gli alberghi prenotabili misurano la disponibilità, non la domanda'",
+        "Istruzione 17: 'Impatto sugli indicatori' e 'Cosa fare adesso' non toccati oltre all'istruzione 15; i numeri ripresi dai paragrafi (135, 134, 133; 141, 173, 171; 209, 199, 156, 215; 136-65; 181-151) ricontrollati e corretti, nessuna modifica necessaria",
+        "Istruzione 18: corpo senza il paragrafo Ricavia 999 parole, 1.062 con il paragrafo Ricavia (conteggio di tools/journal.py: tag tolti, divisione sugli spazi); erano 1.136 e 1.199",
+        "Istruzione 19: 4 h3 (Sabato 19 dicembre; Hotel zona Termini, sabati 12 e 26 dicembre; Impatto sugli indicatori; Cosa fare adesso). Il secondo h3 conserva la keyword 'hotel zona Termini' ma 'nei sabati di picco' diventa 'sabati 12 e 26 dicembre', per lo stesso perimetro delle istruzioni 11, 13 e 21",
+        "Istruzione 20: aggiornati tesi in meta.json, fonti.md (sezione Conferma, con le finestre e i valori a 12-13 giorni), letture-osservatorio.txt (finestre usate nel testo in testa al file) e note-giornalista.md (conteggio parole)",
+        "Istruzione 21: non del mio ambito (titolo e sottotitolo del virality director): segnalata sotto"
+      ],
+      "segnalazioni": [
+        "Titolo e sottotitolo del virality director non sono più coerenti con l'istruzione 21: il titolo 'Osservatorio Ricavia: nei sabati di picco Roma sale di circa 30 euro, la zona Termini no' generalizza a tutti i sabati di picco, Immacolata compresa, e il sottotitolo ('nei sabati più cari della città') ha lo stesso perimetro; il 'circa 30 euro' regge solo sul confronto a una settimana, oggi solo nella voce ADR. Da rifare con il 12 e il 26 dicembre nominati o con l'alternativa di contrasto senza numeri",
+        "Per il SEO director: anche title_seo ('Hotel zona Termini nei sabati di picco di Roma') e description ('Nei sabati di picco di Roma i prezzi degli hotel in zona Termini salgono poco') generalizzano a tutti i sabati di picco; il secondo h3 è cambiato ('Hotel zona Termini, sabati 12 e 26 dicembre: Roma sale, la zona no'), keyword conservata: da verificare",
+        "Per il revenue manager: l'azione 3 dice 'Se si dimezzano, come all'Immacolata, la domanda della zona sta arrivando', mentre l'istruzione 10 e il nuovo box leggono gli alberghi prenotabili come disponibilità e non come domanda; non l'ho toccata (istruzione 17)",
+        "Per il revenue manager: nel paragrafo 'Il dato ha un limite preciso' ho tolto per la lunghezza la coda sull'Immacolata ('solo all'Immacolata gli alberghi in vendita nella zona si sono dimezzati negli ultimi giorni'), che era una sua correzione: lo stesso fatto è nel paragrafo sull'Immacolata subito sopra",
+        "Lunghezza al limite: 999 parole senza il paragrafo Ricavia; ogni aggiunta nei passaggi successivi della war room richiede un taglio equivalente",
+        "Mix della giornata invariato: la finestra in avanti è il 26 dicembre e i prossimi sabati di picco senza date"
+      ],
+      "ruolo_ricavia": "Ricavia confronta tariffe e pick-up dell'hotel con i comparabili della sua zona ancora prenotabili negli ultimi dieci giorni prima di una notte di picco della città, invece di seguire la mediana di Roma"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "Secondo passaggio: tesi confermata e numeri del corpo, di Impatto sugli indicatori e di Cosa fare adesso ricalcolati su zone_date in tutti i commit «Indicatori del giorno» su origin/main (91cf9bc … a220542, letture doppie contate una volta): tutti corrispondono; corrette le tre frasi delle mie sezioni che leggevano il calo degli alberghi prenotabili come vendita o domanda (istruzione 10), a parole invariate o in calo (996 senza paragrafo Ricavia)",
+      "correzioni": [
+        "Cosa fare adesso, azione 3: 'Se si dimezzano, come all'Immacolata, la domanda della zona sta arrivando e uno sconto…' diventa 'Se si dimezzano, come all'Immacolata, l'ospite trova meno alternative e uno sconto…': il dato misura la disponibilità della zona, non la domanda (istruzione 10 e box In breve); il meccanismo che sconsiglia lo sconto resta valido (meno alberghi comparabili prenotabili, meno alternative per l'ospite). Segnalazione del giornalista risolta (−2 parole)",
+        "Impatto sugli indicatori, Pick-up: 'la vendita degli ultimi giorni decide la notte' diventa 'il tuo pick-up degli ultimi giorni decide la notte': il calo degli alberghi prenotabili in zona non è una vendita misurata; la voce parla del pick-up dell'hotel (+1 parola)",
+        "Impatto sugli indicatori, ADR: 'vicini a quelli di un sabato normale, salvo una vendita rapida negli ultimi giorni come all'Immacolata' diventa 'vicini a un sabato normale, salvo un rapido calo della disponibilità negli ultimi giorni, come all'Immacolata': stesso motivo (0 parole)",
+        "Impatto sugli indicatori, Occupazione: 'l'offerta in vendita è ampia' diventa 'l'offerta è ampia' (taglio di 2 parole per compensare)",
+        "Tesi in meta.json confermata senza modifiche: corrisponde ai numeri ricalcolati e alla struttura del corpo riscritto",
+        "Conteggio come tools/journal.py: corpo senza paragrafo Ricavia da 999 a 996 parole, con il paragrafo Ricavia da 1.062 a 1.059; 4 h3; markup verificato con verifica_corpo di tools/journal.py (nessun errore)"
+      ],
+      "segnalazioni": [
+        "Ricalcolo completo, nessun numero da correggere: sabato 19 da 1 a 7 giorni (letture 12-18 dicembre, senza lettura propria il 14) Termini 126-137, Roma 133-142, rapporti 93,7-96,5 (94-96 corretto); sabato 12 (letture 5-11 dicembre, senza il 10) Termini 119-136, Roma 164-173, rapporti 71,8-80,0 (72-80 corretto); sabato 26 lettura del 19 dicembre 133 (199 alberghi) contro 171, 77,8 (78 corretto); a 12-13 giorni sabato 12 92,4 e 94,5 (92-95), sabato 26 84,9 (85), sabato 19 84,0 e 84,9 (84-85); alberghi per il 12 dal 29 novembre all'11 dicembre 181-212; Immacolata 28 novembre 142/166 con 156 alberghi, dal 2 al 5 dicembre da 136 a 65 alberghi (meno 52%: 'si dimezzano' corretto) e da 127 a 179 contro 182, 127 minimo della serie (181, 145, 146, 142, 143, 158, 135, 127, 162, 179); numeri delle mie sezioni a una settimana 135/215, 134/209, 133/199, 142/156 per Termini e 141, 173, 171 per Roma, per il 12 da 181 a 151 alberghi nell'ultimo giorno. Tutte le mediane hanno più di 5 alberghi letti",
+        "Precisione da conoscere, nessuna modifica: la definizione 'sabati di picco quando la mediana di Roma supera i 160 euro' vale nella finestra da 1 a 7 giorni dichiarata nel paragrafo; a 13 giorni Roma per il 26 era a 159. Con la stessa definizione anche il 5 dicembre è un sabato di picco (Roma 166-202), coerente con il paragrafo che lo presenta come eccezione",
+        "La coda che avevo aggiunto al paragrafo 'Il dato ha un limite preciso' è stata tolta dal giornalista per la lunghezza: va bene, lo stesso fatto è nel paragrafo sull'Immacolata",
+        "Per il virality director (istruzione 21, ancora aperta): il titolo 'nei sabati di picco Roma sale di circa 30 euro, la zona Termini no' generalizza anche all'Immacolata, dove Termini è salita da 142 a 179 contro 182 di Roma; il 'circa 30 euro' (141 contro 173 e 171) regge solo sul 12 e sul 26 a una settimana, valori oggi solo nella voce ADR. Anche il sottotitolo ('nei sabati più cari della città') ha lo stesso perimetro. Numeri del titolo corretti, perimetro da restringere al 12 e al 26 o alternativa senza numeri",
+        "Per il SEO director: title_seo e description ('Nei sabati di picco di Roma i prezzi degli hotel in zona Termini salgono poco') hanno lo stesso perimetro largo del titolo",
+        "Azioni: 3, non dannose, per il singolo hotel, nessun livello di prezzo né invito ad allinearsi (9 ter, punto 1); nessuna lettura di occupazione o domanda dal dato di disponibilità rimasta nelle mie sezioni",
+        "Margine di lunghezza: 4 parole sotto il limite di 1.000 senza paragrafo Ricavia"
+      ],
+      "ruolo_ricavia": "Prima di confermare la tariffa di una notte che il calendario di Roma segna come picco, Ricavia confronta il pick-up dell'hotel con i comparabili della sua zona ancora prenotabili e aggiorna ogni giorno tariffe e disponibilità in base all'andamento delle prenotazioni (pratiche 4.1 n. 1 e 6)"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Secondo passaggio: tema non duplicato (nessun articolo pubblicato o proposto dal 5 al 18 dicembre ha la tesi 'il picco della città non è il picco della zona', l'Immacolata è ora un paragrafo di supporto senza h3); keyword nella prima frase dell'apertura e nel secondo h3, 2 collegamenti interni naturali più la chiusura; corretta la description, che generalizzava a tutti i sabati di picco un andamento che vale solo per il 12 e il 26 dicembre",
+      "correzioni": [
+        "description: da 'Nei sabati di picco di Roma i prezzi degli hotel in zona Termini salgono poco: cosa mostra l'Osservatorio e come decidere la tariffa con pick-up e comparabili' (158 caratteri) a 'Il 12 e il 26 dicembre i prezzi di Roma salgono, quelli degli hotel in zona Termini si muovono poco: cosa mostra l'Osservatorio e come decidere la tua tariffa' (158 caratteri contati con Python, senza punto finale e senza '…'): la vecchia frase diceva che in tutti i sabati di picco gli hotel in zona Termini salgono poco, falso per l'Immacolata (Termini da 127 a 179 contro 182 di Roma); la nuova limita il fatto al 12 e al 26 dicembre (istruzioni 11 e 21 di rimanda-1.md) e usa 'si muovono poco' come l'apertura. Le due date non sono cifre provvisorie; nessuna mediana nella description; keyword 'hotel zona Termini' presente; diversa da ogni description di tools/seo.json, di journal/ e degli scartati",
+        "Nessuna modifica ad articolo.html: corpo a 996 parole senza paragrafo Ricavia (1.059 con), conteggio come tools/journal.py"
+      ],
+      "segnalazioni": [
+        "title_seo confermato: 'Hotel zona Termini nei sabati di picco di Roma · Ricavia' (56 caratteri contati con Python). Non afferma una direzione dei prezzi: indica l'argomento, e i sabati di picco di Roma esaminati dal corpo sono tre (5, 12 e 26 dicembre), Immacolata compresa come eccezione. Il perimetro coincide quindi con il contenuto; date escluse perché invecchiano il title. Se il capo redattore preferisce comunque restringerlo, alternativa senza date e senza affermazioni: 'Hotel zona Termini nei picchi di Roma: la tariffa · Ricavia' (59 caratteri, unico)",
+        "slug 'hotel-zona-termini-notti-picco' confermato: 5 parole, senza date né nomi di giorno, unico (diverso da hotel-zona-termini-premio-weekend del 26/11 e da hotel-zona-termini-alta-velocita-napoli del 5/12); cartella dell'editore 2026-12-19-hotel-zona-termini-notti-picco",
+        "h3 e keyword: il secondo h3 riscritto dal giornalista ('Hotel zona Termini, sabati 12 e 26 dicembre: Roma sale, la zona no') conserva la keyword e ha il perimetro corretto (istruzioni 11 e 19); la prima frase dell'apertura contiene 'hotel della zona Termini'; la keyword compare al massimo una volta per paragrafo; 4 h3",
+        "Collegamenti: corpo con /osservatorio/ e /journal/conviene-avere-struttura-ricettiva-roma-guida/ (2 naturali) più la chiusura /revenue-management/; related invariati (/journal/affitti-brevi-zona-termini-camere-hotel/, articolo del 27/11 pubblicato, e /journal/tre-errori-prezzo-vediamo-settimana-strutture/, storico in tools/seo.json): pagine esistenti, nessuno ripete un collegamento del corpo, nessuno è un articolo di oggi",
+        "Ripetizione di tema ricontrollata: NO-GO del 26/11 su Termini (blocco scaduto il 10/12) con la condizione della lezione soddisfatta; NO-GO dell'8/12 sul consuntivo dell'Immacolata (bloccato fino al 22/12) ridotto a caso di supporto in un paragrafo senza h3, come chiesto dall'istruzione 8; NO-GO del 5/12 su Termini e alta velocità con un altro tema; pubblicati del 7, 9, 14 e 15 dicembre con tesi diverse. Niente veto",
+        "Per il virality director (istruzione 21 ancora aperta, fuori dal mio ambito): titolo ('nei sabati di picco Roma sale di circa 30 euro, la zona Termini no') e sottotitolo ('nei sabati più cari della città') hanno ancora il perimetro largo. Dopo la correzione della description, title_seo e description non contengono numeri: un nuovo titolo con il 12 e il 26 dicembre o l'alternativa di contrasto senza numeri resta coerente con entrambi",
+        "Keyword secondaria 'sabati di picco hotel Roma' tenuta: è una ricerca dell'albergatore sull'argomento, non un'affermazione nel testo"
+      ],
+      "ruolo_ricavia": "Dal punto di vista della ricerca, l'albergatore della zona Termini che cerca come decidere la tariffa delle notti di picco della città trova il passo successivo naturale nel revenue management (/revenue-management/, chiusura del paragrafo Ricavia): il confronto quotidiano del pick-up con i comparabili della zona invece che con la mediana di Roma"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "Secondo passaggio: la storia regge ed è più netta dopo la riscrittura; titolo e sottotitolo ora hanno il perimetro del corpo (il 12 e il 26 dicembre, Immacolata come eccezione), il numero del titolo è la soglia di 160 euro scritta nel corpo, mood serio confermato, frase citabile allineata al nuovo corpo (pick-up e comparabili, non la disponibilità come segnale di domanda)",
+      "correzioni": [
+        "Titolo (istruzione 21 di rimanda-1.md): da 'Osservatorio Ricavia: nei sabati di picco Roma sale di circa 30 euro, la zona Termini no' (88 caratteri) a 'Osservatorio Ricavia: il 12 e il 26 dicembre Roma supera i 160 euro, la zona Termini no' (87 caratteri contati con Python). Il vecchio titolo generalizzava a tutti i sabati di picco, Immacolata compresa (Termini da 127 a 179 contro 182 di Roma), e il 'circa 30 euro' era una differenza calcolata (141 contro 173 e 171) che il corpo non scrive. Il nuovo nomina il 12 e il 26 dicembre e usa solo un numero scritto nel corpo: 'I «sabati di picco» sono il 12 e il 26 dicembre, quando la mediana di Roma supera i 160 euro' (Roma 164-173 per il 12, 171 per il 26). 'La zona Termini no' verificato su letture-osservatorio.txt: Termini mai sopra i 138 euro per il 12 e per il 26 in nessuna lettura riportata (119-136 da 1 a 7 giorni per il 12, 123 il giorno stesso; 131-138 per il 26). Tipo dato con fonte nominata ('Osservatorio Ricavia'), con un contrasto tra città e zona; gli ultimi pubblicati del 14/12 e del 15/12 sono contrasti puri, l'ultimo dato è del 24/11",
+        "Sottotitolo: da 'Nelle letture di dicembre, a una settimana dall'arrivo, il prezzo mediano degli alberghi ancora prenotabili in zona Termini è quasi lo stesso nel sabato normale e nei sabati più cari della città. Per il tuo hotel la tariffa delle notti di picco parte dal pick-up e dai comparabili di zona, e negli ultimi tre giorni conta quanti sono ancora in vendita' a 'Il 12 e il 26 dicembre, da uno a sette giorni prima dell'arrivo, il prezzo mediano degli alberghi ancora prenotabili in zona Termini è vicino a quello del sabato normale del 19, mentre all'Immacolata la zona è salita quasi fino a Roma. Per il tuo hotel la tariffa delle notti di picco parte dal pick-up e dai comparabili di zona'. Tolto 'nei sabati più cari della città' (perimetro largo); nominati il 12 e il 26 dicembre con la finestra del corpo (da uno a sette giorni prima); 'vicino a quello del sabato normale del 19' regge sul corpo (Termini 119-136 per il 12 e 133 per il 26, contro 126-137 per il 19); dichiarata l'eccezione dell'Immacolata ('la zona è salita quasi fino a Roma': 179 contro 182). Tolto 'negli ultimi tre giorni conta quanti sono ancora in vendita' per non leggere la disponibilità come domanda (box 'In breve'). Due frasi, senza punto finale",
+        "alternative_titolo: da [\"Sabato di picco a Roma: la tariffa del tuo hotel in zona Termini segue la città o la zona?\", \"Il sabato più caro di Roma non è il sabato più caro della zona Termini\", \"Nei sabati più cari di Roma la zona Termini ha prezzi da sabato normale: parti dal pick-up\"] a tre tagli con lo stesso perimetro: domanda 'Sabato 26 dicembre: la tariffa del tuo hotel in zona Termini segue Roma o la zona?' (82 caratteri, guarda alla prossima notte di picco); contrasto senza numeri 'Il sabato più caro di Roma non è sempre il sabato più caro della zona Termini' (77, 'non è sempre' lascia spazio all'Immacolata); conseguenza 'Il 12 e il 26 dicembre Termini ha prezzi vicini al sabato normale: parti dal tuo pick-up' (88, riprende la frase del corpo 'il 12 e il 26 dicembre la zona Termini ha prezzi più vicini a un sabato normale' e l'azione 2). Tutte entro 90 caratteri, senza punto finale, diverse da pubblicati, tools/seo.json e scartati",
+        "Mood: serio confermato; aggiornato il 'perche' sul corpo riscritto (Immacolata come eccezione)",
+        "Frase citabile in articolo.html: 'Il segnale arriva dagli alberghi vicini ancora prenotabili, non dalla mediana della città' diventa 'Il segnale arriva dal tuo pick-up e dai comparabili, non dalla mediana cittadina'. Il nuovo corpo dice che gli alberghi prenotabili misurano la disponibilità, non la domanda (box 'In breve', azione 3 del revenue manager), e che la tariffa parte dal tuo pick-up e dai comparabili (azione 2, che usa anche 'mediana cittadina'): la vecchia frase faceva della disponibilità il segnale. Prima frase invariata ('può essere' tiene conto dell'Immacolata). Stesso numero di parole (13 contro 13): corpo a 996 parole senza paragrafo Ricavia, 1.059 con, conteggio come tools/journal.py"
+      ],
+      "segnalazioni": [
+        "Title_seo ('Hotel zona Termini nei sabati di picco di Roma · Ricavia') non afferma una direzione dei prezzi e descrive lo stesso articolo del nuovo titolo: nessun allineamento necessario dal mio lato; resta valida l'alternativa del SEO director se il capo redattore vuole restringerlo",
+        "'Roma supera i 160 euro' nel titolo è la forma breve di 'la mediana di Roma supera i 160 euro' del corpo, come 'Roma sale' nel secondo h3; la soglia vale nella finestra da 1 a 7 giorni (a 13 giorni il 26 era a 159, nota del revenue manager)",
+        "Keyword secondaria 'sabati di picco hotel Roma' (SEO director): è una ricerca, non un'affermazione, e non entra in titolo o sottotitolo"
+      ],
+      "ruolo_ricavia": "Dal punto di vista del racconto, il paragrafo Ricavia chiude bene se mostra il gesto del titolo per la prossima notte di picco, il 26 dicembre: Ricavia confronta il pick-up dell'hotel con i comparabili della zona prima di confermare la tariffa, invece di seguire la mediana di Roma"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "correzioni": [
+        "Sottotitolo: 'Il 12 e il 26 dicembre, da uno a sette giorni prima dell'arrivo, il prezzo mediano…' diventa 'Il 12 dicembre, da uno a sette giorni prima dell'arrivo, e il 26 a una settimana, il prezzo mediano…': per il 26 c'è una sola lettura nella finestra (19 dicembre, 7 giorni prima), come dice il corpo; la vecchia frase faceva credere a letture del 26 da uno a sette giorni che non esistono ancora",
+        "Corpo, paragrafo 'Il dato ha un limite preciso': 'se i meno cari si riempiono, la mediana sale' diventa 'se i meno cari non sono più prenotabili, la mediana sale': il dato misura la disponibilità, non le camere vendute (istruzione 10 di rimanda-1.md, box 'In breve'); fatto e tesi invariati, +2 parole",
+        "Paragrafo Ricavia finale riscritto fondendo le frasi ruolo_ricavia del verbale (giornalista, revenue manager, SEO director, virality director): confronto di tariffe e calendario con il competitive set di zona invece che con la mediana di Roma prima di confermare la tariffa della notte di picco (pratica 4.1 n. 6), aggiornamento quotidiano di tariffe e disponibilità su prenotazioni e concorrenza (pratica 4.1 n. 1), un solo collegamento di chiusura a /revenue-management/. Un paragrafo, terza persona, nessuna frase degli esempi di ricavia.md; pratiche diverse dai paragrafi del 14/12 (forecast e report) e del 15/12 (programma dell'evento e blocco di gruppo)",
+        "Conteggio come tools/journal.py (tag tolti, divisione sugli spazi): 998 parole senza il paragrafo Ricavia, 1.057 con il paragrafo Ricavia, entro 1.100; verifica_corpo di tools/journal.py senza errori; 4 h3, paragrafo sull'Immacolata di 68 parole"
+      ],
+      "segnalazioni": [
+        "Istruzioni di rimanda-1.md verificate una per una sul testo riscritto: 1-21 risolte (1 e 5 frasi tolte; 2, 3, 4, 6, 9 numeri e finestre corretti; 7 nessuna causa del picco; 8 e 10 Immacolata in un paragrafo di 68 parole senza h3, 'si dimezzano'; 11-13 perimetro limitato al 12 e al 26; 14 solo ciò che dice la guida; 15 'Chiusa la notte del 19'; 16 box; 17 sezioni del revenue manager; 18 998 parole; 19 4 h3 con keyword; 20 file aggiornati; 21 titolo e sottotitolo con il 12 e il 26)",
+        "Numeri ricontrollati da me su zone_date (zona Stazione Termini e zone_date.roma) in tutti i 25 commit «Indicatori del giorno» su origin/main, da 91cf9bc ad a220542: sabato 19 da 1 a 7 giorni Termini 126-137, Roma 133-142, 94-96 ogni 100; sabato 12 dal 5 all'11 dicembre Termini 119-136, Roma 164-173, 72-80; sabato 26 il 19 dicembre 133 (199 alberghi) contro 171, 78; a 12-13 giorni 92-95, 85, 84-85; alberghi per il 12 dal 29 novembre all'11 dicembre 181-212, da 181 a 151 nell'ultimo giorno; Immacolata 142/166 con 156 alberghi il 28 novembre, da 136 a 65 alberghi e da 127 (minimo della serie) a 179 contro 182 dal 2 al 5 dicembre; voci di impatto 135/215, 134/209, 133/199 e Roma 141, 173, 171. Tutto corrisponde; ogni mediana ha più di 5 alberghi letti",
+        "Per l'editore: prima del merge rileggi zone_date nelle letture dal 20 dicembre in poi per sabato 26 dicembre. Titolo ('la zona Termini no'), sottotitolo, apertura e seconda sezione reggono sulla lettura del 19 dicembre (Termini 133, Roma 171); se nelle letture successive la mediana di Termini sale vicino a quella di Roma, come all'Immacolata, il fatto centrale cambia e l'articolo non si pubblica così com'è (regole comuni, sezione 9 bis)",
+        "Per l'editore: l'azione 2 e le voci di impatto guardano alla notte del 26 dicembre; se la pull request arriva al merge dopo il 26, segnalalo nella pull request: la tesi e le azioni di metodo reggono, ma il riferimento al 26 come notte futura no",
+        "Per l'editore: il paragrafo sull'Immacolata tocca il tema del NO-GO dell'8/12 (osservatorio-consuntivo-ponte-immacolata-2026, bloccato fino al 22/12), ammesso solo come caso di supporto senza h3; nel registro il tema di questo articolo resta quello della zona Termini",
+        "Per l'editore: title_seo 'Hotel zona Termini nei sabati di picco di Roma · Ricavia' indica l'argomento senza affermare una direzione dei prezzi e lo tengo; l'alternativa del SEO director, 'Hotel zona Termini nei picchi di Roma: la tariffa · Ricavia' (59 caratteri), resta disponibile se la persona di Ricavia lo preferisce più stretto",
+        "Per l'editore: i rapporti 'euro ogni 100 di Roma' sono un calcolo Ricavia sulle mediane della stessa lettura, dichiarato nel testo; nelle tre coppie di commit con la stessa lettura (2-3, 9-10, 13-14 dicembre) ogni lettura è contata una volta, quindi mancano letture proprie del 10 e del 14 dicembre",
+        "Quadro della giornata: una sola bozza, che guarda soprattutto indietro (finestra in avanti: il 26 dicembre e i prossimi sabati di picco senza date). Il mix non è completo ma è una regola del quadro, non della griglia: meglio un mix imperfetto che un articolo debole"
+      ],
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED al secondo passaggio; confronto alla stessa distanza dall'arrivo, da 1 a 7 giorni, perimetro limitato al 12 e al 26 dicembre, Immacolata come eccezione dichiarata; condizione della lezione del 26/11 soddisfatta)",
+        "[x] Ogni numero ha fonte o è dichiarato stima Ricavia (tutti i valori dall'Osservatorio Ricavia, ricontrollati da me su zone_date in 25 commit; rapporti dichiarati come calcolo Ricavia; nessuna mediana sotto 5 alberghi)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta (/osservatorio/ e guida alle zone di Roma; dati propri, solo valori aggregati di zona e di Roma)",
+        "[x] Ruolo di Ricavia presente, al massimo 2 paragrafi, utile e non pubblicitario (un paragrafo, pratiche 4.1 n. 1 e 6, un solo collegamento di chiusura a /revenue-management/)",
+        "[x] Regole di brand e di copy di CLAUDE.md rispettate (nessun punto finale, tu al lettore, nessun 'chi', nessun verbo vietato; ADR e RevPAR con glossa; 'si riempiono' corretto in 'non sono più prenotabili')",
+        "[x] Tono coerente con la matrice del mood (serio, dati di mercato)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED due volte; nessun articolo dal 5 al 18 dicembre con la tesi 'il picco della città non è il picco della zona'; azioni 1 e 3 nuove; Immacolata ridotta a caso di supporto)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali della sezione 9 ter (nessun livello di prezzo né invito ad allinearsi, azioni per il singolo hotel, mediane presentate come descrizione del mercato, nessun nome di hotel)",
+        "[x] Da 700 a 1.100 parole, struttura completa (1.057 con il paragrafo Ricavia, 998 senza, conteggio di tools/journal.py; apertura, 2 sezioni, citazione, impatto, 3 azioni, In breve con 4 voci, paragrafo Ricavia)"
+      ]
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "Copertina dall'archivio stock: il fianco in travertino della stazione Termini all'ora blu, il luogo che dà il nome alla zona dell'articolo, senza persone, loghi o scritte dopo il ritaglio indicato; la libreria non ha foto della stazione o della zona Termini",
+      "correzioni": [
+        "immagine.fonte: stock, foto vera (non generata con AI) 41884338 'Roma Termini train station at evening', premium da 150 crediti: tra le gratuite cercate (Roma Termini, Stazione Termini, Piazza della Repubblica, con content_type photo, ai_generated excluded, orientation landscape) nessuna mostra la stazione; l'unica foto gratuita della zona (Santa Maria Maggiore, 29220991) è la copertina dell'articolo del 27/11 sulla zona Termini e la ripeterebbe",
+        "Scartate dopo aver guardato le anteprime: 144782673 e 144782286 (atrio di Termini affollato, volti riconoscibili, pubblicità e insegne), 42081098 (binari con persone sedute a media distanza e treni con livrea), 28409618, 28409479, 28409600 e 42076939 (piazza della Repubblica: soggetto meno legato alla stazione, il palazzo dell'Esedra ospita un albergo, persone nel quadro in 42076939), 89548558 (scultura in primo piano, basilica con scritte)",
+        "Ritaglio indicato nella scheda e verificato sull'anteprima (hero 16:9 e social 1200x630): toglie l'autobus rosa con il cartello giallo e la striscia arancione del tramonto",
+        "immagine.libreria (riserva): assets/img/c0d93aa676.webp, camera d'hotel neutra, guardata nel repo; non è tra le foto di libreria degli ultimi 10 articoli (ultimo uso come riserva il 24/11); alt_libreria scritto guardando il file",
+        "Soggetti degli ultimi articoli controllati: nessuna copertina con la stazione Termini; l'ultima sulla zona (27/11) è Santa Maria Maggiore"
+      ],
+      "segnalazioni": [
+        "Libreria: manca una foto della stazione Termini o della zona Esquilino-Termini senza persone; utile per i prossimi articoli di zona e sui trasporti",
+        "Per l'editore: la foto è premium (150 crediti) e va ritagliata come da scheda prima di salvare hero.webp; nessuna nota di immagine generata, è una foto vera dell'archivio stock"
+      ],
+      "ruolo_ricavia": "Ricavia legge una zona dal suo luogo concreto, non dalla media della città: la stazione in copertina dice al lettore che il confronto è con gli alberghi della sua zona, non con Roma"
+    }
+  ],
+  "slug": "hotel-zona-termini-notti-picco",
+  "title_seo": "Hotel zona Termini nei sabati di picco di Roma · Ricavia",
+  "description": "Il 12 e il 26 dicembre i prezzi di Roma salgono, quelli degli hotel in zona Termini si muovono poco: cosa mostra l'Osservatorio e come decidere la tua tariffa",
+  "related_intro": "Per decidere le notti di picco della tua zona, approfondisci",
+  "related": [
+    {
+      "label": "il competitive set di un hotel in zona Termini, tra camere e alberghi",
+      "url": "/journal/affitti-brevi-zona-termini-camere-hotel/"
+    },
+    {
+      "label": "lo sconto dell'ultimo minuto tra i tre errori di prezzo",
+      "url": "/journal/tre-errori-prezzo-vediamo-settimana-strutture/"
+    }
+  ],
+  "keyword": {
+    "principale": "hotel zona Termini",
+    "secondarie": [
+      "sabati di picco hotel Roma",
+      "tariffe hotel zona Termini",
+      "alberghi prenotabili zona Termini",
+      "Osservatorio prezzi hotel Roma"
+    ]
+  },
+  "sottotitolo": "Il 12 dicembre, da uno a sette giorni prima dell'arrivo, e il 26 a una settimana, il prezzo mediano degli alberghi ancora prenotabili in zona Termini è vicino a quello del sabato normale del 19, mentre all'Immacolata la zona è salita quasi fino a Roma. Per il tuo hotel la tariffa delle notti di picco parte dal pick-up e dai comparabili di zona",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Dati di mercato dell'Osservatorio Ricavia su prezzi e disponibilità di una zona: la matrice ammette serio o provocatorio. Il corpo riscritto ha un registro di servizio, dichiara i limiti del dato (mediane sugli alberghi ancora prenotabili, non ADR né occupazione) e presenta l'Immacolata come eccezione alla tesi; il tema tocca prezzi tra hotel della stessa zona (9 ter, punto 1): un taglio provocatorio direbbe più di quanto le letture dimostrano. Serio"
+  },
+  "alternative_titolo": [
+    "Sabato 26 dicembre: la tariffa del tuo hotel in zona Termini segue Roma o la zona?",
+    "Il sabato più caro di Roma non è sempre il sabato più caro della zona Termini",
+    "Il 12 e il 26 dicembre Termini ha prezzi vicini al sabato normale: parti dal tuo pick-up"
+  ],
+  "immagine": {
+    "fonte": "stock",
+    "stock": {
+      "id": 41884338,
+      "titolo": "Roma Termini train station at evening",
+      "anteprima": "https://img.magnific.com/premium-photo/roma-termini-train-station-evening_646135-4005.jpg"
+    },
+    "prompt": null,
+    "scheda": "Soggetto: il fianco in travertino della stazione Termini, la porta della zona di cui parla l'articolo, con la fila di grandi finestre ad arco al piano terra e le piccole arcate del piano superiore che si allungano in diagonale fino all'orizzonte; nessuna persona, nessun logo, nessuna insegna, nessun treno con livrea\nInquadratura: dal basso e di scorcio, la facciata in diagonale dalla metà destra verso l'angolo in basso a sinistra, il cielo nell'angolo in alto a sinistra come spazio negativo\nLuce: sera all'ora blu, luci calde radenti sotto le arcate come accento, mai come tono dominante\nPalette: cielo blu profondo che sfuma all'azzurro, in tono con #1F2DD0 e #3CCDFA; travertino chiaro e neutro; nessun tono rosso dominante\nAtmosfera: seria, statica, documentaria, coerente con il mood serio e con un articolo di dati\nRitaglio (anteprima 626x347): per hero.webp un 16:9 dalla parte alta e destra, tagliando circa il 12 per cento in basso e il 13 per cento a sinistra (nell'anteprima il riquadro x 84-626, y 0-305), così escono dal quadro l'autobus rosa con il cartello giallo sotto la pensilina e la striscia arancione del tramonto in basso a sinistra; social.jpg dal centro di questo 16:9, con la pensilina e la prima fila di arcate dentro la fascia centrale. Ritaglio verificato sull'anteprima: nessuna scritta, persona o logo resta nel quadro",
+    "libreria": "assets/img/c0d93aa676.webp",
+    "alt_libreria": "Camera d'hotel con letto matrimoniale bianco al centro, due lampade accese sui comodini, panca ai piedi del letto e tende chiare alla finestra",
+    "testo_sovrapposto": null
+  },
+  "alt": "Il fianco in travertino della stazione Termini con le finestre ad arco illuminate, visto dal basso sotto il cielo blu della sera",
+  "data": "2026-12-19",
+  "autore": "Tito · Redazione Ricavia"
+}
