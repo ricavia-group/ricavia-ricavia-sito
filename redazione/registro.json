@@ -622,5 +622,17 @@
     "bloccato_fino": "2026-12-31",
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-12-19",
+    "slug": "hotel-zona-termini-notti-picco",
+    "tema": "osservatorio-zona-termini-sabati-picco-roma-dicembre-2026",
+    "keyword": "hotel zona Termini",
+    "categoria": "zone",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
