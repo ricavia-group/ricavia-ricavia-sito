@@ -634,5 +634,17 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-12-20",
+    "slug": "rimborso-contributo-soggiorno-hotel-roma",
+    "tema": "contributo-soggiorno-rimborso-2-per-cento-gestore-manovra-2027",
+    "keyword": "rimborso contributo di soggiorno",
+    "categoria": "regole",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
