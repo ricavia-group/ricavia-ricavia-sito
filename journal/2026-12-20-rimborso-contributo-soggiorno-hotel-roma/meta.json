@@ -1,0 +1,218 @@
+{
+  "titolo": "Rimborso del 2% sul contributo di soggiorno: come lo tieni fuori dall'ADR del 2027?",
+  "sottotitolo": "L'emendamento approvato in commissione Bilancio riconosce al gestore il 2% del gettito come rimborso dei costi di riscossione. Se il testo passa, negli alberghi di Roma vale da 8 a 20 centesimi per persona e per notte: una voce del margine, non dei ricavi camere",
+  "alternative_titolo": [
+    "Contributo di soggiorno: con la delibera di Roma Capitale il 2% vale fino a 20 centesimi",
+    "Rimborso del contributo di soggiorno nei ricavi camere: l'ADR 2027 sale a tariffe ferme",
+    "Contributo di soggiorno in manovra: l'ospite paga lo stesso, al tuo hotel torna il 2%"
+  ],
+  "mood": {
+    "scelta": "serio",
+    "perche": "Normativa (emendamento alla manovra sul contributo di soggiorno): la matrice ammette serio o provocatorio. Il testo non è ancora legge, l'effetto sull'hotel è piccolo per costruzione (GOP ↑ bassa) e l'articolo ha un registro contabile e prudente, con rimando al consulente (9 ter, punto 6): un taglio provocatorio esagererebbe una somma di pochi centesimi. Serio"
+  },
+  "slug": "rimborso-contributo-soggiorno-hotel-roma",
+  "slug_lavoro": "contributo-soggiorno-roma-rimborso-2-per-cento-hotel",
+  "categoria": "regole",
+  "tema": "contributo-soggiorno-rimborso-2-per-cento-gestore-manovra-2027",
+  "tesi": "L'emendamento del Governo alla manovra approvato il 19 dicembre nella commissione Bilancio della Camera riconosce al gestore il 2% del gettito dell'imposta di soggiorno come rimborso dei costi di riscossione, calcolato a Roma sull'imposta fino a 10 euro (Il Sole 24 Ore, TgVerona, Sky TG24; comunicato del Ministero del Turismo): con gli importi della delibera 255/2023 sono 12 centesimi per persona e per notte in un tre stelle, 15 in un quattro stelle e 20 in un cinque stelle, una somma che non è ricavo camere, non cambia l'ADR né il prezzo pagato dall'ospite e aumenta di poco il GOP; se il testo definitivo lo confermerà, il tuo hotel calcola il valore dalle presenze soggette già dichiarate, tiene il rimborso fuori dai ricavi camere per non falsare il confronto dell'ADR 2027 con il 2026 e controlla esenzioni e limite delle 10 notti prima del versamento del primo trimestre 2027, entro il 16 aprile, leggendo decorrenza e modalità nel testo pubblicato",
+  "fonti": [
+    {
+      "titolo": "Turismo, Mazzi: \"Soddisfazione per l'emendamento approvato con il 2% dell'imposta di soggiorno in favore degli albergatori\"",
+      "editore": "Ministero del Turismo",
+      "url": "https://www.ministeroturismo.gov.it/turismo-mazzi-soddisfazione-per-lemendamento-approvato-con-il-2-dellimposta-di-soggiorno-in-favore-degli-albergatori/",
+      "data": "2026-12-20"
+    },
+    {
+      "titolo": "Manovra, ultime notizie: imposta di soggiorno, proroga aumenti. Il 2% ai gestori di strutture ricettive",
+      "editore": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/manovra-ultime-notizie-salta-stretta-acquisti-intelligenza-artificiale-pa-AJm6X8pC",
+      "data": "2026-12-20"
+    },
+    {
+      "titolo": "Prorogato aumento imposta di soggiorno e tassa 5 euro in Lombardia e Veneto, Mazzi soddisfatto",
+      "editore": "Telenuovo, TgVerona",
+      "url": "https://tgverona.telenuovo.it/politica/2026/12/19/prorogato-aumento-imposta-di-soggiorno-e-tassa-5-euro-in-lombardia-e-veneto-mazzi-soddisfatto",
+      "data": "2026-12-20"
+    },
+    {
+      "titolo": "Manovra, via libera in commissione Bilancio: cosa cambia con l'ultimo voto sugli emendamenti",
+      "editore": "Sky TG24",
+      "url": "https://tg24.sky.it/economia/2026/12/19/manovra-2027-novita-emendamenti-commissione-bilancio",
+      "data": "2026-12-20"
+    },
+    {
+      "titolo": "Deliberazione della Giunta Capitolina n. 255 del 17 luglio 2023 · Approvazione delle tariffe del Contributo di Soggiorno",
+      "editore": "Roma Capitale",
+      "url": "https://www.comune.roma.it/web-resources/cms/documents/Deliberazione_Giunta_Capitolina_n__255_del_17_luglio__2023.pdf",
+      "data": "2026-12-20"
+    },
+    {
+      "titolo": "Contributo di soggiorno",
+      "editore": "Roma Capitale",
+      "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF41430",
+      "data": "2026-12-20"
+    }
+  ],
+  "keyword_proposta": "contributo di soggiorno Roma hotel 2%",
+  "mood_proposto": "serio",
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Notizia di ieri (19/12) su fonte primaria (comunicato del Ministero del Turismo) con i dettagli per Roma confermati da tre testate (Il Sole 24 Ore, TgVerona, Sky TG24); tocca un costo di ogni hotel di Roma e ha un'azione datata nella finestra (versamento del primo trimestre 2027 entro il 16 aprile). Scritta come scenario condizionato: il testo non è ancora legge",
+      "correzioni": [],
+      "segnalazioni": [
+        "Fonte primaria non ancora pubblicata (regole-comuni, sezione 4): esiste la fonte primaria sull'annuncio (comunicato del Ministero del Turismo del 19/12), che però non riporta i tetti di 5 e 10 euro; questi reggono su tre testate indipendenti (Il Sole 24 Ore, TgVerona, Sky TG24), attribuite nel testo. Il testo dell'emendamento non l'ho trovato. Il capo redattore valuti se il dettaglio su Roma è fatto che regge la tesi: lo è in parte (fissa la base del calcolo a Roma)",
+        "Iter: Aula della Camera domenica 20 alle 16, fiducia annunciata per lunedì 21 (ANSA), poi Senato. Se l'emendamento cambia o cade prima del merge, l'articolo non si pubblica così (regole-comuni, 9 bis)",
+        "Tema vicino a contributo-soggiorno-roma-peso-tariffe-basse (GO del 17/11, 33 giorni fa, fuori dai 14 giorni): il fatto nuovo è una norma che cambia un costo dell'hotel, non una proposta di categoria; tesi e azioni sono diverse (registrazione del rimborso, conteggio delle presenze soggette, non il prezzo finale sui canali). Un collegamento interno porta a quell'articolo",
+        "Tutti i numeri sono aritmetica sugli importi della delibera 255/2023 (letta sulla scansione, pagine 4-5), non stime; nessun decimale stimato",
+        "Proroga della facoltà di aumento: nessuna fonte dice se riguarda Roma; il testo scrive solo che gli articoli non indicano nuovi importi per Roma",
+        "Consigli fiscali: il testo non dice dove registrare il rimborso, rimanda al consulente (9 ter, punto 6) e alla guida /indicatori/standard-usali/",
+        "La sezione Impatto ha solo tre voci (ADR =, Occupazione =, GOP ↑ bassa): la notizia agisce davvero solo sul GOP; il revenue manager valuti se aggiungere GOPPAR o costi operativi",
+        "Mancano immagine e campi SEO: li completano art director e SEO director. Parole del corpo: circa 900 compreso il paragrafo Ricavia"
+      ],
+      "ruolo_ricavia": "Ricavia riclassifica il conto economico secondo lo standard USALI, mese per mese e per reparto, e nel report mensile legge GOP e GOPPAR: il rimborso compare come voce a sé e non altera i ricavi camere né l'ADR (pratiche 4.1 n. 9 e 12)"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "Tesi confermata: il rimborso del 2% non è ricavo camere, non cambia ADR, occupazione né prezzo finale e aumenta di poco il GOP; calcoli verificati sulla scansione della delibera 255/2023 (pagine 4-5) e dettagli su Roma riletti su Il Sole 24 Ore, TgVerona e Sky TG24",
+      "correzioni": [
+        "Impatto sugli indicatori: aggiunta la voce RevPAR (ricavo per camera disponibile) = per coerenza con occupazione e ADR stabili (glossario, regole di coerenza)",
+        "Impatto sugli indicatori, voce GOP: l'intervallo 'tra 12 e 20 centesimi' diventa 'da 8 centesimi in un albergo a una stella a 20 in un cinque stelle': la delibera 255/2023 fissa 4 euro per un albergo a una stella e 5 per due stelle (2% = 8 e 10 centesimi)",
+        "Cosa fare adesso, azione 1: il calcolo parte dal contributo riscosso nel 2026 (dichiarazioni trimestrali e gestionale per il quarto trimestre, che si dichiara entro il 16 gennaio 2027), non dalle presenze moltiplicate per il contributo; 'copre' sostituito con 'compensa' (verbo vietato)",
+        "Corpo, sezione 'Quanto vale a Roma': 'il tuo hotel ne terrebbe 30 centesimi' diventa 'il rimborso sarebbe di 30 centesimi': nessuna fonte dice se il rimborso è trattenuto al versamento o restituito dopo, come scrive la stessa bozza"
+      ],
+      "segnalazioni": [
+        "Titolo, sottotitolo e 'In breve' (non del mio ambito) dicono 'a Roma tra 12 e 20 centesimi': vale per gli alberghi da tre a cinque stelle; un albergo a una o due stelle avrebbe 8 o 10 centesimi, un ostello 7 (delibera 255/2023). Suggerisco 'fino a 20 centesimi' o 'da 12 a 20 centesimi negli alberghi da tre a cinque stelle'",
+        "Formula 'tenendo conto dei costi sostenuti' (Il Sole 24 Ore, TgVerona, Sky TG24): non è chiaro se il 2% sia fisso o un massimo legato ai costi documentati. Il testo dell'emendamento non è pubblicato: decorrenza, modalità e questo punto dipendono dal testo definitivo, come la bozza già dice",
+        "Tetto di 10 euro per Roma: nessuna tariffa della delibera 255/2023 supera 10 euro, quindi il calcolo su Roma non cambia; se Roma usasse la proroga della facoltà di aumento sopra i 10 euro, la quota oltre il tetto resterebbe fuori dal 2% (lettura delle testate, da verificare sul testo)",
+        "Comunicato del Ministero riletto: conferma il 2% e l'aggio per la riscossione, non riporta tetti, decorrenza né modalità; i tetti reggono su tre testate concordi, nessuna fonte primaria. Decide il capo redattore (regole-comuni, sezione 4)",
+        "Scheda di Roma Capitale riletta: versamento entro il sedicesimo giorno dalla fine del trimestre, quindi 16 aprile 2027 per il primo trimestre: data corretta. La scheda non riporta tariffe, che vengono solo dalla delibera",
+        "Effetto per l'hotel piccolo per costruzione (GOP ↑ bassa): il valore per il lettore è evitare un ADR 2027 gonfiato e conoscere la cifra; tesi corretta, azioni non ripetono quelle dell'articolo del 17/11 (prezzo finale sui canali)",
+        "Non aggiungo GOPPAR: seguirebbe il GOP senza informazione nuova; le azioni utili sono 3"
+      ],
+      "ruolo_ricavia": "Nel report mensile Ricavia legge ADR e RevPAR separati da GOP e GOPPAR sul conto economico riclassificato secondo lo standard USALI: un rimborso sul contributo di soggiorno compare nel margine, non nella tariffa media (pratiche 4.1 n. 9 e 12)"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Nessuna cannibalizzazione: l'articolo vicino (contributo-soggiorno-roma-hotel-prezzo-finale, 17/11) è di 33 giorni fa, fuori dai 14 giorni, e ha tesi e azioni diverse (peso dell'importo fisso sul prezzo finale, visualizzazione su sito e OTA); qui il fatto nuovo è una norma che restituisce al gestore una parte del gettito, con tesi contabile (rimborso fuori dai ricavi camere, ADR 2027 non gonfiato). Keyword distinta da quella del 17/11 ('contributo di soggiorno Roma hotel'): 'rimborso contributo di soggiorno', intento dell'albergatore. Nessun tema simile negli scartati né negli articoli fino al 19/12 (ramo redazione/2026-12-19 compreso)",
+      "correzioni": [
+        "Apertura, prima frase: 'per conto del Comune, e finora lo fa a proprie spese' diventa 'per conto del Comune e finora lo fa a proprie spese, senza un rimborso dei costi', per avere la keyword (rimborso, contributo di soggiorno) nella stessa frase; nessun fatto, numero o fonte cambiato",
+        "Secondo h3: 'Quanto vale a Roma, categoria per categoria' diventa 'Quanto vale a Roma il rimborso del contributo di soggiorno'",
+        "Compilati slug (rimborso-contributo-soggiorno-hotel-roma, 5 parole), categoria (regole), title_seo (57 caratteri), description (159 caratteri, senza punto finale e senza cifre da confermare), keyword, related_intro, related",
+        "Collegamenti interni naturali nel corpo: 2 (/journal/contributo-soggiorno-roma-hotel-prezzo-finale/ e /indicatori/standard-usali/), più /consulenza/ di chiusura: nei limiti. Related scelti senza ripetere il corpo: articolo storico sugli adempimenti del contributo di soggiorno e /indicatori/"
+      ],
+      "segnalazioni": [
+        "Titolo e 'In breve' (non del mio ambito): 'tra 12 e 20 centesimi' vale solo per gli alberghi da tre a cinque stelle, come già segnalato dal revenue manager; title_seo e description non riportano cifre per non legarli a un valore da correggere",
+        "Il 2% dipende da un testo non ancora legge: title_seo e description non citano la percentuale (cifra da confermare); se il testo definitivo cambia la misura, lo slug resta valido",
+        "slug_lavoro (8 parole) sostituito dallo slug definitivo: chi prepara la cartella usa journal/2026-12-20-rimborso-contributo-soggiorno-hotel-roma/"
+      ],
+      "ruolo_ricavia": "Chi cerca il rimborso del contributo di soggiorno vuole sapere dove finisce nel conto economico: il passo successivo naturale è la pagina /consulenza/ (riclassificazione USALI, GOP e GOPPAR), già scelta come chiusura"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare all'albergatore: una norma che restituisce al gestore una parte del gettito e un rischio concreto e poco visibile, l'ADR 2027 gonfiato se il rimborso entra nei ricavi camere. Il titolo-hook passa dal dato (intervallo da correggere) alla domanda che il lettore si fa davanti al rimborso, mantenuta dall'azione 2 e dalla sezione sul valore a Roma; il condizionale (testo non ancora legge) è nel sottotitolo",
+      "correzioni": [
+        "Titolo: 'Contributo di soggiorno, il 2% al tuo hotel: a Roma tra 12 e 20 centesimi a notte per ospite' diventa 'Rimborso del 2% sul contributo di soggiorno: come lo tieni fuori dall'ADR del 2027?' (83 caratteri, tipo domanda). L'intervallo 12-20 centesimi valeva solo per gli alberghi da tre a cinque stelle (segnalazione di revenue manager e SEO director); il titolo nuovo non porta cifre e contiene la keyword principale",
+        "Tipo di titolo scelto per varietà: gli ultimi titoli sono contrasto (15/12 corali, 14/12 CCNL) e dato con contrasto (19/12 Osservatorio zona Termini); l'ultima domanda è del 04/12",
+        "Sottotitolo scritto (mancava): condizione 'se il testo passa' e intervallo corretto 'da 8 a 20 centesimi per persona e per notte' negli alberghi, come la voce GOP corretta dal revenue manager",
+        "Alternative: dato con fonte nominata (delibera di Roma Capitale, 'fino a 20 centesimi', valore massimo del cinque stelle), conseguenza (ADR 2027 che sale a tariffe ferme), contrasto (l'ospite paga lo stesso, al tuo hotel torna il 2%); tutte entro 90 caratteri, nessuna con intervalli parziali",
+        "Frase citabile: 'Il 2% ripaga una parte del lavoro di riscossione, non il prezzo della camera' diventa 'Un rimborso sui costi di riscossione entra nel margine, non nella tariffa media': la vecchia conteneva un numero (stile.md: la citazione non contiene numeri) e un contrasto poco logico (ripagare il prezzo della camera); la nuova chiude il paragrafo che la dimostra, subito prima",
+        "Mood: serio (normativa, matrice: serio o provocatorio)"
+      ],
+      "segnalazioni": [
+        "'In breve' (non del mio ambito): la seconda voce 'A Roma vale tra 12 e 20 centesimi per persona e per notte' vale solo per gli alberghi da tre a cinque stelle; proposta che tiene la costruzione: 'Negli alberghi di Roma vale da 8 a 20 centesimi per persona e per notte' (un ostello avrebbe 7 centesimi, che l'articolo non cita)",
+        "title_seo e titolo-hook descrivono lo stesso articolo (rimborso del contributo di soggiorno): nessun allineamento necessario",
+        "Il titolo presenta il rimborso come misura in manovra, non come legge: se l'emendamento cambia o cade prima del merge, cambia anche il titolo (regole comuni, 9 bis)"
+      ],
+      "ruolo_ricavia": "Il lettore ricorda la cifra, ma il valore dell'articolo è la riga del conto economico: il paragrafo Ricavia funziona se mostra il rimborso come voce a sé nel report mensile, accanto a GOP e GOPPAR, e non come una cifra da vendere"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED: il rimborso non è ricavo camere, ADR, occupazione e RevPAR stabili, GOP in lieve aumento)",
+        "[x] Ogni numero ha fonte o è dichiarato stima Ricavia (importi dalla delibera 255/2023, linkata; centesimi e 150 euro sono aritmetica sulla delibera, nessuna stima; il 2% sul comunicato del Ministero del Turismo, fonte primaria)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta (comunicato del Ministero sull'annuncio, fonte primaria; tetti di 5 e 10 euro su tre testate concordi, attribuite nel testo; scenario condizionato come chiede la regola sulla fonte primaria non ancora pubblicata; citazione del ministro breve e attribuita)",
+        "[x] Ruolo di Ricavia presente, al massimo 2 paragrafi, utile e non pubblicitario (un paragrafo, pratiche 4.1 n. 9 e 12, chiusura su /consulenza/)",
+        "[x] Regole di brand e di copy di CLAUDE.md rispettate (nessun punto finale, tu al lettore, contributo di soggiorno spiegato alla prima menzione, sigle con glossa)",
+        "[x] Tono coerente con la matrice del mood (normativa, serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; l'articolo sul contributo di soggiorno del 17/11 ha 33 giorni e tesi diversa)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali della sezione 9 ter (nessun livello di prezzo, nessuna voce contabile prescritta, rimando al consulente, citazione breve e attribuita)",
+        "[x] Da 700 a 1.100 parole, struttura completa (circa 990 parole compreso il paragrafo Ricavia; 4 h3, citazione, Impatto, Cosa fare, In breve)"
+      ],
+      "correzioni": [
+        "In breve, seconda voce: 'A Roma vale tra 12 e 20 centesimi per persona e per notte' diventa 'Negli alberghi di Roma vale da 8 a 20 centesimi per persona e per notte': l'intervallo precedente valeva solo da tre a cinque stelle (delibera 255/2023: una stella 4 euro, due stelle 5), ora coerente con voce GOP e sottotitolo",
+        "Prima sezione: 'che il Governo prepara con l'ANCI' diventa 'su cui il Ministero lavora con l'ANCI', come scrive il comunicato",
+        "Seconda frase dei dettagli: 'Lo stesso emendamento proroga al 2027 la facoltà dei Comuni di aumentare l'imposta' diventa 'Le stesse testate riportano anche la proroga al 2027…': le testate non dicono con certezza che sia lo stesso emendamento",
+        "Iter: 'poi deve passare al Senato' tolto dalla frase attribuita a Sky TG24, che non lo scrive, e reso come frase propria ('Dopo la Camera, la legge di bilancio deve essere approvata anche dal Senato')",
+        "Incognite: aggiunto 'e se il 2% è una quota fissa o un massimo legato ai costi sostenuti', perché le tre testate riportano 'tenuto conto dei costi sostenuti' e i valori in centesimi non devono sembrare certi",
+        "Paragrafo Ricavia scritto: fonde le frasi di giornalista e revenue manager (riclassificazione USALI, report mensile) e l'indicazione del virality director (voce a sé, non cifra da vendere); formulazione diversa dal paragrafo del 14/12 sul report mensile"
+      ],
+      "segnalazioni": [
+        "Fonti verificate il 20/12: comunicato del Ministero del Turismo (2%, riconoscimento della riscossione, revisione con l'ANCI; nessun tetto, decorrenza, modalità né riferimento a Roma); Il Sole 24 Ore, TgVerona e Sky TG24 (2% del gettito fino a 5 euro per i Comuni e fino a 10 per Roma, 'tenuto conto dei costi sostenuti per le relative attività'; Aula domenica 20 alle 16). Le tre testate usano la stessa formula tra virgolette: probabilmente riprendono lo stesso testo o la stessa agenzia, quindi non sono del tutto indipendenti",
+        "Applicazione a Roma: il comunicato non nomina Roma; che il 2% valga anche per il contributo di soggiorno di Roma regge sulle tre testate (tetto di 10 euro per Roma). Lo accetto come dettaglio di uno scenario condizionato con fonte primaria sull'annuncio (regole comuni, sezione 4); nessuna tariffa di Roma supera 10 euro, quindi il tetto non cambia i calcoli. Da ricontrollare sul testo prima del merge",
+        "Norma non ancora legge: fiducia alla Camera attesa lunedì 21 (ANSA, secondo il giornalista), poi Senato. Se l'emendamento cambia o cade prima del merge, l'articolo non si pubblica così (9 bis)"
+      ],
+      "ruolo_ricavia": "Ricavia riclassifica il conto economico secondo lo standard USALI e dà al rimborso una voce propria, separata dai ricavi camere; GOP e GOPPAR del report mensile ne mostrano il peso sul margine"
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "Copertina dall'archivio stock di Magnific, foto vera gratuita (id 152553253, 40 crediti): il campanello sul banco della reception racconta il punto in cui l'hotel riscuote il contributo di soggiorno, cioè il lavoro che il rimborso del 2% riconosce. Nessuna persona, scritta o marchio; palette neutra con un accento caldo sfocato; composizione statica, coerente con il mood serio",
+      "correzioni": [],
+      "segnalazioni": [
+        "Libreria scartata come copertina: le foto della reception (2fe8eeb51f, fbe6b18635, 6e90b821a8) mostrano receptionist e ospiti con il volto visibile, contro il vincolo sulle persone; le foto di città non raccontano la riscossione",
+        "Alternativa valutata e scartata: Piazza del Campidoglio vuota, sede di Roma Capitale (stock 21717531), pertinente ma premium (150 crediti); tra le gratuite c'era una foto adatta. Scartate anche le reception vuote gratuite (325968163, 356522889, 136130800) per la targhetta RECEPTION leggibile e i toni marrone e arancio dominanti",
+        "Riserva della libreria: assets/img/9dc9005512.webp (tetti di Roma con San Pietro), usata l'ultima volta il 26/11, fuori dagli ultimi 10 articoli",
+        "Per l'editore: l'anteprima è 16:9, il soggetto è centrato; nel ritaglio social il campanello resta intero nella fascia centrale. Controlla sul file scaricato che sul campanello e sul banco non compaiano scritte o marchi",
+        "Soggetto mancante in libreria: dettagli della reception senza persone (banco, campanello, terminale di pagamento), utili per gli articoli su contributo di soggiorno, adempimenti e pagamenti",
+        "Fonte stock, foto vera: nessuna nota di immagine generata in fondo all'articolo (regole comuni, 9 ter, punto 2)"
+      ],
+      "ruolo_ricavia": "Visivamente Ricavia mostra il punto in cui nasce il dato: il banco della reception, dove ogni notte riscossa diventa una riga del conto economico che Ricavia riclassifica e legge"
+    }
+  ],
+  "title_seo": "Rimborso del contributo di soggiorno agli hotel · Ricavia",
+  "description": "Rimborso del contributo di soggiorno in manovra: quanto vale a Roma per categoria, cosa cambia nel margine del tuo hotel e perché non tocca ADR e prezzo finale",
+  "keyword": {
+    "principale": "rimborso contributo di soggiorno",
+    "secondarie": [
+      "imposta di soggiorno 2% gestori",
+      "contributo di soggiorno Roma hotel 2%",
+      "rimborso imposta di soggiorno albergatori",
+      "contributo di soggiorno conto economico hotel"
+    ]
+  },
+  "related_intro": "Per gestire adempimenti e margine del tuo hotel, approfondisci",
+  "related": [
+    {
+      "label": "gli adempimenti del contributo di soggiorno a Roma",
+      "url": "/journal/affitti-brevi-extralberghiero-roma-lista-controllo/"
+    },
+    {
+      "label": "come si calcolano ADR, RevPAR e GOP",
+      "url": "/indicatori/"
+    }
+  ],
+  "immagine": {
+    "fonte": "stock",
+    "scheda": "Soggetto: un campanello da reception in acciaio lucido sul banco bianco e vuoto di un hotel, il punto in cui l'ospite paga il soggiorno e il contributo di soggiorno; a sinistra, fuori fuoco, una piccola pianta in un vaso di pietra chiara, dietro il banco una tenda chiara e luci calde sfocate; nessuna persona, nessuna scritta, nessun marchio\nInquadratura: frontale ad altezza del banco, campanello al centro della fascia mediana, ampio sfondo sfocato sopra come spazio negativo; l'anteprima è già 16:9 (740x416): per hero.webp nessun taglio necessario, per social.jpg 1200x630 togliere strisce uguali in alto e in basso, il campanello resta intero al centro\nLuce: naturale e morbida d'interno, riflessi neutri sull'acciaio; le luci calde sfocate a destra sono un accento, mai tono dominante\nPalette: bianco del banco, beige della tenda, acciaio e nero della base; nessun rosso, nessun filtro\nAtmosfera: seria, statica, ordinata, coerente con un articolo di normativa e di contabilità; diversa dalle copertine recenti (fianco della stazione Termini il 19/12, Piazza San Pietro dall'alto il 15/12, addetto di sala il 14/12, stadi, tralicci, fiere)",
+    "stock": {
+      "id": 152553253,
+      "titolo": "Concierge bell on check in desk",
+      "anteprima": "https://img.magnific.com/free-photo/concierge-bell-check-desk_482257-79775.jpg"
+    },
+    "prompt": null,
+    "libreria": "assets/img/9dc9005512.webp",
+    "alt_libreria": "Tetti e terrazze di Roma con la cupola di San Pietro sullo sfondo, sotto un cielo azzurro con nuvole bianche",
+    "testo_sovrapposto": null
+  },
+  "alt": "Campanello da reception in acciaio sul banco bianco e vuoto di un hotel, con una pianta sfocata a sinistra e luci calde sullo sfondo",
+  "data": "2026-12-20",
+  "autore": "Tito · Redazione Ricavia"
+}
