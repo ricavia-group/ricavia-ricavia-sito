@@ -1,0 +1,209 @@
+{
+  "slug": "tassi-bce-mutuo-hotel",
+  "data": "2026-12-22",
+  "categoria": "macro",
+  "titolo": "Terzo rialzo BCE del 2026: la rata variabile pesa di più nei mesi in cui vendi meno",
+  "sottotitolo": "Il rialzo pesa sulla rata dei finanziamenti a tasso variabile, l'inflazione prevista per il 2027 sui costi operativi. Come leggi rata e GOP mese per mese e perché la tariffa di gennaio dipende dalla domanda, non dal mutuo",
+  "title_seo": "Tassi BCE e hotel: rata del mutuo, costi e tariffe · Ricavia",
+  "description": "Tassi BCE più alti: come cambia la rata del mutuo a tasso variabile del tuo hotel, perché l'inflazione attesa pesa sul GOP e come decidere le tariffe di gennaio",
+  "related_intro": "Per leggere margine e costi del tuo hotel nel 2027, approfondisci",
+  "related": [
+    {
+      "label": "come si calcolano GOP e GOPPAR",
+      "url": "/indicatori/"
+    },
+    {
+      "label": "il budget del personale 2027 mese per mese",
+      "url": "/journal/aumento-ccnl-turismo-budget-hotel/"
+    }
+  ],
+  "alt": "La sede della Banca centrale europea a Francoforte, una torre di vetro azzurro sulla riva del fiume Meno, sotto un cielo grigio e coperto",
+  "autore": "Tito · Redazione Ricavia",
+  "tema": "bce-rialzo-tassi-dicembre-2026-rata-mutuo-costi-2027",
+  "tesi": "Il 17 dicembre la BCE ha alzato i tassi per la terza volta nel 2026 (depositi al 2,75% dal 23 dicembre, +0,75 punti da giugno) e l'Eurosistema prevede per l'area dell'euro un'inflazione al 3,1% nel 2027, al 2,8% senza energia e alimentari: per il tuo hotel la decisione alza la rata dei finanziamenti a tasso variabile, che sta sotto il GOP, mentre le previsioni sull'inflazione alzano i costi operativi dei contratti con revisione dei prezzi, che riducono GOP e GOPPAR; la rata pesa di più nei mesi di bassa domanda, quando il GOP è più basso (a gennaio a Roma quasi ogni albergo ha camere libere, Osservatorio Ricavia: 916-937 alberghi prenotabili su 990 nelle notti dalla domenica al giovedì tra il 10 e il 28 gennaio); la rata è un costo fisso e non entra nella soglia di una notte, quindi il tuo hotel calcola dal contratto le rate del primo trimestre 2027 e le mette accanto al GOP mese per mese per pianificare la cassa, aggiorna nel budget i contratti con revisione dei prezzi e decide le tariffe di gennaio su pick-up, competitive set e costo variabile della camera, non sul mutuo",
+  "keyword_proposta": "tassi BCE hotel",
+  "mood_proposto": "serio",
+  "fonti": [
+    {
+      "titolo": "Decisioni di politica monetaria, comunicato stampa del 17 dicembre 2026",
+      "editore": "Banca centrale europea",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.it.html",
+      "data": "2026-12-22"
+    },
+    {
+      "titolo": "Key ECB interest rates",
+      "editore": "Banca centrale europea",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "data": "2026-12-22"
+    },
+    {
+      "titolo": "Osservatorio Ricavia, prezzi letti su Booking il 21 dicembre 2026",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-22"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Notizia di 5 giorni fa su fonte primaria (comunicato BCE del 17/12 e tabella dei tassi), con effetto dal 23 dicembre e un periodo preciso nella finestra (rate e costi di gennaio-marzo 2027); unica bozza della giornata, ancorata a Roma con il calendario dell'Osservatorio",
+      "correzioni": [],
+      "segnalazioni": [
+        "Bozza unica: nessun altro candidato regge oggi le regole (dettagli in candidati.md e note-giornalista.md). Il mix «almeno 1 su 2 legato a Roma» lo rispetto ancorando l'articolo al calendario dell'Osservatorio di gennaio, ma la notizia è macro e dell'area dell'euro: il capo redattore valuti se basta",
+        "Rischio tesi debole (lezione del 03/12 sugli indicatori «?»): qui le direzioni ci sono (costi operativi ↑, GOP e GOPPAR ↓ bassa, ADR =), ma la voce più concreta, la rata, sta sotto il GOP e non ha un indicatore nel glossario. L'ho scritto nella voce GOP. Il revenue manager valuti se la sezione Impatto regge",
+        "Vicinanza tematica: costi ed energia 03/11 e 29/11 (fuori dai 14 giorni), budget del personale 14/12 (8 giorni fa, tema diverso: CCNL). La soglia minima sui costi variabili compare già nel 03/11 e nel 13/11 (fuori dai 14 giorni). Il fatto nuovo è il rialzo dei tassi con effetto dal 23 dicembre, mai trattato. Il SEO director valuti il rischio duplicato",
+        "Proiezioni dell'Eurosistema per l'area dell'euro, non per l'Italia: nel testo lo dico. Non ho trovato le proiezioni della Banca d'Italia per l'Italia di dicembre",
+        "Esempio dei 750 euro: aritmetica su numeri tondi, con condizioni (spread invariato, parametro che segue i tassi), non una stima. Euribor non letto su fonte primaria: il testo dice solo che si muove con le attese sui tassi e non segue la BCE punto per punto",
+        "Regole 9 ter, punti 6 e 9: nessun consiglio di investimento né sul tipo di finanziamento (fisso o variabile); rimando al consulente nella prima azione",
+        "Osservatorio: una sola lettura (21/12), nessun confronto tra notti a distanze diverse dall'arrivo; uso solo l'intervallo dei valori come descrizione del mercato di gennaio",
+        "Lunghezza: circa 1.070 parole compreso il paragrafo Ricavia, vicino al massimo. Mancano immagine e campi SEO"
+      ],
+      "ruolo_ricavia": "Ricavia riclassifica il conto economico secondo lo standard USALI, mese per mese, e nel report mensile legge GOP e GOPPAR: in un anno di tassi più alti mostra in quali mesi l'utile operativo basta per la rata e in quali no (pratiche 4.1 n. 9 e 12)"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "La tesi regge dopo una correzione del meccanismo: la decisione della BCE pesa sulla rata a tasso variabile, sotto il GOP, mentre sono le previsioni sull'inflazione, non il rialzo, a pesare sui costi operativi e quindi su GOP e GOPPAR; le azioni sono eseguibili da un hotel indipendente, non spingono a svendere e non indicano livelli di prezzo",
+      "correzioni": [
+        "meta.json, tesi: il rialzo alza la rata, le previsioni sull'inflazione alzano i costi operativi (prima la tesi attribuiva entrambi gli effetti alla decisione); il dato dell'Osservatorio copre solo gennaio, non gennaio-marzo: la tesi ora dice che la rata pesa di più nei mesi di bassa domanda e cita gennaio",
+        "Apertura, seconda frase (meccanismo): «la decisione pesa in due punti, sulla rata [...] e sui costi del 2027» diventa «contano due punti: la decisione pesa sulla rata [...], le previsioni sull'inflazione, al 3,1% nel 2027, pesano sui costi operativi». Il rialzo dei tassi serve a frenare l'inflazione, non la causa",
+        "Sezione «Due voci diverse del conto economico», prima frase (meccanismo): «Il rialzo tocca il tuo hotel» diventa «Decisione e previsioni toccano il tuo hotel», per lo stesso motivo",
+        "Sezione «Gennaio a Roma», prima frase (meccanismo): «La rata più alta arriva nei mesi con meno domanda» diventa «La rata aggiornata pesa di più nei mesi con meno domanda, quando il GOP è più basso»: la rata non si concentra in gennaio, pesa di più perché il GOP di quei mesi è più basso",
+        "Impatto, Costi operativi: segmento «tutti i reparti» sostituito con «tutti i segmenti, contratti di forniture e servizi con revisione dei prezzi» (formato del manuale); il 2,8% è un indice dei prezzi al consumo dell'area dell'euro e ora la voce lo dice: è contesto, non la misura dei costi dell'hotel",
+        "Impatto, GOPPAR: finestra allineata al GOP («2027, di più in gennaio-marzo»): GOP e GOPPAR hanno la stessa direzione e la stessa base",
+        "Impatto, tolta la voce Occupazione «?»: con occupazione e ADR nell'elenco serviva anche il RevPAR (che sarebbe stato «?»), e nessuna fonte lega il rialzo di 25 punti base agli arrivi a Roma nel primo trimestre; la tesi è sui costi, non sulla domanda",
+        "Impatto, ADR: motivazione riscritta sul lato prezzo (disponibilità a pagare degli ospiti e competitive set che non cambiano per la decisione), perché la versione precedente diceva che la domanda non si sposta, in contrasto con l'occupazione «?» nella stessa sezione",
+        "Cosa fare adesso: da 4 a 3 azioni. Unite la 1 (leggi il contratto e calcola le rate) e la 2 (GOP e rata nello stesso foglio), che sono due passi della stessa analisi; il rimando al consulente resta nell'azione unita. Chiarito che il GOP di confronto è quello degli stessi mesi del 2026 ricalcolato con i costi aggiornati"
+      ],
+      "segnalazioni": [
+        "Fonti verificate oggi: il comunicato del 17/12 (PDF Banca d'Italia) conferma rialzo di 25 punti base, livelli 2,75%, 2,90%, 3,15% con effetto dal 23 dicembre, proiezioni 3,1% (2026 e 2027), 2,3% (2028), al netto di energia e alimentari 2,4% e 2,8%, crescita 1,1% e 1,4%, decisioni riunione per riunione; la tabella BCE conferma 2,00% dall'11/06/2025, 2,25% dal 17/06/2026, 2,50% dal 16/09/2026, 2,75% dal 23/12/2026. L'esempio dei 750 euro (100.000 × 0,75%) torna. Le proprietà del file PDF riportano un vecchio contrassegno di bozza interna del modello BCE: il contenuto è pubblico e coincide con la tabella BCE, ma il capo redattore valuti se linkare il comunicato sul sito della BCE",
+        "Osservatorio verificato su assets/data/indicatori.json (main, aggiornato il 22/12): 15 notti dalla domenica al giovedì tra il 10 e il 28 gennaio, prenotabili 916-937 su 990, mediana 117-145 euro. In fonti.md le letture di quelle notti sono tra le 3.47 e le 3.52, non tra le 3.43 e le 3.50 (dettaglio da correggere nella scheda, non nel testo)",
+        "Pubblico ristretto: la parte sulla rata vale solo per gli hotel con un finanziamento a tasso variabile; molti hotel indipendenti sono in affitto e per loro resta solo la parte sui costi operativi. Il testo non lo dice in modo esplicito: il capo redattore valuti se aggiungerlo",
+        "I contratti italiani con adeguamento dei prezzi si legano di solito a indici ISTAT, non all'inflazione dell'area dell'euro: per questo la voce Costi operativi parla dell'indice scritto nel contratto. Nessun numero ISTAT nel testo",
+        "La rata contiene interessi e quota capitale: solo gli interessi salgono con il parametro; il testo parla di «interessi in più» nell'esempio e resta corretto",
+        "Lettura macro: l'effetto per gli hotel di Roma è basso (tutte le voci con intensità bassa o «=»); la tesi è corretta ma il legame con Roma è solo il calendario di gennaio dell'Osservatorio, come segnala il giornalista. L'azione sul budget dei contratti è vicina al tema del 14/12 (budget del personale, CCNL), ma riguarda forniture e servizi"
+      ],
+      "ruolo_ricavia": "Ricavia aggiorna ogni giorno tariffe e disponibilità in base a domanda, concorrenza e andamento delle prenotazioni, e nel report mensile legge GOP e GOPPAR accanto ad ADR e RevPAR: in un trimestre con rate più alte questo tiene separata la tariffa di ogni notte, decisa sulla domanda, dal conto degli impegni con la banca (pratiche 4.1 n. 1 e 12)"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Tema nuovo, non duplicato: nessun articolo pubblicato o proposto su tassi BCE, mutuo o debito dell'hotel; la tesi (rata sotto il GOP, inflazione attesa sui costi operativi, tariffa di gennaio decisa sulla domanda) è diversa da quelle degli ultimi 14 giorni; keyword dell'albergatore inserita in apertura e in un h3, campi SEO completi e nei limiti",
+      "correzioni": [
+        "meta.json: slug «tassi-bce-mutuo-hotel» (4 parole, senza date, unico rispetto a journal/, tools/seo.json e registro)",
+        "meta.json: title_seo «Tassi BCE e hotel: rata del mutuo, costi e tariffe · Ricavia» (60 caratteri, conteggio reale), diverso da ogni title del sito; niente anno nel title",
+        "meta.json: description di 160 caratteri (conteggio reale), senza cifre: le proiezioni dell'Eurosistema sono stime e restano nel corpo",
+        "meta.json: keyword principale «tassi BCE hotel» (confermata la proposta del giornalista), 4 secondarie; categoria «macro» confermata (causa: decisione di politica monetaria)",
+        "meta.json: related_intro e related verso /indicatori/ e /journal/aumento-ccnl-turismo-budget-hotel/ (budget 2027 mese per mese), nessuno dei due già linkato nel corpo; /consulenza/ esclusa perché è il collegamento di chiusura",
+        "Apertura, prima frase (keyword): «La Banca centrale europea ha alzato i tassi per la terza volta nel 2026: dal 23 dicembre…» diventa «La Banca centrale europea (BCE) ha alzato i tassi per la terza volta nel 2026, con un effetto sui conti del tuo hotel: dal 23 dicembre…». Fatti, numeri e fonti invariati; la sigla BCE ora è spiegata alla prima menzione",
+        "Secondo h3 (keyword): «Due voci diverse del conto economico» diventa «Tassi BCE e hotel: due voci diverse del conto economico»"
+      ],
+      "segnalazioni": [
+        "Dopo l'inserimento della keyword, «tuo hotel» compare nella prima e nella seconda frase dell'apertura («Per il tuo hotel contano due punti»): la seconda frase non è del mio ambito; il capo redattore valuti «Contano due punti»",
+        "Confronto duplicati: 14/12 aumento-ccnl-turismo-budget-hotel (8 giorni fa) ha l'azione «budget del personale mese per mese»; qui le azioni sono rata e GOP nello stesso foglio e contratti di forniture con revisione dei prezzi: tema, keyword e tesi diversi, vicinanza solo di metodo (budget mensile). 03/11 inflazione-energia-costi-hotel (tariffa minima per data) e 29/11 decreto-bollette-energia-hotel sono fuori dai 14 giorni; 09/11 sterlina-tassi-ospiti-britannici-roma parla di tassi della Banca d'Inghilterra e domanda britannica, non di debito. Nessuna voce del registro o degli scartati su BCE o mutuo",
+        "Collegamenti interni naturali nel corpo: 2 (/journal/decreto-bollette-energia-hotel/ e /osservatorio/ come fonte), più /consulenza/ in chiusura: nei limiti",
+        "Il titolo di lavoro contiene una data («dal 23 dicembre»): è campo del virality director; per la SEO il title_seo non porta date"
+      ],
+      "ruolo_ricavia": "Un albergatore che cerca «tassi BCE hotel» vuole sapere quanto pesa la rata sul suo conto: il passo successivo naturale è la consulenza, con il conto economico riclassificato secondo lo standard USALI e GOP e impegni con la banca letti mese per mese"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è una storia da raccontare all'albergatore: la decisione della BCE è nuova per il Journal e il punto non scontato dell'articolo (la rata pesa di più nei mesi di bassa domanda, ma non decide la tariffa di quelle notti) regge titolo e frase citabile; mood serio, l'unico coerente con il corpo",
+      "correzioni": [
+        "titolo: «BCE, tassi più alti dal 23 dicembre: la rata del mutuo non decide la tariffa di gennaio» (87 caratteri, contrasto sullo stesso schema del titolo della sterlina del 09/11, «…: X non sposta l'ADR») diventa «Terzo rialzo BCE del 2026: la rata variabile pesa di più nei mesi in cui vendi meno» (83 caratteri, tipo conseguenza). Tolta la data «dal 23 dicembre», segnalata dal SEO director; «rata variabile» limita la promessa agli hotel con un finanziamento a tasso variabile, come chiede la segnalazione del revenue manager; «pesa di più» riprende la frase del corpo corretta dal revenue manager («pesa di più nei mesi con meno domanda, quando il GOP è più basso»)",
+        "sottotitolo: scritto (224 caratteri, due frasi, senza punto finale): i due canali dell'effetto (rata e costi operativi) e le due cose che il lettore trova (rata e GOP mese per mese, tariffa di gennaio sulla domanda)",
+        "mood: serio",
+        "alternative_titolo: tre tagli diversi, domanda (82 caratteri), dato con fonte nominata (82), contrasto (87); nessuna somiglia ai titoli pubblicati o scartati",
+        "Frase citabile: confermata senza modifiche («Il mutuo lo paghi con le notti vendute, non con le tariffe alzate nelle notti senza domanda»): contrasto netto, nessun numero né nome, senza punto finale, arriva subito dopo il paragrafo che la dimostra (costo fisso, soglia sui costi variabili)"
+      ],
+      "segnalazioni": [
+        "Varietà dei tipi di titolo: ultimi pubblicati 20/12 domanda, 15/12 contrasto, 14/12 conseguenza; il titolo del 19/12 (hotel-zona-termini-notti-picco, GO non pubblicato) non è in articoli-pubblicati.md né nel registro e non ho potuto confrontarlo. L'alternativa a domanda ripete il tipo del 20/12: usarla solo se il capo redattore preferisce quel taglio",
+        "Il titolo-hook (rata variabile nei mesi di bassa domanda) e il title_seo («Tassi BCE e hotel: rata del mutuo, costi e tariffe») descrivono lo stesso articolo: nessun allineamento necessario",
+        "«Terzo rialzo» nel titolo regge sulla tabella dei tassi della BCE (17/06, 16/09, 23/12); la data «dal 23 dicembre» resta nell'apertura",
+        "Pubblico: il titolo parla solo agli hotel con un finanziamento a tasso variabile, il sottotitolo aggiunge i costi operativi che valgono per tutti; il capo redattore valuti con la segnalazione del revenue manager sugli hotel in affitto"
+      ],
+      "ruolo_ricavia": "Il lettore arriva per la rata e resta per una domanda concreta, in quali mesi l'utile operativo non basta: il paragrafo Ricavia risponde con la lettura mensile di GOP e GOPPAR sul conto economico riclassificato secondo lo standard USALI, senza toccare la tariffa delle notti"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED; meccanismo corretto: rata sotto il GOP, inflazione attesa sui costi operativi, tariffa decisa sulla domanda; aggiunto nell'apertura che la rata riguarda solo un hotel con finanziamento a tasso variabile)",
+        "[x] Ogni numero ha fonte (tassi, date e proiezioni riletti oggi sul comunicato BCE e sulla tabella dei tassi; Osservatorio ricontrollato su indicatori.json: 15 notti, 916-937 su 990, 117-145 euro; i 750 euro sono un esempio aritmetico dichiarato, 100.000 × 0,75%)",
+        "[x] Fonti citate con link, nessuna copia (link del comunicato spostato dal PDF della Banca d'Italia alla pagina italiana sul sito della BCE, stesso testo)",
+        "[x] Ruolo di Ricavia: un paragrafo, pratiche 4.1 n. 1 e 13, collegamento a /revenue-management/; non ripete il paragrafo del 20/12 (USALI, report mensile, consulenza)",
+        "[x] Brand e copy di CLAUDE.md (nessun punto finale, nessun verbo o lessico vietato, sigle spiegate alla prima menzione, tu al lettore)",
+        "[x] Tono coerente con la matrice (dati economici: serio)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; 14/12 CCNL e 20/12 contributo hanno tesi diverse; soglia sui costi variabili del 03/11 fuori dai 14 giorni)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende",
+        "[x] Rischi legali 9 ter (tolta la frase su cosa farebbe il competitive set; nessun consiglio sul tipo di finanziamento; rimando al consulente nella prima azione)",
+        "[x] Lunghezza e struttura (circa 1.085 parole dopo le correzioni, 5 h3, apertura, impatto, azioni, In breve)"
+      ],
+      "correzioni": [
+        "Apertura, prima frase: tolto «con un effetto sui conti del tuo hotel», che legava al tasso sui depositi un effetto che il tasso non ha in modo diretto e ripeteva «tuo hotel» nella frase dopo; BCE, tassi e hotel restano nell'apertura per la keyword",
+        "Apertura, seconda frase: aggiunto «se ne hai uno» dopo «finanziamenti a tasso variabile» (segnalazione del revenue manager e del virality director: molti hotel indipendenti sono in affitto)",
+        "Primo paragrafo: link del comunicato spostato da bancaditalia.it (PDF con metadati di bozza interna del modello BCE) alla pagina italiana del comunicato su ecb.europa.eu, stesso testo; aggiornati meta.json (fonti) e fonti.md",
+        "Secondo paragrafo: «dopo quelli del 17 giugno e del 16 settembre» diventa «dopo quelli in vigore dal 17 giugno e dal 16 settembre»: sono date di efficacia, mentre il 17 dicembre è la data della decisione",
+        "Impatto, ADR: tolta la frase «il tuo competitive set non ha motivo di cambiare le tariffe per la decisione della BCE» (previsione sul comportamento dei concorrenti, prudenza antitrust 9 ter punto 1); la motivazione sulla disponibilità a pagare resta",
+        "In breve: «La rata a tasso variabile pesa sotto il GOP» diventa «La rata a tasso variabile non entra nel GOP», più chiaro e parallelo alle altre voci",
+        "Paragrafo Ricavia: scritto da capo (pratiche 4.1 n. 1 e 13) al posto della bozza, quasi identica al paragrafo del 20/12 (USALI, report mensile con GOP e GOPPAR, consulenza); collegamento di chiusura a /revenue-management/",
+        "fonti.md: orario delle letture dell'Osservatorio per quelle notti corretto in 3.47-3.52 (verificato su indicatori.json)"
+      ],
+      "segnalazioni": [
+        "Per l'editore: lunghezza vicina al massimo (circa 1.085 parole con il conteggio semplice): controllare il conteggio della build",
+        "Per l'editore: prima del merge ricontrollare che la pagina del comunicato BCE in italiano risponda e che la tabella dei tassi riporti ancora 2,75% dal 23 dicembre 2026",
+        "Per l'editore: unica bozza della giornata, macro e dell'area dell'euro; il legame con Roma è il calendario di gennaio dell'Osservatorio. Mix imperfetto accettato perché l'articolo regge da solo (capo-redattore.md, sezione 5)",
+        "Per l'editore: l'Euribor e la frase «i mercati anticipano le decisioni» sono contesto senza fonte, scritti al condizionale («può essere già nella rata»); nessun numero sull'Euribor"
+      ],
+      "ruolo_ricavia": "Tariffe aggiornate ogni giorno su domanda, concorrenza e prenotazioni, con la rata fuori da questa scelta; rata e contratti nel piano di una pagina ordinato per impatto sull'utile (pratiche 4.1 n. 1 e 13)"
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "Copertina dall'archivio stock: foto vera e gratuita della sede della BCE a Francoforte sul Meno, il luogo della notizia, sobria e in palette (vetro azzurro, cielo grigio), coerente con il mood serio; la libreria non ha foto pertinenti a tassi, banche o finanziamenti",
+      "correzioni": [
+        "meta.json: compilati immagine (fonte stock, id 33211336, scheda, riserva della libreria con il suo alt, testo_sovrapposto null) e alt"
+      ],
+      "segnalazioni": [
+        "Libreria: nessuna foto su temi finanziari (banca, contratto di finanziamento, scrivania con conto economico senza persone); le foto con documenti (0e749f9c85) mostrano volti riconoscibili. Soggetto mancante da aggiungere alla libreria",
+        "Per l'editore: foto 3:2; ritagli 16:9 e 1200×630 ancorati in alto, togliendo l'acqua in basso, per non tagliare la cima della torre. Foto non generata: nessuna nota AI nell'articolo",
+        "Per l'editore: riserva assets/img/ffd195a72d.webp (camera d'hotel neutra, usata l'ultima volta il 19/11, fuori dagli ultimi 10 articoli); se la usi, copia alt_libreria in alt",
+        "Scartate: Euro-Skulptur di Francoforte (giallo dominante, simbolo grafico), banconote in dollari e calcolatrici (cliché da stock), skyline di Francoforte senza la sede BCE (poco riconoscibile)"
+      ],
+      "ruolo_ricavia": "La foto mostra dove nasce la decisione, lontano dall'hotel: Ricavia tiene separata la tariffa di ogni notte, decisa sulla domanda, dalla rata decisa dai tassi, e la copertina non suggerisce allarme sul mutuo"
+    }
+  ],
+  "keyword": {
+    "principale": "tassi BCE hotel",
+    "secondarie": [
+      "mutuo hotel tasso variabile",
+      "rialzo tassi BCE dicembre 2026",
+      "inflazione 2027 costi operativi hotel",
+      "budget hotel 2027"
+    ]
+  },
+  "mood": {
+    "scelta": "serio",
+    "perche": "Decisione di politica monetaria e proiezioni sull'inflazione: riga «dati economici, mercati, normativa» (serio o provocatorio). Il corpo ha un registro serio e l'impatto per gli hotel di Roma è basso: un taglio provocatorio sul mutuo esagererebbe l'effetto"
+  },
+  "alternative_titolo": [
+    "Tassi BCE più alti dal 23 dicembre: alzi la tariffa di gennaio per pagare la rata?",
+    "Depositi BCE al 2,75%, +0,75 punti da giugno: quanto pesa sulla tua rata variabile",
+    "Tassi BCE più alti: la banca fissa la rata, il tuo pick-up decide la tariffa di gennaio"
+  ],
+  "immagine": {
+    "fonte": "stock",
+    "stock": {
+      "id": 33211336,
+      "titolo": "Cityscape of Frankfurt downtown Germany",
+      "anteprima": "https://img.magnific.com/free-photo/cityscape-frankfurt-downtown-germany_1268-20881.jpg"
+    },
+    "scheda": "Soggetto: la sede della Banca centrale europea a Francoforte, la torre di vetro sulla riva del Meno, con il ponte ad arco in acciaio sulla destra; nessuna persona riconoscibile, nessun logo, nessuna scritta leggibile\nInquadratura: frontale dalla riva opposta, torre nel terzo sinistro, ampio cielo e acqua come spazio negativo; ritaglio 16:9 e social ancorati in alto, si toglie l'acqua in basso, così la cima della torre conserva margine\nLuce: diurna, diffusa, cielo coperto senza ombre dure\nPalette: azzurro e blu del vetro, grigi del cielo e dell'acqua, nessun rosso; in tono con il gradiente del brand senza filtri\nAtmosfera: seria e istituzionale, composizione statica: il luogo della decisione sui tassi, senza enfasi",
+    "libreria": "assets/img/ffd195a72d.webp",
+    "alt_libreria": "Camera d'hotel luminosa con letto matrimoniale bianco, testiera in tessuto chiaro tra pannelli di marmo e verde salvia, panca ai piedi del letto e una finestra con la cupola di una chiesa sullo sfondo",
+    "testo_sovrapposto": null
+  }
+}
