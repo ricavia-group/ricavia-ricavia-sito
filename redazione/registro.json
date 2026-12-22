@@ -646,5 +646,17 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": true
+  },
+  {
+    "data": "2026-12-22",
+    "slug": "tassi-bce-mutuo-hotel",
+    "tema": "bce-rialzo-tassi-dicembre-2026-rata-mutuo-costi-2027",
+    "keyword": "tassi BCE hotel",
+    "categoria": "macro",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
