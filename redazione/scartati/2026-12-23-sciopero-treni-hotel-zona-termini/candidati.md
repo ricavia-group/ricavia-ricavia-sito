@@ -1,0 +1,48 @@
+# Candidati · 2026-12-23 (mercoledì)
+
+Giornalista: Tito · Redazione Ricavia. Ricerca fatta il 23 dicembre 2026 tra le 5 e le 7 (Europe/Rome). Settimana corrente: lunedì 21 - domenica 27 dicembre; nel registro nessun articolo su Termini in questa settimana (l'ultimo, `hotel-zona-termini-notti-picco` del 19/12, è della settimana scorsa e non è mai uscito, ma lo considero già trattato)
+
+Solo 4 notizie superano i tre filtri: meno delle 6 richieste. Non ho abbassato i filtri (giornalista.md, sezione 5: "Trovi meno di 6 candidati validi: ne consegni meno")
+
+| # | Candidato | Categoria | Meccanismo revenue | Fonte principale (link) | Forza |
+|---|---|---|---|---|---|
+| 1 | Maratona di Roma del 14 marzo 2027 esaurita il 17 dicembre con 50mila iscritti (36mila nel 2026), oltre 37mila dall'estero da 170 Paesi, lista d'attesa aperta | eventi | Domanda straniera più grande e ormai chiusa (pettorali finiti) sulle notti 11-14 marzo, con lead time lungo: il rischio è vendere oggi alla tariffa di un weekend di marzo qualsiasi; la lista d'attesa porta cambi di titolare e quindi cancellazioni e prenotazioni tardive | [Corriere dello Sport (co-organizzatore), 17/12/2026](https://www.corrieredellosport.it/news/altri-sport/running/2026/12/17-153359354/nuovo_record_e_nuovo_sold_out_50mila_al_via_per_run_rome_the_marathon_del_14_marzo_2027); [FIDAL](https://www.fidal.it/content/Roma-maratona-da-record-con-50mila-iscritti/188149) | 4 |
+| 2 | Sciopero ferroviario nazionale CUB Trasporti-SGB dalle 21 di martedì 19 alle 20.59 di mercoledì 20 gennaio 2027, con trasporto pubblico locale indicato per tutto il 20 (angolo zona Termini) | trasporti | Notte feriale di bassa stagione con ospiti di lavoro e di transito che arrivano in treno: arrivi serali del 19 a rischio, partenze del 20 bloccate, turni del personale che usa treni regionali e mezzi; nessuna ragione per toccare la tariffa | [MIT, prospetto scioperi aggiornato al 23/12/2026](https://scioperi.mit.gov.it/) | 3 |
+| 3 | Roma Capitale, comunicato del 17 dicembre: per avviare B&B, affittacamere, case e appartamenti per vacanze e alloggi per uso turistico serve la destinazione urbanistica a3, con SCIA edilizia prima dell'avvio se l'immobile è a1 (DAC 122/2026) | regole | L'offerta extralberghiera nuova di Roma (molto fatta di camere intorno a Termini, articolo del 27/11) passa da un adempimento urbanistico in più prima di vendere la prima notte: per un progetto di apertura per la primavera 2027 la data di inizio vendite dipende dal titolo, non dal calendario della domanda | [Roma Capitale, informazione di servizio del 17/12/2026](https://www.comune.roma.it/web/it/informazione-di-servizio.page?contentId=IDS1696108); [SUAR, avviso](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1696088&stem=suar) | 3 |
+| 4 | Fiumicino oltre i 50 milioni di passeggeri il 14 dicembre; ADR prevede più di 3 milioni di passeggeri tra il 19 dicembre e il 10 gennaio (+3%) | dati | Segnale aereo positivo per le feste, ma il dato somma partenze e arrivi e copre giorni già in vendita: utile come contesto, debole come tesi | [TPI, 21/12/2026, su dati ADR](https://www.tpi.it/economia/aeroporto-di-fiumicino-record-storico-52-milioni-di-passeggeri-nel-2026-adr-202612211266668/) | 2 |
+
+## Note sui candidati
+
+1. **Maratona.** Il tema `maratona-roma-2027` è uscito il 4/11 (49 giorni fa, fuori dai 14 giorni). È un fatto nuovo che cambia la tesi: l'articolo del 4/11 scriveva che "per il 2027 nessuna fonte indica il numero di iscritti o il numero massimo: per prudenza l'intensità è media". Oggi il numero c'è (50mila, quasi il 39% in più dei 36mila del 2026, calcolo Ricavia), la domanda è chiusa e la lista d'attesa cambia il comportamento delle prenotazioni: è il "dato con fonte sui partecipanti" che le lezioni del 15/12 e del 19/11 chiedono. Azioni nuove rispetto al 4/11: soggiorno minimo sul sabato deciso dal pick-up del venerdì, condizioni per i cambi di titolare del pettorale, pick-up per i quattro mercati indicati, confronto con il weekend della maratona 2026 (19-21 marzo) invece che con le stesse date del calendario. Notizia del 17/12 (6 giorni fa), con effetti futuri: ammessa con l'estensione dei 7 giorni. Fonte: il Corriere dello Sport è co-organizzatore della gara, quindi la tratto come fonte primaria dell'organizzatore, con conferma della FIDAL e della home ufficiale (lista d'attesa aperta)
+2. **Sciopero 19-20 gennaio, zona Termini.** I temi sugli scioperi sono usciti il 3/11 e il 26/11 (27 giorni fa): fuori dai 14 giorni, nessun blocco. Rischio fotocopia segnalato: le azioni sul cambio di data e sulla notte in più ricordano il 26/11. Per questo la bozza è costruita sulla zona Termini, sulla sequenza oraria dello sciopero (comincia alle 21 di martedì, quindi tocca gli arrivi serali) e sul personale, azione mai uscita. Nello stesso prospetto MIT ci sono anche lo sciopero ENAV nazionale di 24 ore del 15 gennaio (UILT-UIL, con ACC Roma dalle 13 alle 17), lo sciopero plurisettoriale USB del 1° febbraio (treni dalle 9 alle 17) e lo sciopero RFI della circolazione dell'area di Roma del 12 febbraio (dalle 9.01 alle 16.59): stesso tema, ne tengo uno (giornalista.md, sezione 5) e cito il 12 febbraio solo come prossima data per la zona. È il candidato Termini della settimana
+3. **Destinazione a3.** Fonte primaria aperta (comunicato e avviso SUAR di Roma Capitale, art. 25 delle NTA sul geoportale). Limiti: la variante (DAC 122/2026) è di luglio 2026 e pubblicata in albo dal 30 luglio al 13 agosto secondo un avvocato di settore; il comunicato del 17/12 è l'indicazione operativa nuova. Non dice nulla sulle attività già avviate, sui costi e sui tempi; l'effetto sull'offerta della zona Termini non ha nessun dato. Per un hotel esistente gli indicatori sarebbero quasi tutti «?» (lezione del 3/12), e il registro ha già un articolo "regole" il 20/12. Lo tengo in riserva come primo sostituto: regge per i lettori dell'extralberghiero e per le nuove aperture, con taglio sulla data di inizio vendite
+4. **Fiumicino.** Notizia recente con fonte (ADR tramite testate) ma senza finestra in avanti: il periodo 19 dicembre-10 gennaio è già in corso e il dato mescola romani in partenza e ospiti in arrivo. Il tema `traffico-aereo-roma-inverno` è già uscito il 4/11. In riserva solo come contesto
+
+## Scartate (non entrano nemmeno nella riserva)
+
+- **Tram Termini-Vaticano-Aurelio** (conferenza dei servizi chiusa il 19/12, cantieri tra maggio e fine 2027 secondo fonti diverse; il tratto fino a Termini è rinviato senza date): nessun effetto sulla domanda entro 12 mesi e date discordanti tra le testate
+- **ETIAS nel secondo trimestre 2027** (documento della Commissione del 1/12, citato da siti di viaggio): data già slittata più volte, nessuna data esatta, e i primi sei mesi sono facoltativi; lezione del 9/11
+- **Antincendio alberghi oltre 25 posti letto, scadenza 31/12/2026**: il Milleproroghe approvato dal Consiglio dei ministri il 22/12 non risulta prorogarla secondo il comunicato del Ministero del Turismo e Adnkronos, ma il testo non è pubblicato; è un adempimento legale (regole comuni, 9 ter, punto 6) senza un meccanismo revenue verificabile
+- **Milleproroghe, contratti a termine oltre 12 mesi fino al 31/12/2027** (comunicato del Ministero del Turismo, 22/12): proroga di una deroga già in vigore, testo non pubblicato, nessun effetto misurabile su costi o domanda; il tema del personale è uscito il 14/12
+- **Concistoro del 22 febbraio 2027**: tema bloccato fino al 30/12
+- **Contributo di soggiorno 2027 a Roma**: nessuna delibera nuova; il rimborso del 2% è uscito il 20/12
+- **Prezzi di gas ed elettricità di dicembre**: fonti discordanti, nessuna previsione affidabile per il trimestre; tema energia uscito il 29/11 e macro uscito ieri
+- **Forum internazionale del turismo del 22-23 marzo 2027**: evento istituzionale senza sede definita né partecipanti; non sposta la domanda
+- **Metro A, rifacimento della stazione Termini** (gara del 26/10, 80 giorni di lavori secondo una testata): nessuna data di cantiere
+
+## Le 2 bozze e il mix
+
+- **Bozza 1 · cartella `1-maratona-roma-50mila-iscritti-hotel/`** · eventi · Roma · guarda avanti (notti 11-14 marzo 2027, a 11-12 settimane)
+- **Bozza 2 · cartella `2-sciopero-treni-gennaio-hotel-zona-termini/`** · trasporti · Roma, zona Termini · guarda avanti (notti 19-20 gennaio 2027, a 4 settimane)
+
+Mix: 2 su 2 legate a Roma, 2 su 2 guardano avanti, 0 macro o geopolitica, temi diversi, categorie diverse da ieri (macro) e dal 20/12 (regole). La bozza 2 è il candidato Termini della settimana
+
+## Riserva, in ordine
+
+1. Candidato 3 · Destinazione a3 per l'extralberghiero a Roma (regole, Roma, guarda avanti sulla primavera 2027): solo con il taglio sulle nuove aperture e sulla data di inizio vendite
+2. Candidato 4 · Fiumicino oltre i 50 milioni (dati, Roma): debole, solo se il capo redattore ritiene utile un articolo di dati; senza finestra in avanti non rispetta da solo il mix
+
+## Segnalazioni da fuori della redazione
+
+- **Rapporto CNR (segnalazione di Ricavia, valida fino al 31/12/2026).** Temi già usati: stagionalità del primo trimestre (13/11), crociere (18/11), affitti brevi in zona Termini (27/11), voli di lungo raggio per la primavera (7/11). Decisione: nessun candidato oggi, perché i quattro temi della scheda sono già usciti e nessuna notizia di oggi li aggiorna con un fatto nuovo
+- **Zona Termini ogni settimana (richiesta di George del 25/11).** Decisione: soddisfatta con la bozza 2. La lettura dell'Osservatorio per zona non è proponibile: `zone_date` copre solo tre date e l'articolo Termini del 19/12 usa già l'Osservatorio (lezione del 26/11)

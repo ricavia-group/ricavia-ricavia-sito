@@ -658,5 +658,29 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": true
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "maratona-roma-50mila-iscritti-hotel",
+    "tema": "maratona-roma-2027-sold-out-50mila-iscritti-stranieri",
+    "keyword": "Maratona di Roma esaurita hotel",
+    "categoria": "eventi",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
+  },
+  {
+    "data": "2026-12-23",
+    "slug": "sciopero-treni-hotel-zona-termini",
+    "tema": "sciopero-ferroviario-cub-sgb-19-20-gennaio-2027-zona-termini",
+    "keyword": "sciopero treni hotel zona Termini",
+    "categoria": "trasporti",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2027-01-06",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
