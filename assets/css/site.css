@@ -6751,9 +6751,16 @@ main.jr-pgm .jr-arp{padding-top:0!important}
 #pg-dormire-termini .vt-nt{margin:36px 0 0;max-width:52em;font-size:14px;line-height:1.6;color:var(--zmu)}
 @media(max-width:900px){#pg-dormire-termini .vt-l{grid-template-columns:1fr}}
 @media(max-width:560px){#pg-dormire-termini .vt-h{flex-direction:column;align-items:flex-start;gap:14px}}
-/* Banner consenso cookie: due tasti, "Rifiuta" contornato e "Accetta" pieno */
-.ck-b{display:flex;gap:8px;flex:0 0 auto}
+/* Banner consenso cookie: testo, caselle delle preferenze, poi i tasti ("Rifiuta" contornato e "Accetta" pieno) */
+#ckBar{flex-direction:column!important;align-items:stretch!important;gap:12px!important}
+.ck-b{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
 .ck .ck-no{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.28)}
+.ck .ck-lk{margin-right:auto;padding:0;background:none;color:#fff;text-decoration:underline;text-underline-offset:2px}
+.ck [hidden]{display:none!important}
+.ck-p{display:grid;gap:10px}
+.ck-p label{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;color:rgba(255,255,255,.78);cursor:pointer}
+.ck-p input{flex:none;width:20px;height:20px;margin:0;accent-color:#1F2DD0;color-scheme:light}
+.ck-p b{display:block;font-weight:600;color:#fff}
 @media (max-width:560px){.ck .ck-b{gap:6px}}
 /* su mobile il tasto fisso "Hotel Score gratuito" si nasconde finché il banner dei cookie è aperto */
 html:has(.ck.on) .z-mbar{display:none!important}

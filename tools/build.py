@@ -12,6 +12,11 @@ OUT = os.path.join(ROOT, 'site')
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import journal
 DOMAIN = 'https://ricavia.com'
+# senza l'ID vero della finalità Statistiche il consenso non si salva: la build da pubblicare si ferma qui
+# (quella di prova, con RICAVIA_NO_MIN, continua)
+with open(os.path.join(ROOT, 'assets', 'js', '11-cookie.js'), encoding='utf-8') as f:
+    if '[ID_STATISTICHE]' in f.read() and not os.environ.get('RICAVIA_NO_MIN'):
+        sys.exit('Build ferma: in assets/js/11-cookie.js c\'è ancora [ID_STATISTICHE]. Inserire l\'ID della finalità di Cloudflare Zaraz')
 # 13.1 e 14.1 della revisione del 21/11: chi arriva dalle mail su un articolo trova subito l'Hotel Score; la call è la seconda scelta
 JR_CTA = ('<div class="jr-cta"><p>Come sta il tuo hotel rispetto ai competitor della tua zona?</p>'
           '<a class="z-btn" href="/hotel-score/">Il tuo Hotel Score gratuito <span class="arr">→</span></a>'

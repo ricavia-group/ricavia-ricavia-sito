@@ -1,5 +1,14 @@
 /* Osservatorio: mappa viva, ricerca, classifiche con scheda social, zone, vie (numeri da tools/osservatorio.py) */
 (function(){try{
+/* link personali: ?hotel=ID, ?report=ID e ?da=mail1 escono dall'indirizzo qui, prima che Zaraz (a DOMContentLoaded) lo legga per Google e Meta;
+   utm_, fbclid e gli altri parametri non cambiano. hotel e report vivono in history.state: valgono dopo una ricarica o con Indietro, ma nessuno li invia */
+var LK={};
+function ricorda(k,v){try{var s=Object.assign({},history.state);if(v)s[k]=String(v);else delete s[k];history.replaceState(s,'',location.href)}catch(_){}}
+try{var ul=new URL(location.href),sl=history.state||{},tolto=0;
+  ['hotel','report','da'].forEach(function(k){if(ul.searchParams.has(k)){LK[k]=ul.searchParams.get(k);ul.searchParams.delete(k);tolto=1}});
+  if(tolto)history.replaceState(history.state,'',ul.pathname+ul.search+ul.hash);
+  if(LK.hotel)ricorda('o2hotel',LK.hotel);else LK.hotel=sl.o2hotel;
+  if(LK.report)ricorda('o2report',LK.report);else LK.report=sl.o2report}catch(_){}
 /* il nome cercato dall'Osservatorio arriva già scritto nell'Hotel Score; il messaggio nei contatti */
 try{var hf=document.getElementById('hsForm'),hv=sessionStorage.getItem('hs-n');if(hf&&hf.n&&hv){sessionStorage.removeItem('hs-n');if(!hf.n.value)hf.n.value=hv}
 var cf=document.getElementById('ctForm'),cv=sessionStorage.getItem('o2-msg'),ch=sessionStorage.getItem('o2-hotel');if(cf&&cf.msg&&cv){sessionStorage.removeItem('o2-msg');if(!cf.msg.value)cf.msg.value=cv}
@@ -146,7 +155,7 @@ var ETI={martedi:'Martedì',sabato:'Sabato',evento:'Capodanno'};
 function pz(s,k){return (s.prezzi||[]).filter(function(p){return p.etichetta===k})[0]||null}
 function emOk(e){return /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(e)}
 /* la chat del tuo hotel / affittacamere sta in 14-chat.js (chat vera, George 22/11): qui gli attrezzi che le servono e il punto di aggancio window.RC */
-window.O2={ver:D.ver||'',hotel:hotel,hot:function(){return HOT},trova:trovaHotel,bel:bel,esc:esc,num:num,d1:d1,eu:eu,gg:gg,pz:pz,scheda:schedaH,af:AF,pa:PA,scrivici:scrivici,emOk:emOk,vai:vai,report:function(id){apriReport(id)}};
+window.O2={link:LK.hotel,ver:D.ver||'',hotel:hotel,hot:function(){return HOT},trova:trovaHotel,bel:bel,esc:esc,num:num,d1:d1,eu:eu,gg:gg,pz:pz,scheda:schedaH,af:AF,pa:PA,scrivici:scrivici,emOk:emOk,vai:vai,report:function(id){apriReport(id)}};
 function apriChat(id){if(window.RC)window.RC.apri(id)}/* window.: RC qui sopra è la classifica delle vie */
 
 /* affittacamere (25/11): stessa pagina, stesso report e stessa chat con le parole giuste, mai "hotel" riferito a loro */
@@ -154,13 +163,13 @@ function AF(s){return !!s&&s.tipologia==='Guest House o Affittacamere'}
 function PA(s){return AF(s)?{tuo:'il tuo hotel / affittacamere',Tuo:'Il tuo hotel / affittacamere',simili:'affittacamere',uno:'affittacamere',score:'Hotel Score',Score:'Hotel Score'}:{tuo:'il tuo hotel / affittacamere',Tuo:'Il tuo hotel / affittacamere',simili:'alberghi',uno:'albergo',score:'Hotel Score',Score:'Hotel Score'}}
 /* il report: si apre dalla conversazione o dal link nell'email (/osservatorio/?report=ID) */
 var rep=null;
-function chiudiRep(){if(!rep)return;rep.hidden=true;document.documentElement.classList.remove('o2-nosc');try{var u=new URL(location.href);u.searchParams.delete('report');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}catch(_){}}
+function chiudiRep(){if(!rep)return;rep.hidden=true;document.documentElement.classList.remove('o2-nosc');ricorda('o2report')}
 function apriReport(id){if(!rep){rep=document.createElement('div');rep.className='o2-rep';rep.setAttribute('role','dialog');rep.setAttribute('aria-modal','true');rep.setAttribute('aria-label','Report dell’Hotel Score');rep.setAttribute('data-lenis-prevent','');
     rep.innerHTML='<div class="o2-rp"><button type="button" class="o2-rx" aria-label="Chiudi il report">Chiudi ✕</button><div class="o2-rc"></div></div>';pg.appendChild(rep);
     rep.addEventListener('click',function(e){if(e.target===rep||e.target.closest('.o2-rx')||e.target.closest('[data-o2-msg]'))chiudiRep()});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&rep&&!rep.hidden)chiudiRep()})}
   var c=rep.querySelector('.o2-rc');c.innerHTML='<p class="o2-rl0">Carico il report…</p>';rep.hidden=false;rep.scrollTop=0;document.documentElement.classList.add('o2-nosc');
-  try{var u=new URL(location.href);u.searchParams.set('report',id);history.replaceState(history.state,'',u.pathname+u.search+u.hash)}catch(_){}
+  ricorda('o2report',id);
   schedaH(id).then(function(s){rep._s=s;c.innerHTML=report(applica(s));rep.querySelector('.o2-rx').focus()}).catch(function(){c.innerHTML='<p class="o2-rl0">Report non trovato. Cerca il tuo hotel / affittacamere nell’Osservatorio</p>'})}
 /* 4.8: competitor tolti dall'albergatore, salvati in questo browser; il confronto di martedì e sabato si ricalcola sugli altri */
 var TOLTI={};try{TOLTI=JSON.parse(localStorage.getItem('o2-tolti')||'{}')||{}}catch(_){}
@@ -221,7 +230,7 @@ function report(s){var W=PA(s),af=AF(s),v=s.voti||{},bk=s.booking||{},sc=s.scala
 document.addEventListener('click',function(e){var b=e.target.closest('[data-o2-tg]');if(!b||!rep||!rep.contains(b)||!rep._s)return;var s=rep._s,n=b.getAttribute('data-o2-tg'),t=(TOLTI[s.id_comune]||[]).slice(),i=t.indexOf(n);
   if(i>-1)t.splice(i,1);else t.push(n);if(t.length)TOLTI[s.id_comune]=t;else delete TOLTI[s.id_comune];try{localStorage.setItem('o2-tolti',JSON.stringify(TOLTI))}catch(_){}
   var y=rep.scrollTop;rep.querySelector('.o2-rc').innerHTML=report(applica(s));rep.scrollTop=y;var nb=rep.querySelector('[data-o2-tg="'+n.replace(/"/g,'\\"')+'"]');if(nb)nb.focus()});
-try{var rq=new URL(location.href).searchParams.get('report');if(rq)apriReport(rq)}catch(_){}
+if(LK.report)apriReport(LK.report);
 /* ---------- terza versione (George, 22/11): blocchi semplici; con un hotel scelto ogni blocco aggiunge le righe "Tu" (attributo data-tu) ---------- */
 var MOT={'non disponibile':'senza camere su Booking','solo camere per 1 persona':'solo camere singole su Booking'},POCHI=10,ME=null,FC=$('#o3Fine .o3-card'),FINE0=FC?FC.innerHTML:null;
 function rg(cls,lbl,v,mx,alt){return v==null?'<div class="o3-r o3-nd '+cls+'"><span class="o3-rl">'+lbl+'</span><b class="o3-rv"><em>'+esc(alt||'pochi alberghi letti')+'</em></b></div>':
@@ -375,7 +384,7 @@ function zonaMia(){return ME&&ME.zi>-1?D.zone[ME.zi]:null}
 function classZona(Z){if(!ME||!Z)return null;var l=(D.hs||[]).filter(function(x){return x[2]===Z.nome}),i=l.map(function(x){return x[0]}).indexOf(ME.id);return i<0?null:{pos:i+1,su:l.length,lista:l}}
 function personalizza(id,h){var ok=function(s,hh){impostaTipo(hh?(hh.t==='affittacamere'||hh.t==='B&B'):!!(s&&AF(s)));var zs=(s&&s.zona_sito)||(hh&&D.rioni[hh.z])||(s&&D.rioni[s.zona])||null,zi=-1;D.zone.forEach(function(z,i){if(z.nome===zs)zi=i});
     ME={id:String(id),s:s,h:hh,nome:s?bel(s.nome):bel(hh.n),zi:zi};
-    try{var u=new URL(location.href);u.searchParams.set('hotel',id);history.replaceState(history.state,'',u.pathname+u.search+u.hash)}catch(_){}
+    ricorda('o2hotel',id);
     disegnaTu();if(s&&window.RC)window.RC.sa(String(id))};
   schedaH(id).then(function(s){ok(s,h||null)},function(){if(h)return ok(null,h);
     hotel().then(function(){var hh=(HOT||[]).filter(function(x){return x.id===String(id)})[0];if(hh)ok(null,hh);else{spersonalizza();avviso('Non troviamo un hotel con questo indirizzo. Cercalo per nome qui sopra')}})})}
@@ -402,7 +411,7 @@ function chatSu(on){var c=document.getElementById('o2Chat'),io=$('#o2Io'),a=$('#
   if(on&&!CASA){CASA=c.parentNode;DOPO=c.nextSibling;io.parentNode.insertBefore(c,io.nextSibling)}
   else if(!on&&CASA){CASA.insertBefore(c,DOPO);CASA=DOPO=null}
   pg.classList.toggle('o2-mailc',!!CASA);if(a)a.setAttribute('href',CASA?'#o2Chat':'#o2-hotel')}
-function spersonalizza(fuoco){ME=null;MAIL=false;chatSu(false);pulisci();try{var u=new URL(location.href);u.searchParams.delete('hotel');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}catch(_){}
+function spersonalizza(fuoco){ME=null;MAIL=false;chatSu(false);pulisci();ricorda('o2hotel');
   if(fuoco&&f){f.q.value='';f.q.focus()}}
 function tuOggi(){var s=ME.s,lp=(s&&s.prezzi||[]).map(function(p){return (p.etichetta==='evento'?'Capodanno':gg(p.arrivo,1))+': '+(p.prezzo!=null?'<b>'+eu(p.prezzo)+'</b>':esc(MOT[p.motivo]||'prezzo non letto su Booking'))});
   put('notte',tu(lp.length?'Le date che leggiamo del tuo hotel / affittacamere. '+maiu(lp.join(' · ')):(AF(s)?'I prezzi del tuo hotel / affittacamere non sono ancora letti: nel blocco qui sotto trovi gli alberghi della tua zona':'I prezzi del tuo hotel / affittacamere non sono ancora letti: nel blocco qui sotto trovi la tua zona')));
@@ -461,9 +470,8 @@ function barra(){if(!MEB)return;var io=$('#o2Io'),nb=NAV?Math.max(0,NAV.getBound
 document.addEventListener('scroll',barra,{capture:true,passive:true});
 /* link personale delle mail: /osservatorio/?hotel=ID apre la pagina già sul suo hotel; la chat si apre con il tasto */
 /* ?da=mail1 (2, 3): una sola segnalazione al CRM tramite l'Apps Script dei moduli, solo id e tappa (niente cookie, niente dati del dispositivo);
-   poi "da" esce dall'indirizzo, così un link condiviso o ricaricato non conta di nuovo */
-try{var uq=new URL(location.href),hq=uq.searchParams.get('hotel'),dq=uq.searchParams.get('da');
-  if(dq!==null){uq.searchParams.delete('da');history.replaceState(history.state,'',uq.pathname+uq.search+uq.hash)}
+   "da" non rimane né nell'indirizzo né in history.state: una ricarica non conta di nuovo */
+try{var hq=LK.hotel,dq=LK.da;
   if(hq&&/^\d{1,10}$/.test(hq)){MAIL=true;
     var epq=document.querySelector('meta[name="ricavia-lead-endpoint"]');
     if(/^mail[123]$/.test(dq||'')&&epq&&navigator.sendBeacon)navigator.sendBeacon(epq.content.trim(),JSON.stringify({azione:'visita',hotel:hq,da:dq}));
