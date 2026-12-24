@@ -3,7 +3,7 @@
      (<meta name="ricavia-lead-endpoint" content="https://…">), altrimenti apre l'email già compilata.
      Il punteggio del lead viaggia sempre con la richiesta.
    - RK.score: punteggio 0-100 (profilo 40, intenzione 40, coinvolgimento 20) e fascia A/B/C.
-   - RK.track: eventi per lo strumento di analisi (Plausible o GA4), inattivo finché non viene installato.
+   - RK.track: eventi per Cloudflare Zaraz (GA4 e pixel di Meta), attivi solo con il consenso.
    I segnali di comportamento restano nella sessione del browser (sessionStorage): niente tracciamento
    tra visite diverse senza consenso. */
 (function(){
@@ -25,9 +25,9 @@
   function track(ev,props){
     try{if(window.plausible)window.plausible(ev,{props:props||{}})}catch(e){}
     try{if(window.gtag)window.gtag('event',ev,props||{})}catch(e){}
-    try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:ev},props||{}))}catch(e){}
-    /* pixel di Meta via Cloudflare Zaraz: parte solo se il visitatore ha accettato i cookie */
-    try{if(ev==='Lead'&&window.zaraz&&zaraz.track)zaraz.track('Lead',{content_name:(props&&props.tipo)||''})}catch(e){}
+    /* Cloudflare Zaraz (GA4 e pixel di Meta, solo con il consenso). Niente dataLayer: Zaraz legge anche quello
+       e ogni evento arriverebbe due volte, con i parametri degli eventi precedenti */
+    try{if(window.zaraz&&zaraz.track){var r=zaraz.track(ev,Object.assign({},props,ev==='Lead'?{content_name:props.tipo}:{}));if(r&&r.catch)r.catch(function(){})}}catch(e){}
   }
 
   /* f: {tipo, camere, citta, ruolo, apertura12m}; kind: chiamata | hotel-score | apertura | osservatorio */
@@ -70,7 +70,8 @@
           pagine:S.pages,minuti:Math.round((Date.now()-S.t0)/60000),pagina:location.pathname+location.hash,inviato:new Date().toISOString()},
         all=lines.concat([['Punteggio lead',sc.punti+'/100 · fascia '+sc.fascia],['Dettaglio',sc.motivi.join(', ')||'—'],['Pagine viste',S.pages.join(' ')]]);
     /* eventi distinti: tentativo di invio, richiesta archiviata, ripiego sull'email (che non prova l'invio) */
-    var ev={tipo:kind,fascia:sc.fascia,punti:sc.punti};
+    /* fascia e punti sono interni: solo nella richiesta che riceviamo (payload), mai negli eventi */
+    var ev={tipo:kind};
     track('Invio modulo',ev);
     var ep=meta('ricavia-lead-endpoint');
     function mail(){
