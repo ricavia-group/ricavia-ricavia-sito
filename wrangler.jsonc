@@ -4,8 +4,12 @@
   "compatibility_date": "2026-10-01",
   // Consente a Cloudflare di creare le anteprime dei rami senza pubblicare su ricavia.com
   "previews": {},
+  "main": "worker/index.js",
   "assets": {
     "directory": "./site",
+    "binding": "ASSETS",
+    // Il codice risponde solo qui, le pagine restano servite come file statici
+    "run_worker_first": ["/consenso/revoca"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   }
