@@ -682,5 +682,17 @@
     "bloccato_fino": "2027-01-06",
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-12-25",
+    "slug": "concorrenza-hotel-roma-capodanno",
+    "tema": "osservatorio-feste-2026-27-alberghi-tornati-prenotabili-ultima-settimana",
+    "keyword": "concorrenza hotel Roma Capodanno",
+    "categoria": "dati",
+    "esito": "GO",
+    "motivo": null,
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
