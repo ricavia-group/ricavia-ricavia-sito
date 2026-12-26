@@ -694,5 +694,17 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-12-26",
+    "slug": "festival-lavoro-hotel-roma",
+    "tema": "festival-lavoro-2027-nuvola-28-30-aprile-cambio-data",
+    "keyword": "Festival del Lavoro hotel Roma",
+    "categoria": "eventi",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2027-01-09",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
