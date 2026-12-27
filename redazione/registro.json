@@ -693,7 +693,7 @@
     "motivo": null,
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
-    "pubblicato": false
+    "pubblicato": true
   },
   {
     "data": "2026-12-26",
@@ -704,6 +704,18 @@
     "esito": "NO-GO",
     "motivo": "Tema già trattato",
     "bloccato_fino": "2027-01-09",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
+  },
+  {
+    "data": "2026-12-27",
+    "slug": "sciopero-rfi-roma-hotel-cancellazioni-tardive",
+    "tema": "sciopero-rfi-coa-roma-12-febbraio-2027-weekend-italia-irlanda-cancellazioni",
+    "keyword": "sciopero RFI Roma hotel",
+    "categoria": "trasporti",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2027-01-10",
     "fonte_nuova_richiesta": false,
     "pubblicato": false
   }

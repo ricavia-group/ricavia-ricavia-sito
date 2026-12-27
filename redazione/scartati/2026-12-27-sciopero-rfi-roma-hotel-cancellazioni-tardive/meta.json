@@ -1,0 +1,192 @@
+{
+  "titolo": "Sciopero RFI prima di Italia-Irlanda: la camera cancellata presto può tornare in vendita",
+  "tesi": "Lo sciopero di otto ore del personale RFI della circolazione dell'area di Roma (COA Roma), dalle 9.01 alle 16.59 di venerdì 12 febbraio 2027 (prospetto MIT, proclamato il 14 dicembre da UILT-UIL e ORSA Ferrovie), cade sul giorno di arrivo del weekend di Italia-Irlanda (sabato 13 alle 15.10) e di San Valentino (domenica 14), quando una parte del pubblico italiano arriva in treno con l'offerta Trenitalia SEINAZIONI27, non modificabile né rimborsabile, e quando l'Osservatorio Ricavia legge il 12 e il 13 come le notti con meno alberghi prenotabili del calendario fuori dalle feste (785 e 714 su 990): a differenza degli scioperi su notti feriali con quasi tutti gli alberghi prenotabili, una camera del 12 liberata con qualche giorno di anticipo può tornare in vendita alla tariffa del venerdì, quindi il rischio per il tuo hotel è la cancellazione tardiva, non la camera vuota; per questo controlli ora la scadenza di cancellazione gratuita delle prenotazioni del 12 su ogni canale e decidi quella delle nuove, segni gli arrivi in treno del giorno e proponi, a sciopero confermato, l'arrivo dopo le 18 o la notte di giovedì 11 (889 alberghi prenotabili, come gli altri giovedì di febbraio), prepari il ricevimento della sera, contatti l'ospite in treno che non arriva il 12 prima di registrare il mancato arrivo, per non perdere anche la notte del 13, e fissi una data di verifica, senza toccare la tariffa del weekend per lo sciopero",
+  "tema": "sciopero-rfi-coa-roma-12-febbraio-2027-weekend-italia-irlanda-cancellazioni",
+  "categoria": "trasporti",
+  "fonti": [
+    {
+      "titolo": "Prospetto degli scioperi (sciopero RFI COA Roma del 12/02/2027)",
+      "editore": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://scioperi.mit.gov.it/",
+      "data": "2026-12-27"
+    },
+    {
+      "titolo": "Treni garantiti in caso di sciopero",
+      "editore": "Trenitalia",
+      "url": "https://www.trenitalia.com/it/informazioni/treni-garantiti-incasodisciopero.html",
+      "data": "2026-12-27"
+    },
+    {
+      "titolo": "Offerta Speciale Eventi · Sei Nazioni di Rugby 2027",
+      "editore": "Trenitalia",
+      "url": "https://www.trenitalia.com/it/offerte/rugby-sei-nazioni.html",
+      "data": "2026-12-27"
+    },
+    {
+      "titolo": "Sei Nazioni, ufficiale il calendario dell'edizione 2027: l'Italrugby esordirà in trasferta",
+      "editore": "Corriere dello Sport",
+      "url": "https://www.corrieredellosport.it/news/altri-sport/rugby/sei-nazioni/2026/03/09-147163805/sei_nazioni_ufficiale_il_calendario_dell_edizione_2027_l_italrugby_esordir_in_trasferta",
+      "data": "2026-12-27"
+    },
+    {
+      "titolo": "Guinness Sei Nazioni Maschile 2027",
+      "editore": "Federazione Italiana Rugby",
+      "url": "https://www.federugby.it/gm6n/",
+      "data": "2026-12-27"
+    },
+    {
+      "titolo": "Osservatorio Ricavia, prezzi letti su Booking il 27 dicembre 2026 (calendario delle notti)",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-27"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Fatto nuovo con fonte primaria (prospetto MIT) che coinvolge la rete ferroviaria dell'area di Roma nel giorno di arrivo del weekend con più domanda del calendario fuori dalle feste; la tesi rovescia quella degli scioperi del 26/11 e del 23/12 (notti feriali con camere difficili da rivendere) e porta azioni nuove sulla scadenza di cancellazione e sugli orari di arrivo",
+      "correzioni": [],
+      "segnalazioni": [
+        "Temi con blocco di 14 giorni toccati: osservatorio-venerdi-12-febbraio-2027-italia-irlanda-san-valentino (fino al 2026-12-29) e sciopero-ferroviario-cub-sgb-19-20-gennaio-2027-zona-termini (fino al 2027-01-06). Propongo l'eccezione per fatto nuovo: lo sciopero del 12/02 è un fatto diverso (altro sindacato, personale RFI dell'area di Roma, orario diurno, weekend di picco) e la lezione del 23/12 chiede proprio il coinvolgimento del trasporto di Roma e un fatto sulla domanda di quelle notti; il SEO director verifichi il rischio duplicato con /journal/sei-nazioni-hotel-roma-tariffe/ e /journal/scioperi-trasporti-roma-hotel-cancellazioni/",
+        "Il prospetto MIT non dice quali linee e treni sono toccati: il testo non scrive né che i treni si fermano né che circolano (roma.md, sezione 4). Le fasce 6-9 e 18-21 sono quelle di Trenitalia per i regionali: il testo dice solo che l'orario dello sciopero ne è fuori",
+        "La frase dell'Osservatorio confronta notti a distanze diverse dall'arrivo in una sola lettura (lezione del 26/11): è usata come contesto sulla domanda, nella direzione prudente, e non regge da sola la tesi. Nessun prezzo mediano usato",
+        "L'offerta Trenitalia prova che una parte del pubblico arriva in treno, non quanti né in quali giorni: nessun numero sugli arrivi in treno",
+        "Orario della partita (15.10) da una sola testata (Corriere dello Sport), attribuito nel testo come fatto di contorno; la data è confermata dalla FIR",
+        "Lo sciopero può essere revocato o modificato: prima del merge l'editore ricontrolla la riga sul prospetto MIT (sezione 9 bis)",
+        "Il link interno a /journal/scioperi-trasporti-roma-hotel-cancellazioni/ è nel corpo; per related propongo /journal/sei-nazioni-hotel-roma-tariffe/ e /revenue-management/ o /hotel-score/",
+        "Quota zona Termini della settimana: la bozza non ha un angolo Termini, perché l'esposizione della zona agli scioperi è una domanda aperta per Ricavia (roma.md, n. 4)"
+      ],
+      "ruolo_ricavia": "Ricavia aggiorna ogni giorno tariffe e disponibilità sull'andamento delle prenotazioni: davanti a uno sciopero su un weekend con domanda controlla prima le condizioni di cancellazione delle prenotazioni già acquisite, canale per canale, perché una camera liberata in tempo torna in vendita alla tariffa del venerdì (pratica 4.1 n. 1, collegamento /revenue-management/)"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "Il meccanismo regge (prospetto MIT verificato oggi, offerta Trenitalia verificata, valori dell'Osservatorio ricontrollati su indicatori.json): in una notte con meno alberghi prenotabili la camera liberata in anticipo si può rivendere, quindi la leva è la scadenza di cancellazione e non la tariffa; corretti la notte del 13 per i soggiorni cancellati per intero e le azioni che davano per valide fasce garantite non confermate per questo sciopero",
+      "correzioni": [
+        "Tesi: «domanda normale» del giovedì 11 sostituita con «come gli altri giovedì di febbraio» (l'Osservatorio misura la disponibilità, non la domanda: 889 contro 897 del 4 e 894 del 18 febbraio); aggiunta l'azione sui mancati arrivi",
+        "Impatto, Occupazione: aggiunta la notte del 13 per i soggiorni cancellati per intero; la frase «sabato 13 e domenica 14 non sono nella finestra dello sciopero» lasciava fuori l'ospite che annulla tutto il weekend",
+        "Impatto, Pick-up: finestra da «settimana dal 5 all'11 febbraio» a «dalla conferma dello sciopero all'11 febbraio», notti del 12 e del 13: le cancellazioni partono dalla conferma, non da una settimana fissa",
+        "Impatto, RevPAR: notte del 12 e, in parte, del 13, coerente con l'occupazione",
+        "Impatto, Costi operativi: aggiunto il segmento («tutti i segmenti»), tolti gli spostamenti del personale con i regionali (presupponevano fasce garantite non confermate per uno sciopero RFI), voce resa condizionata alla conferma",
+        "Cosa fare adesso: da 4 a 3 azioni. La quarta (data di verifica, lunedì 8 febbraio) unita alla seconda (messaggi agli ospiti in treno); la frase sulla tariffa del weekend spostata nella prima",
+        "Azione 2: «con le fasce garantite e il collegamento all'elenco dei treni garantiti» sostituito con «con le indicazioni di Trenitalia e Italo sui treni garantiti» (fonti.md: le fasce 6-9 e 18-21 non sono confermate per questo sciopero); «notte con domanda normale» tolto per la stessa ragione della tesi",
+        "Azione 3: aggiunto il contatto con l'ospite in treno che non arriva il 12 prima di registrare il mancato arrivo, per tenere la camera delle notti successive; «costruisci i turni intorno alle fasce garantite» sostituito con «decidi i turni dopo le comunicazioni sui treni garantiti»"
+      ],
+      "segnalazioni": [
+        "Fatto da completare (giornalista o capo redattore, non è mio ambito): la pagina Trenitalia «I rimborsi» (https://www.trenitalia.com/it/informazioni/la-guida-del-viaggiatore/i-rimborsi.html, letta oggi) prevede il rimborso integrale del biglietto non utilizzato «in caso di sciopero, a partire dalla dichiarazione dello sciopero e fino alla partenza del treno prenotato»; l'esclusione delle offerte non rimborsabili è scritta tra le rinunce «per causa del viaggiatore». La pagina non dice in modo esplicito se il rimborso per sciopero vale per SEINAZIONI27. La frase del corpo «Le condizioni sono rigide…» non è sbagliata, ma senza questo dato può far credere al lettore che il tifoso non abbia alternative: proposta una frase con la fonte e il dubbio dichiarato. Non cambia la tesi, che regge sul momento della cancellazione dell'hotel",
+        "Rischio fotocopia (decide il capo redattore, controllo del SEO director): il titolo del 26/11 è «per il tuo hotel il rischio è la camera cancellata tardi» e la blockquote di oggi dice quasi la stessa cosa. Dal mio punto di vista la tesi è diversa (lì anche una cancellazione anticipata non si rivendeva, qui sì, quindi l'azione nuova è anticipare la scadenza di cancellazione), ma azione 2 (arrivi in treno, arrivo spostato, notte in più del giovedì) e azione 3 (ricevimento della sera) ripetono voci della lezione del 23/12; le azioni davvero nuove sono la scadenza di cancellazione e il contatto prima del mancato arrivo",
+        "Il prospetto MIT a pagina 3 riporta per il 12/02 anche uno sciopero EAV (Napoli) dalle 19.30 alle 23.30, irrilevante per Roma, e per il 01/02 uno sciopero USB ferroviario nazionale dalle 9 alle 17: due scioperi ferroviari a 11 giorni di distanza possono portare la Commissione di garanzia a chiedere modifiche. Prima del merge l'editore ricontrolla la riga (sezione 9 bis)",
+        "Valori dell'Osservatorio ricontrollati su assets/data/indicatori.json (letto_il 27/12, ore 3.53-3.57): 5/2 856, 6/2 796, 11/2 889, 12/2 785, 13/2 714, 20/2 823 su 990. Lunedì 28 dicembre ha 787, appena sopra il 12 febbraio: la formula «escluse le notti delle feste di fine anno» regge solo se il 28 dicembre conta tra le feste; più sicuro «escluse le notti dal 28 dicembre al 2 gennaio»",
+        "Zone non distinte nell'impatto: scelta corretta, perché roma.md (sezione 4, domanda n. 4) non permette ancora di attribuire l'effetto di uno sciopero dei treni a una zona",
+        "Durata del soggiorno: la notte di giovedì 11 proposta all'ospite in treno è una notte in più, non un cambio di data; non ho aggiunto la voce perché la direzione dipende da quanti ospiti accettano, impatto incerto"
+      ],
+      "ruolo_ricavia": "Davanti a uno sciopero su una notte con domanda, Ricavia guarda le condizioni di cancellazione delle prenotazioni già acquisite canale per canale e le date in cui scadono, perché decidono se una camera liberata torna in vendita alla tariffa del venerdì; la tariffa del weekend la decide il pick-up della partita, non lo sciopero (collegamento /revenue-management/)"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "VETO",
+      "motivo": "Tema già trattato: la bozza ripete il fatto dell'Osservatorio e il weekend della proposta del 15/12 (Italia-Irlanda, bloccata fino al 29/12) e le voci di impatto e due azioni su tre della proposta del 23/12 (sciopero dei treni, bloccata fino al 6/1); il fatto nuovo è un altro sciopero senza un dato con fonte che cambi la domanda di quelle notti, e l'unica azione davvero nuova (scadenza di cancellazione) è vicina all'azione 2 del 03/11",
+      "correzioni": [
+        "Apertura, prima frase: «Venerdì 12 febbraio, il giorno prima di Italia-Irlanda all'Olimpico, il personale di RFI che lavora alla circolazione dei treni nell'area di Roma ha proclamato uno sciopero di otto ore, dalle 9.01 alle 16.59» diventa «Uno sciopero RFI di otto ore, dalle 9.01 alle 16.59, riguarda venerdì 12 febbraio il personale che lavora alla circolazione dei treni nell'area di Roma, il giorno prima di Italia-Irlanda all'Olimpico, e può toccare gli ospiti del tuo hotel che viaggiano in treno», per la keyword principale nella stessa frase; data, orario, personale e partita invariati; la frase non comincia più con la data (giornalista.md, sezione 3) e non attribuisce più la proclamazione al personale, che nel prospetto MIT è di UILT-UIL e ORSA Ferrovie, come dice il corpo",
+        "Terzo h3: «Venerdì 12: conta quando arriva la cancellazione» diventa «Sciopero RFI e hotel a Roma: conta quando arriva la cancellazione», per la keyword in un h3; il paragrafo sotto non cambia",
+        "meta.json: slug «sciopero-rfi-roma-hotel-cancellazioni-tardive» (6 parole, senza date; il nome della cartella di lavoro contiene il giorno e il mese e non si usa), categoria, title_seo (60 caratteri), description (160 caratteri), keyword, related_intro e related compilati e contati, anche con il veto, così il capo redattore decide su un articolo completo"
+      ],
+      "segnalazioni": [
+        "Confronto con la proposta del 15/12 (italia-irlanda-hotel-roma-disponibilita, NO-GO, tema osservatorio-venerdi-12-febbraio-2027-italia-irlanda-san-valentino bloccato fino al 29/12, 12 giorni fa): stessa notte, stesso weekend con San Valentino, stesso fatto dell'Osservatorio (venerdì 12 con meno alberghi prenotabili del calendario fuori dalle feste: 793 il 15/12, 785 oggi; giovedì 11 a 889 in entrambe). La seconda sezione della bozza ripete quel paragrafo. Le condizioni del capo redattore per riproporre il tema non sono soddisfatte: il sabato 13 ha una sola lettura (714), non «più giorni con un andamento diverso»; l'offerta Trenitalia riguarda il pubblico italiano sul Frecciarossa e non i tifosi irlandesi, ed era già citata, con «non modificabile né rimborsabile», nell'articolo del 03/11 sul Sei Nazioni",
+        "Confronto con la proposta del 23/12 (sciopero-treni-hotel-zona-termini, NO-GO, tema bloccato fino al 6/1, 4 giorni fa): stesso blocco di impatto con le stesse direzioni e intensità (occupazione ↓ bassa, pick-up ↓ bassa per cancellazioni delle tariffe flessibili, ADR =, RevPAR ↓ bassa con ADR stabile, costi operativi ↑ bassa voce personale); azione 2 (arrivi in treno registrati, messaggio a sciopero confermato, arrivo spostato fuori dalla finestra o la notte prima) e azione 3 (turni del ricevimento e del personale) ripetono le azioni 1 e 3 del 23/12; la sezione sugli orari di arrivo ripete la blockquote del 23/12 («sposta l'orario di arrivo dell'ospite e il turno del tuo ricevimento»). La lezione del 23/12 dice che turni del personale e arrivi spostati non bastano e chiede un fatto con fonte come la quota di arrivi in treno, il coinvolgimento del trasporto locale di Roma (metro e bus: il capo redattore citava Atac) o una risposta di Ricavia su Termini: la bozza non ne ha nessuno; lo sciopero RFI COA Roma riguarda la circolazione ferroviaria, e il prospetto non dice quali linee",
+        "Cosa è nuovo, a favore della bozza: la tesi rovescia quella degli scioperi su notti feriali (qui una camera liberata in anticipo si può rivendere), e due azioni non sono uscite nei 14 giorni: la scadenza di cancellazione gratuita delle prenotazioni del 12 e delle nuove, e il contatto con l'ospite in treno prima di registrare il mancato arrivo. Ma la prima è vicina all'azione 2 del 03/11 («Allineare le condizioni di cancellazione», scadenze coerenti tra sito diretto e OTA), e la formula della tesi è il titolo del 26/11 («il rischio è la camera cancellata tardi»), che la blockquote di oggi riprende quasi alla lettera. Fuori dai 14 giorni non è materia di veto, ma conferma il rischio fotocopia (anti-obiettivo 2). Se il capo redattore ritiene la tesi nuova abbastanza, può superare il veto con una motivazione scritta",
+        "Cosa servirebbe per una riproposta dopo il 6/1, se lo sciopero resta confermato: la comunicazione di RFI o di Trenitalia sui treni coinvolti (per esempio regionali del Lazio e collegamento con Fiumicino), un dato con fonte sulla quota di arrivi in treno a Roma, o le notti del 12 e del 13 lette dall'Osservatorio in più giorni con un andamento diverso dalle notti vicine",
+        "Cannibalizzazione: la keyword «sciopero treni hotel Roma» appartiene già a /journal/sciopero-treni-hotel-roma-prenotazioni/ (03/11) e «Italia-Irlanda hotel Roma» alla proposta del 15/12; per questo la keyword principale è «sciopero RFI Roma hotel», con title e slug distinti da tutti i title di tools/seo.json, di journal/ e degli scartati (controllo con script). Resta lo stesso intento di ricerca del 03/11 e del 26/11 (cancellazioni dell'hotel per uno sciopero): tre pagine del sito in concorrenza su «sciopero» e «cancellazioni»",
+        "Collegamenti interni naturali nel corpo: 2 (/osservatorio/ e /journal/scioperi-trasporti-roma-hotel-cancellazioni/), nel limite; il collegamento di chiusura a /revenue-management/ non si conta. Related: /journal/sei-nazioni-hotel-roma-tariffe/ e /journal/sciopero-treni-hotel-roma-prenotazioni/, già su main, non ripetono collegamenti del corpo; la proposta del giornalista di /revenue-management/ in related ripeterebbe il collegamento di chiusura",
+        "Fuori dal mio ambito (virality director): la blockquote «In una notte con domanda la cancellazione non è il problema. Lo è la cancellazione che arriva tardi» riprende il titolo del 26/11; il titolo di lavoro comincia con «Sciopero dei treni a Roma venerdì 12 febbraio:», come lo schema del 03/11 e del 23/12",
+        "Fuori dal mio ambito (giornalista o capo redattore): la seconda frase dell'apertura (soggetto implicito «lo sciopero») ora segue una prima frase con «il tuo hotel»: la ripetizione «tuo hotel» in due frasi è lieve, non l'ho toccata perché posso cambiare solo la prima; resta aperta la segnalazione del revenue manager su «escluse le notti delle feste di fine anno» (lunedì 28 dicembre ha 787)",
+        "Categoria trasporti e non eventi: la causa della notizia è lo sciopero, la partita è il contesto (manuale, sezione 5). Se il veto viene accolto, il tema da bloccare è sciopero-rfi-coa-roma-12-febbraio-2027-weekend-italia-irlanda-cancellazioni"
+      ],
+      "ruolo_ricavia": "Chi cerca «sciopero RFI Roma hotel» vuole sapere quali prenotazioni del weekend rischia di perdere e quando: il passo successivo naturale è il servizio di revenue management (/revenue-management/), dove condizioni di cancellazione per canale, pick-up e camere tornate in vendita si leggono ogni giorno nella settimana prima dello sciopero; se il lettore vuole prima un quadro di come il proprio hotel imposta tariffe e regole sui canali, la pagina giusta è l'Hotel Score (/hotel-score/)"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "Nel mio ambito c'è una storia da raccontare: il contrasto tra la camera cancellata con giorni di anticipo, che in un weekend con meno alberghi in vendita può trovare un altro ospite, e quella cancellata la sera prima, con un'azione concreta (la scadenza di cancellazione) che il titolo può promettere e il corpo mantiene",
+      "correzioni": [
+        "Titolo: «Sciopero dei treni a Roma venerdì 12 febbraio: nel weekend di Italia-Irlanda conta quando arriva la cancellazione» (114 caratteri, oltre il limite di 90, schema «Sciopero … data:» del 03/11 e del 23/12) sostituito con «Sciopero RFI prima di Italia-Irlanda: la camera cancellata presto può tornare in vendita» (88 caratteri, tipo conseguenza): parte dalla keyword del title_seo e dice il fatto nuovo della tesi, la camera liberata in anticipo che torna in vendita, invece del rischio della cancellazione tardiva già nel titolo del 26/11",
+        "Sottotitolo scritto: «Lo sciopero del personale RFI dell'area di Roma, dalle 9.01 alle 16.59, cade sul giorno di arrivo del weekend di Italia-Irlanda e San Valentino. Come controlli la scadenza di cancellazione delle prenotazioni del 12, gli arrivi in treno e il ricevimento della sera»",
+        "Mood: serio (riga trasporti e scioperi, impatto basso e condizionato)",
+        "Alternative: domanda (88 caratteri), dato con fonte nominata, il MIT (90), contrasto (89); nessuna usa «vigilia di Italia-Irlanda», l'attacco del titolo della proposta del 15/12",
+        "Blockquote: «In una notte con domanda la cancellazione non è il problema. Lo è la cancellazione che arriva tardi» sostituita con «In un weekend con domanda una camera cancellata giorni prima è una camera da rivendere. Cancellata la sera prima, spesso è solo una camera libera»: la vecchia riprendeva quasi alla lettera il titolo del 26/11; la nuova regge sul contrasto tra camera da rivendere e camera libera, con parole diverse dal paragrafo che la precede, senza numeri né nomi, e ha una costruzione diversa da quella del 23/12 («Lo sciopero non sposta… Sposta…») e del 03/11 («Uno sciopero non si compensa…»)"
+      ],
+      "segnalazioni": [
+        "Posizione della blockquote (non l'ho spostata, il mio ambito è solo la frase): ora segue il paragrafo sugli orari di arrivo, mentre il paragrafo che la dimostra è quello prima, sulla camera liberata con qualche giorno di anticipo; il capo redattore valuti se va bene così (la frase chiude comunque la sezione «conta quando arriva la cancellazione»)",
+        "Il titolo promette che la camera cancellata presto può tornare in vendita: la promessa regge sul confronto dell'Osservatorio in una sola lettura (lezione del 26/11), che il corpo usa nella direzione prudente con «ha più probabilità»; se il capo redattore toglie o riduce quel paragrafo, il titolo perde la sua prova e va riscritto sulla scadenza di cancellazione (per esempio l'alternativa con il MIT)",
+        "Rischio fotocopia segnalato dal SEO director: titolo, alternative e blockquote evitano le formule del 26/11 («il rischio è la camera cancellata tardi»), del 15/12 («vigilia di Italia-Irlanda», «venerdì d'inverno») e del 23/12 (arrivi della sera, turni); sul tema decide il capo redattore, il mio esito giudica solo il racconto",
+        "Se il capo redattore accoglie la segnalazione del revenue manager sui rimborsi Trenitalia per sciopero, titolo e sottotitolo non cambiano: non parlano delle condizioni del biglietto"
+      ],
+      "ruolo_ricavia": "Dal punto di vista del racconto il paragrafo Ricavia chiude bene se riprende il contrasto del titolo: Ricavia guarda prima quando scadono le cancellazioni delle prenotazioni già acquisite, canale per canale, perché una camera liberata in tempo torna in vendita alla tariffa del venerdì (collegamento /revenue-management/)"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "NO-GO",
+      "motivo": "Tema già trattato",
+      "bloccato_fino": "2027-01-10",
+      "tema_bloccato": "sciopero-rfi-coa-roma-12-febbraio-2027-weekend-italia-irlanda-cancellazioni",
+      "correzioni": [],
+      "segnalazioni": [
+        "Veto del SEO director accolto, perché è fondato. La bozza tocca due temi ancora bloccati per «Tema già trattato» e non porta i fatti che le decisioni del 15/12 e del 23/12 chiedevano per riproporli",
+        "Weekend di Italia-Irlanda, bloccato fino al 29/12: oggi è il 27/12. La prova che la notte ha domanda è di nuovo una sola lettura dell'Osservatorio sul venerdì 12 (785 contro i 793 del 15/12; giovedì 11 a 889 in tutte e due le letture). Confronta notti a distanze diverse dall'arrivo, il caso della lezione del 26/11. Non ci sono le notti del 13 e del 14 lette in più giorni né un dato con fonte sui tifosi in arrivo. L'offerta SEINAZIONI27, con «non modificabile né rimborsabile», era già nell'articolo del 03/11",
+        "Sciopero dei treni, bloccato fino al 6/1. La lezione del 23/12 chiede la quota di arrivi in treno, il coinvolgimento del trasporto locale di Roma (metro e bus, Atac) o la risposta di Ricavia sulla zona Termini. La bozza non ne ha nessuno. Uno sciopero del personale RFI della circolazione dell'area di Roma riguarda la rete ferroviaria, non il trasporto locale, e il prospetto MIT non dice quali linee e quali treni tocca",
+        "La tesi non è nuova: «il rischio principale non è la camera vuota, ma una cancellazione che arriva troppo tardi» è la tesi e il titolo del 26/11 («il rischio è la camera cancellata tardi»). L'unica azione nuova, la scadenza di cancellazione gratuita uguale su tutti i canali, è vicina all'azione 2 del 03/11 («Allineare le condizioni di cancellazione»). Le voci di impatto (occupazione ↓ bassa, pick-up ↓ bassa, ADR =, RevPAR ↓ bassa, costi operativi ↑ bassa per il personale) e le azioni 2 e 3 (arrivi in treno registrati, arrivo spostato o la notte prima, turno del ricevimento) ripetono il 23/12 e il 26/11. Turni e arrivi spostati sono proprio quello che la lezione del 23/12 dice che non basta",
+        "Tra «Tema già trattato» e «Tesi debole» (il rovesciamento della tesi regge su una sola lettura dell'Osservatorio) ho scelto la motivazione con la conseguenza più pesante sul registro, come chiede il manuale (sezione 5)",
+        "Altri punti, non decisivi, per un'eventuale riproposta. (1) Il corpo ha circa 1.160 parole, sopra le 1.100. (2) Rimborsi Trenitalia, segnalati dal revenue manager: la pagina «I rimborsi» prevede il rimborso del biglietto non usato in caso di sciopero e non dice se vale per SEINAZIONI27. La frase «Le condizioni sono rigide» può far credere che il tifoso non abbia alternative: in una nuova bozza serve la fonte, con il dubbio dichiarato. (3) «Escluse le notti delle feste di fine anno» va scritto con le date: lunedì 28 dicembre ha 787 alberghi prenotabili contro 785. (4) La blockquote segue il paragrafo sugli orari di arrivo e non quello che la dimostra",
+        "Con NO-GO non scrivo il paragrafo Ricavia. La bozza va in scartati/2026-12-27-sciopero-rfi-roma-hotel-cancellazioni-tardive/ senza paragrafo Ricavia"
+      ],
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED; il meccanismo è plausibile, ma la prova che la notte ha domanda è una sola lettura dell'Osservatorio su notti a distanze diverse)",
+        "[x] Ogni numero ha fonte o è dichiarato stima Ricavia (MIT, Trenitalia, Osservatorio del 27/12; nessuna stima)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta (orario della partita da una sola testata, attribuito come contorno)",
+        "[x] Ruolo di Ricavia presente, al massimo 2 paragrafi (un paragrafo della bozza; con NO-GO il paragrafo finale non si scrive)",
+        "[x] Regole di brand e di copy di CLAUDE.md (nessuna parola vietata trovata; ripetizione lieve di «tuo hotel» nell'apertura)",
+        "[x] Tono coerente con la matrice del mood (serio, riga trasporti e scioperi)",
+        "[ ] Non ripete un tema degli ultimi 14 giorni (VETO del SEO director fondato: weekend di Italia-Irlanda bloccato fino al 29/12, sciopero dei treni bloccato fino al 6/1, tesi del 26/11)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali 9 ter (la tariffa del weekend è decisa sui dati del singolo hotel; nessun consiglio legale o fiscale; citazioni brevi)",
+        "[ ] Da 700 a 1.100 parole, struttura completa (struttura completa con 5 h3, ma circa 1.160 parole: si potrebbe sistemare con tagli di forma, la decisione non cambia)"
+      ],
+      "ruolo_ricavia": null,
+      "lezione": "2026-12-27 · capo-redattore · Uno sciopero nuovo che cade su un weekend già proposto non regge un articolo se la prova che la notte ha domanda è la stessa lettura unica dell'Osservatorio della proposta bloccata e se la tesi (il rischio è la cancellazione tardiva, non la camera vuota) e le azioni (scadenza di cancellazione uguale sui canali, arrivi in treno registrati, arrivo spostato o la notte prima, turno del ricevimento) sono già uscite; uno sciopero del personale RFI della circolazione di un'area non è il coinvolgimento del trasporto locale di Roma, e un'offerta ferroviaria per i tifosi prova che una parte arriva in treno, non quanti: servono i treni coinvolti comunicati da RFI o dalle imprese ferroviarie, un dato con fonte sugli arrivi in treno o le notti del weekend lette in più giorni con un andamento diverso dalle notti vicine",
+      "sostituzione": "Sostituzioni usate: 0 su 2. Il giornalista passa al primo candidato della riserva (candidato 2, ENAV e ACC Roma del 15 gennaio) solo dopo averne verificato oggi la condizione: un fatto nuovo che cambia la domanda di quelle notti (voli cancellati sulle rotte verso Roma, elenco ENAC dei voli garantiti pubblicato, un evento nel weekend dal 15 al 17). Senza quel fatto la bozza ripeterebbe le voci di impatto e le azioni del 26/11 e non si scrive. Poi candidato 3, solo con un'azione nuova legata a un periodo preciso entro il 31/12; candidato 4 solo con una comunicazione di Atac, di Trenitalia regionale Lazio o di Fiumicino. Se nessuna condizione è soddisfatta: 0 GO, nessuna pull request, email «Oggi nessun articolo»"
+    }
+  ],
+  "slug": "sciopero-rfi-roma-hotel-cancellazioni-tardive",
+  "title_seo": "Sciopero RFI e hotel a Roma: cancellazioni tardive · Ricavia",
+  "description": "Sciopero RFI a Roma venerdì 12 febbraio, vigilia di Italia-Irlanda: la scadenza di cancellazione delle prenotazioni, gli ospiti in treno e gli arrivi della sera",
+  "keyword": {
+    "principale": "sciopero RFI Roma hotel",
+    "secondarie": [
+      "sciopero treni 12 febbraio Roma",
+      "cancellazione gratuita hotel sciopero",
+      "sciopero treni weekend Italia-Irlanda"
+    ]
+  },
+  "related_intro": "Per preparare cancellazioni e tariffe nei weekend di partita, approfondisci",
+  "related": [
+    {
+      "label": "le tariffe delle notti del Sei Nazioni a Roma",
+      "url": "/journal/sei-nazioni-hotel-roma-tariffe/"
+    },
+    {
+      "label": "le condizioni di cancellazione nello sciopero dei treni di novembre",
+      "url": "/journal/sciopero-treni-hotel-roma-prenotazioni/"
+    }
+  ],
+  "sottotitolo": "Lo sciopero del personale RFI dell'area di Roma, dalle 9.01 alle 16.59, cade sul giorno di arrivo del weekend di Italia-Irlanda e San Valentino. Come controlli la scadenza di cancellazione delle prenotazioni del 12, gli arrivi in treno e il ricevimento della sera",
+  "mood": {
+    "scelta": "serio",
+    "perche": "Sciopero dei trasporti senza vittime con impatto basso e condizionato alla conferma: la matrice ammette serio, e drammatico solo con impatto alto e certo; la partita è contesto e non apre ai mood leggeri della riga eventi, perché vale la riga più restrittiva e il corpo ha un registro di servizio"
+  },
+  "alternative_titolo": [
+    "Weekend di Italia-Irlanda e sciopero RFI: fino a quando l'ospite del 12 cancella gratis?",
+    "Per il MIT otto ore di sciopero RFI il 12 febbraio: controlla la scadenza di cancellazione",
+    "Cancellata giorni o ore prima: con lo sciopero RFI del 12 febbraio non è la stessa camera"
+  ]
+}
