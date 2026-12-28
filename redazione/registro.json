@@ -718,5 +718,17 @@
     "bloccato_fino": "2027-01-10",
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2026-12-28",
+    "slug": "passeggeri-aeroporti-roma-voli-europei-hotel",
+    "tema": "traffico-aereo-roma-novembre-2026-voli-brevi-europei-weekend-primo-trimestre-2027",
+    "keyword": "passeggeri aeroporti Roma",
+    "categoria": "trasporti",
+    "esito": "NO-GO",
+    "motivo": "Tema già trattato",
+    "bloccato_fino": "2027-01-11",
+    "fonte_nuova_richiesta": false,
+    "pubblicato": false
   }
 ]
