@@ -1,0 +1,222 @@
+{
+  "titolo": "Italia-Irlanda e San Valentino: a Roma anche la domenica 14 perde alberghi prenotabili",
+  "tesi": "Nelle letture dell'Osservatorio Ricavia dal 15 al 29 dicembre, tra circa 59 e circa 47 giorni dall'arrivo, le tre notti del weekend di Italia-Irlanda (sabato 13 febbraio, Olimpico) e di San Valentino (domenica 14) perdono alberghi prenotabili su 990 (venerdì 12 da 793 a 785, sabato 13 da 730 a 710, domenica 14 da 892 a 881), mentre nello stesso intervallo i weekend del 29-31 gennaio e del 5-7 febbraio ne guadagnano o non si muovono e le notti dal 25 gennaio all'11 febbraio oscillano tra -1 e +14: la disponibilità del mercato per quel weekend cala già a dicembre e tocca anche la domenica, a cui l'articolo del 3/11 non dava una tariffa propria; per il tuo hotel la mossa è dividere le prenotazioni del 14 tra soggiorni che includono il sabato e arrivi della domenica e decidere con quel conto se la domenica ha una tariffa distinta dalle altre domeniche di febbraio o una tariffa legata al sabato, verificare che chiusure all'arrivo e soggiorni minimi del weekend accettino l'arrivo sabato 13 con partenza lunedì 15 e la sola notte del 14, confrontare il proprio pick-up delle tre notti con i propri weekend vicini alla stessa distanza dall'arrivo e, se è fermo, controllare per prima la posizione rispetto al competitive set, e ripetere il confronto giovedì 14 gennaio, a 30 giorni dal sabato; il dato misura la disponibilità di Roma, non l'occupazione né le prenotazioni, e una parte del calo del sabato può dipendere dai soggiorni minimi degli altri alberghi",
+  "tema": "osservatorio-weekend-12-14-febbraio-2027-italia-irlanda-domenica-san-valentino-piu-letture",
+  "categoria": "dati",
+  "fonti": [
+    {
+      "titolo": "Osservatorio Ricavia, calendario delle notti: alberghi prenotabili letti su Booking dal 15 al 29 dicembre 2026",
+      "editore": "Ricavia",
+      "url": "https://ricavia.com/osservatorio/",
+      "data": "2026-12-30"
+    },
+    {
+      "titolo": "Guinness Sei Nazioni Maschile 2027",
+      "editore": "Federazione Italiana Rugby",
+      "url": "https://www.federugby.it/gm6n/",
+      "data": "2026-12-30"
+    },
+    {
+      "titolo": "Sei Nazioni, ufficiale il calendario dell'edizione 2027: l'Italrugby esordirà in trasferta",
+      "editore": "Corriere dello Sport",
+      "url": "https://www.corrieredellosport.it/news/altri-sport/rugby/sei-nazioni/2026/03/09-147163805/sei_nazioni_ufficiale_il_calendario_dell_edizione_2027_l_italrugby_esordir_in_trasferta",
+      "data": "2026-12-30"
+    }
+  ],
+  "verbale": [
+    {
+      "agente": "giornalista",
+      "esito": "CONSEGNATA",
+      "motivo": "Il weekend del 12-14 febbraio è l'unico tra le notti lette che perde alberghi prenotabili tra 59 e 47 giorni dall'arrivo, domenica compresa: è il fatto che la decisione del 15/12 indicava per riproporre il tema (le notti del 13 e del 14 lette in più giorni con un andamento diverso) e che la lezione del 27/12 chiede (notti del weekend lette in più giorni con un andamento diverso dalle notti vicine)",
+      "correzioni": [],
+      "segnalazioni": [
+        "Rischio duplicato: è il quarto passaggio sullo stesso weekend (articolo pubblicato del 3/11, NO-GO del 15/12 sul venerdì 12, NO-GO del 27/12 sullo sciopero RFI del 12). Il blocco del tema del 15/12 è scaduto il 29/12. Il fatto nuovo è la serie di letture alla stessa distanza dall'arrivo, con la domenica 14 che si muove come le notti della partita: smentisce l'azione del 3/11 (tariffa del venerdì e del sabato «distinta dalla domenica») e la lettura del pick-up lento («un pick-up lento a dicembre non è ancora un segnale di domanda debole»). Il SEO director verifichi il duplicato",
+        "Azioni vicine a cose già uscite: il confronto del pick-up con weekend senza evento (9/12, 15/12) e la ricerca del proprio hotel sui canali (7/12). Le azioni nuove sono la divisione delle prenotazioni del 14 tra soggiorni con il sabato e arrivi della domenica, la prova dell'arrivo sabato-partenza lunedì con il soggiorno minimo e la verifica fissata a 30 giorni. Il revenue manager giudichi se bastano",
+        "Limite del dato: «prenotabili» conta gli alberghi con almeno una camera per una notte sola; un soggiorno minimo di due notti toglie un albergo dalla ricerca senza che la camera sia venduta. Il testo lo dice; sulla domenica il limite pesa meno, ma è una deduzione",
+        "Prezzi mediani non usati: salto di livello del 4/12 segnalato il 15/12 e mediana anomala della domenica 14 nella lettura del 28/12 (140 euro contro 165-168)",
+        "Il weekend del 5-7 febbraio usato come confronto è quello delle corali in Vaticano (articolo del 15/12): non è un weekend senza evento, e il testo lo dice; il confronto senza evento è il 29-31 gennaio",
+        "Non cito nel testo lo sciopero RFI COA Roma di venerdì 12 febbraio dalle 9.01 alle 16.59 (prospetto MIT letto oggi, invariato): tema bloccato fino al 10/1. Il capo redattore decida se una riga di contesto serve al lettore",
+        "Orario della partita (15.10) solo dal Corriere dello Sport, fatto di contorno: la pagina della FIR non lo indica e il sito del torneo oggi non mostra il calendario 2027",
+        "Lunghezza: circa 1.050 parole con il paragrafo Ricavia (prima versione, pratiche 4.1 n. 1 e n. 2, collegamento /revenue-management/)",
+        "Categoria proposta dati: l'ultima uscita dati con GO è del 25/12; in alternativa eventi"
+      ],
+      "ruolo_ricavia": "Quando la disponibilità di un weekend con evento si muove in modo diverso dalle notti vicine, Ricavia confronta ogni settimana il pick-up dell'hotel sulle stesse notti e l'occupazione a 90 giorni prima di cambiare tariffe e regole di soggiorno"
+    },
+    {
+      "agente": "revenue-manager",
+      "esito": "APPROVED",
+      "motivo": "Tesi corretta sulla disponibilità: tutti i valori dell'Osservatorio tornano con la cronologia di indicatori.json e la domenica 14 si stacca dalle domeniche vicine e dal lunedì 15 alla stessa distanza dall'arrivo; corrette le frasi che leggevano la disponibilità come vendite, l'impatto incoerente tra le notti e un'azione che confrontava il pick-up a distanze diverse dall'arrivo",
+      "correzioni": [
+        "Tesi in meta.json: «la domanda di quel weekend si muove già a dicembre» diventa «la disponibilità del mercato per quel weekend cala già a dicembre»; «che l'articolo del 3/11 trattava come notte ordinaria» diventa «a cui l'articolo del 3/11 non dava una tariffa propria»; «leggere un pick-up fermo come un problema di posizione e non di calendario» diventa «se il pick-up è fermo, controllare per prima la posizione»; azioni allineate alle nuove",
+        "Apertura, prima frase (meccanismo): «Il weekend … si vende prima delle notti vicine» diventa «Nel weekend … la disponibilità degli alberghi di Roma cala prima delle notti vicine»: il dato conta alberghi prenotabili, non camere vendute (stessa correzione del 15/12)",
+        "Sezione «Domenica 14»: «Dice che la domanda di quella notte si muove a dicembre, prima di quella delle domeniche vicine» diventa «Dice che la disponibilità di quella notte cala già a dicembre, mentre quella delle domeniche vicine cresce»",
+        "Sezione «Domenica 14», paragrafo sul pick-up: «Oggi il mercato si muove già … la causa più probabile non è il calendario ma la posizione» diventa «Oggi la disponibilità di Roma cala già … la causa può non essere il calendario ma la posizione …, ed è il primo punto da controllare»: con 705-881 alberghi prenotabili su 990 Roma non è vicina al pieno, e un pick-up fermo a 47 giorni può dipendere anche da zona e segmento dell'hotel",
+        "Impatto, coerenza: l'occupazione saliva su tre notti mentre ADR e RevPAR salivano solo la domenica; ora le quattro voci hanno le stesse notti, con intensità per data (media venerdì 12 e sabato 13, bassa domenica 14, che ha ancora 881 alberghi prenotabili su 990: lettura prudente)",
+        "Impatto, Pick-up: aggiunto il segmento (leisure), che mancava, e l'intensità per data",
+        "Cosa fare adesso: da 4 a 3 azioni. La quarta (verifica di giovedì 14 gennaio) unita alla terza; da sola ripeteva l'azione 2 del 3/11 («soggiorno minimo con una data per toglierlo»)",
+        "Azione 1: aggiunta la regola di decisione, che mancava («con questo conto decidi la tariffa» non diceva come): arrivi della domenica in crescita, tariffa distinta dalle altre domeniche; soggiorni con il sabato in crescita, tariffa della domenica decisa insieme al sabato",
+        "Azione 2 (meccanismo): un soggiorno minimo di due notti non esclude l'arrivo sabato con partenza lunedì, che sono due notti; le regole che escludono gli ospiti della domenica sono la chiusura all'arrivo il sabato e il soggiorno minimo esteso alla domenica, che toglie la coppia che arriva il 14 per una notte. Aggiunta la prova della sola notte del 14",
+        "Azione 3 (meccanismo): «prenotazioni acquisite dal 15 dicembre … nello stesso periodo» confrontava notti a distanze diverse dall'arrivo (lezione del 26/11); ora il confronto è tra 59 e 47 giorni dall'arrivo, come il dato dell'Osservatorio. «mentre Roma fa il contrario» diventa «mentre a Roma gli alberghi prenotabili calano»"
+      ],
+      "segnalazioni": [
+        "Numeri verificati su tutte le 32 versioni di assets/data/indicatori.json (commit dal 29/11 al 30/12, chiave letto_il): 793→785 e 778 (12/2), 730→710 e 705 con la serie completa (13/2), 892→881 (14/2), 891→900 (29/1), 869→874 a 48 giorni (30/1), 923→937 da 60 giorni (31/1), 844→855 da 60 giorni (5/2), 811→811 (6/2), 890→904 tra 60 e 48 giorni (7/2), -1 il lunedì 8/2; 990 alberghi nel registro; 12, 13 e 14 letture per notte; mediana della domenica 14 a 140 euro il 28/12 contro 165-168: tutto esatto",
+        "Due dettagli sulle notti vicine, da conoscere senza correggere: (1) sabato 6 febbraio è fermo tra 59 e 47 giorni (811), ma dalla lettura del 23/12 (45 giorni) scende a 797-800, cioè -11/-14; il sabato 13 alla stessa distanza perde di più (-25 a 46 giorni), quindi «l'unico che ne perde in modo netto» regge solo nell'intervallo 59-47 dichiarato. (2) Giovedì 11 febbraio non ha la lettura a 59 giorni (manca il 14/12): da 60 giorni è 0, da 58 è -3; il minimo «-1» dell'intervallo 25 gennaio-11 febbraio dipende da questa scelta",
+        "La domenica 14 si stacca anche dal lunedì 15 (900→898 tra 59 e 48 giorni): conferma che il calo non è un movimento generale delle notti di metà febbraio",
+        "Titolo (ambito del virality director): «anche la domenica 14 febbraio si vende prima delle notti vicine» ha lo stesso errore di meccanismo che ho corretto nell'apertura: il dato misura alberghi prenotabili, non vendite",
+        "Rischio fotocopia (giudizio del SEO director e del capo redattore): l'azione 1 divide le prenotazioni della notte tra sola notte e notte accanto, come l'azione 2 del 07/12 e la proposta del 15/12; l'azione 3 confronta il pick-up con notti senza evento alla stessa distanza dall'arrivo, come il 09/12. Entrambi fuori dai 14 giorni. Dal mio punto di vista il fatto nuovo (la domenica che si muove con le notti della partita) cambia l'azione del 3/11 sulla domenica, come chiede la lezione dell'08/12",
+        "Copy fuori dal mio ambito: «se la domenica si vende ai tifosi» (sezione «Domenica 14») usa il si passivo; il capo redattore valuti",
+        "Paragrafo Ricavia scritto dal giornalista prima del GO (regole comuni, sezione 5): non l'ho toccato; usa le pratiche 4.1 n. 1 e n. 2, come la bozza del 27/12",
+        "Azioni dannose: nessuna. Nessun livello di prezzo, nessuno sconto, azioni sui dati del singolo hotel (9 ter, punto 1)"
+      ],
+      "ruolo_ricavia": "Quando una notte che sul calendario è ordinaria perde alberghi prenotabili insieme alle notti di un evento, Ricavia separa nel pick-up settimanale dell'hotel i soggiorni che la includono da quelli che arrivano quel giorno, e solo dopo decide se darle una tariffa propria e quali regole di soggiorno tenere"
+    },
+    {
+      "agente": "seo-director",
+      "esito": "APPROVED",
+      "motivo": "Nessun duplicato: il blocco del tema del 15/12 è scaduto il 29/12 e la bozza porta il fatto che quella decisione e le lezioni del 15/12 e del 27/12 chiedevano (le notti del 13 e del 14 lette in più giorni, alla stessa distanza dall'arrivo, con un andamento diverso dalle notti vicine), che cambia l'azione del 03/11 sulla domenica; slug, title, description, keyword e collegamenti compilati e contati",
+      "correzioni": [
+        "Apertura, prima frase: «la disponibilità degli alberghi di Roma» diventa «la disponibilità degli hotel di Roma», per avere le parole della keyword principale (weekend, Italia-Irlanda, hotel, Roma) nella stessa frase; fatti, numeri e fonti invariati",
+        "Primo h3: «Il weekend del 13 febbraio: partita e San Valentino» diventa «Hotel a Roma nel weekend di Italia-Irlanda: partita e San Valentino», per la keyword in un h3; la data resta nel paragrafo sotto («Sabato 13 febbraio»)",
+        "meta.json: slug «italia-irlanda-san-valentino-hotel-roma» (6 parole, senza date; diverso dallo slug scartato del 15/12 «italia-irlanda-hotel-roma-disponibilita»), categoria «dati» confermata, title_seo (60 caratteri), description (159 caratteri), keyword, related_intro e related compilati e contati con uno script python"
+      ],
+      "segnalazioni": [
+        "Confronto con il 03/11 (sei-nazioni-hotel-roma-tariffe, pubblicato, 57 giorni fa): stesso evento e stesso weekend, già con San Valentino («tifosi e coppie»). Tesi diversa: il 03/11 era un ragionamento sul calendario («non un dato») con le notti di venerdì e sabato e una tariffa «distinta dalla domenica»; la bozza mostra con 12-14 letture che la domenica 14 perde alberghi prenotabili come le notti della partita e cambia l'azione sulla domenica (tariffa decisa dalla divisione delle prenotazioni del 14). È il caso ammesso dalla lezione del 08/12 (un dato che smentisce una previsione pubblicata e cambia un'azione). Keyword diversa («Sei Nazioni hotel Roma» contro «weekend Italia-Irlanda hotel Roma») e intento più stretto (le tre notti di un solo weekend, domenica compresa): rischio di cannibalizzazione basso; il corpo collega il 03/11 e non lo ripete",
+        "Confronto con la proposta del 15/12 (italia-irlanda-hotel-roma-disponibilita, NO-GO, bloccata fino al 29/12, oggi scaduta): là c'era una sola lettura del venerdì 12, qui tre notti lette in 12-14 giorni alla stessa distanza dall'arrivo e confrontate con le notti dal 25 gennaio all'11 febbraio (lezioni del 26/11 e del 27/12). Una sfumatura per il capo redattore: la decisione del 15/12 scriveva «un andamento diverso dal venerdì», mentre qui la domenica si muove nella stessa direzione del venerdì (−11 contro −8); la bozza risponde alla forma delle lezioni del 15/12 e del 27/12 («andamento diverso dalle notti vicine») e alla condizione di sostanza del mio veto del 15/12 (letture del 13 e del 14 utili per decidere il soggiorno minimo del weekend, azione 2)",
+        "Confronto con la proposta del 27/12 (sciopero-rfi-roma-hotel-cancellazioni-tardive, NO-GO, tema sciopero bloccato fino al 10/1, 3 giorni fa): stesso weekend, tema diverso. La bozza non usa lo sciopero e non ripete tesi (cancellazione tardiva) né azioni (scadenza di cancellazione, arrivi in treno, turno del ricevimento). Il fatto che il veto del 27/12 giudicava insufficiente (una sola lettura del venerdì) qui è sostituito dalla serie di letture",
+        "Confronto con gli ultimi 14 giorni (dal 16/12): nessuna bozza o articolo ripete tesi e azioni. Vicinanze, tutte fuori dai 14 giorni o parziali: azione 1 (prenotazioni della notte divise tra soggiorni con la notte accanto e arrivi del giorno) vicina all'azione 2 del 07/12 e alla proposta del 15/12; azione 3 (pick-up confrontato con weekend senza evento alla stessa distanza dall'arrivo) vicina al 09/12 e al 15/12; azione 2 (ricerca del proprio hotel sul sito e sulle OTA) usa lo stesso gesto della proposta del 17/12 ma per un'altra verifica (regole di soggiorno, non parità di prezzo). Il 25/12 (concorrenza-hotel-roma-capodanno) controlla i comparabili per una notte sola e propone la notte accanto: azioni diverse. Gli articoli con GO del 19/12 (hotel-zona-termini-notti-picco) e del 23/12 (maratona-roma-50mila-iscritti-hotel) non sono su main né negli scartati: confronto fatto solo su tema e keyword del registro, che non coincidono",
+        "Rischio fotocopia di forma (anti-obiettivo 2), per il capo redattore: è il quarto articolo di dicembre costruito sulle letture dell'Osservatorio (07/12, 19/12, 25/12) e il quarto passaggio della redazione sul weekend del 13 febbraio (03/11, 15/12, 27/12). Titolo, slug e description non ripetono quelli degli altri; il paragrafo di metodo sull'Osservatorio («una camera per due adulti e una notte») è vicino a quello del 07/12",
+        "Collegamenti interni naturali nel corpo: 2 (/osservatorio/ e /journal/sei-nazioni-hotel-roma-tariffe/), nel limite; chiusura /revenue-management/ non contata. related senza ripetizioni del corpo: la guida /revenue-management/tariffa-hotel/ (soggiorno minimo, competitive set, controllo di occupazione e ADR: le azioni 2 e 3) e /journal/corali-vaticano-hotel-roma/, l'articolo del weekend del 5-7 febbraio usato come confronto nel testo",
+        "Categoria «dati» e non «eventi»: la causa della notizia è la serie di letture dell'Osservatorio, la partita è il contesto, come per la proposta del 15/12 (manuale, sezione 5). Ultima uscita «dati» con GO il 25/12",
+        "Keyword principale «weekend Italia-Irlanda hotel Roma» e non «San Valentino hotel Roma»: la seconda porta il turista che cerca un hotel romantico (manuale, sezione 3, punto 2); San Valentino resta nelle secondarie, nel title no per i 60 caratteri",
+        "Fuori dal mio ambito, già segnalati dal revenue manager e confermati: il titolo («si vende prima delle notti vicine») ha l'errore di meccanismo corretto nell'apertura (virality director); «se la domenica si vende ai tifosi» (sezione «Domenica 14») usa il si passivo (capo redattore)"
+      ],
+      "ruolo_ricavia": "Per il lettore che cerca come leggere la disponibilità di Roma nel weekend di una partita, il passo successivo naturale è decidere la tariffa e le regole di soggiorno delle tre notti con i propri dati: la pagina del revenue management in chiusura risponde a questa ricerca, e la guida su come decidere la tariffa, in related, la completa senza ripetere il collegamento"
+    },
+    {
+      "agente": "virality-director",
+      "esito": "APPROVED",
+      "motivo": "C'è qualcosa da raccontare: la domenica dopo la partita, che il calendario e l'articolo del 3/11 trattavano come notte ordinaria, perde alberghi prenotabili con il venerdì e il sabato mentre le domeniche vicine ne guadagnano; titolo, sottotitolo e frase citabile ora descrivono la disponibilità, non le vendite",
+      "correzioni": [
+        "Titolo: «Italia-Irlanda e San Valentino: anche la domenica 14 febbraio si vende prima delle notti vicine» diventa «Osservatorio Ricavia: dopo Italia-Irlanda anche la domenica 14 perde alberghi prenotabili» (89 caratteri, tipo dato con la fonte nominata nel titolo): «si vende» descriveva vendite, il dato conta alberghi prenotabili (segnalazione del revenue manager e del SEO director); «dopo Italia-Irlanda» dice perché la domenica conta",
+        "Sottotitolo scritto (2 frasi, senza punto finale): il dato con il suo confronto e le tre cose che il lettore trova (divisione delle prenotazioni del 14, regole di soggiorno, verifica ripetuta), tutte nel corpo",
+        "Mood: serio (dati e sport, riga più restrittiva; corpo di registro serio)",
+        "alternative_titolo: 3 titoli di tipo diverso (contrasto, conseguenza, domanda), tutti sotto i 90 caratteri, nessuno uguale a titoli o alternative già usati",
+        "Blockquote: «La partita si gioca il sabato. La domenica dopo ha già i suoi ospiti» diventa «La domenica dopo la partita, sul calendario, è una domenica d'inverno. Nella disponibilità di Roma fa già parte del weekend»: «ha già i suoi ospiti» ripeteva l'errore di meccanismo (vendite al posto della disponibilità) e «si gioca il sabato» riprendeva il titolo pubblicato il 3/11 («si gioca il sabato, ma le tariffe si decidono adesso»); la nuova frase è un contrasto calendario e disponibilità, senza numeri né nomi, e resta dopo il paragrafo sulla domenica che lo dimostra"
+      ],
+      "segnalazioni": [
+        "Varietà dei titoli: scelto il tipo dato perché il 26/12 e il 28/12 sono domande, il 27/12 una conseguenza e il 25/12 un contrasto; sullo stesso weekend il 3/11 usava un contrasto («si gioca il sabato, ma…») e il 15/12 una domanda («lo vendi ancora come un venerdì d'inverno?»). Il titolo non riprende formule di quei due. Titoli degli articoli con GO del 19/12 e del 23/12 non leggibili (non su main né negli scartati): confronto fatto solo su slug e tema",
+        "Titolo e title_seo («Weekend Italia-Irlanda e hotel a Roma: la domenica · Ricavia») descrivono lo stesso articolo: nessun allineamento necessario",
+        "Rischio fotocopia di forma, già segnalato dal SEO director: quarto articolo di dicembre sull'Osservatorio e quarto passaggio sul weekend del 13 febbraio. Il titolo cambia tipo, ma il tema resta lo stesso: decide il capo redattore",
+        "Copy fuori dal mio ambito, già segnalato: «se la domenica si vende ai tifosi» (sezione «Domenica 14») usa il si passivo e descrive vendite; l'apertura scrive «non la tariffa di una domenica d'inverno», formula vicina al titolo del 15/12 («venerdì d'inverno»), che ho tenuto fuori dal titolo"
+      ],
+      "ruolo_ricavia": "Quando il calendario chiama ordinaria una notte che i dati mostrano legata a un evento, Ricavia racconta all'hotel quella notte con le sue prenotazioni, divise tra gli ospiti che prolungano il soggiorno e quelli che arrivano quel giorno, prima di decidere tariffa e regole di soggiorno"
+    },
+    {
+      "agente": "capo-redattore",
+      "esito": "GO",
+      "motivo": null,
+      "griglia": [
+        "[x] Tesi revenue chiara e corretta (revenue manager APPROVED; ho ricalcolato da solo la cronologia di assets/data/indicatori.json su main, chiave letto_il: 793→785 e 778, 730→710 e 705, 892→881, +9/+5/+14 sul 29-31 gennaio, +11/0/+14 sul 5-7 febbraio, -1 il lunedì 8, 14-13-12 letture: tutto esatto; la domenica 14 scende in modo quasi continuo mentre le domeniche 31 gennaio e 7 febbraio salgono, e il lunedì 15 è fermo, quindi il segnale è piccolo ma coerente lettura dopo lettura, e il testo lo tratta come disponibilità, con intensità bassa sulla domenica)",
+        "[x] Ogni numero ha fonte o è dichiarato stima Ricavia (Osservatorio linkato a /osservatorio/ con periodo delle letture; partite dalla FIR; orario dal Corriere dello Sport, fatto di contorno attribuito; nessun prezzo mediano usato)",
+        "[x] Fonti citate con link; nessuna copia o parafrasi stretta",
+        "[x] Ruolo di Ricavia presente, 1 paragrafo, utile e non pubblicitario (riscritto: pratiche 4.1 n. 3, strategia tariffaria sui picchi di domanda, e n. 2, controllo settimanale del pick-up, con le idee del revenue manager e del virality director sulle prenotazioni della domenica lette accanto al sabato; chiusura /revenue-management/; non riprende i paragrafi del 19/12, 23/12 e 25/12 né gli esempi di ricavia.md)",
+        "[x] Regole di brand e di copy di CLAUDE.md rispettate (corretti il si passivo «se la domenica si vende ai tifosi» e altre frasi elencate in correzioni; nessun punto finale, nessun verbo vietato, lettore chiamato con il tu)",
+        "[x] Tono coerente con la matrice del mood (serio: dati e sport, riga più restrittiva)",
+        "[x] Non ripete un tema degli ultimi 14 giorni (SEO director APPROVED; blocco del 15/12 scaduto il 29/12; la bozza porta il fatto chiesto dalle lezioni del 15/12 e del 27/12, notti del weekend lette in più giorni alla stessa distanza dall'arrivo con un andamento diverso dalle notti vicine, e cambia un'azione pubblicata il 3/11 sulla domenica, come ammette la lezione dell'8/12; azioni 1 e 2 non uscite negli ultimi 14 giorni, vicine al 7/12 che è fuori finestra; l'azione 3 riprende in parte gesti di metodo del 19/12, 23/12 e 25/12 ma è legata alle date e alla decisione sul soggiorno minimo; il titolo «Osservatorio Ricavia: …» ripeteva la formula del GO del 19/12 e l'ho cambiato)",
+        "[x] Nessuna affermazione negativa su persone, hotel o aziende nominate",
+        "[x] Rischi legali 9 ter: nessun livello di prezzo né percentuale, azioni sui dati del singolo hotel e sul suo competitive set, nessun consiglio legale o fiscale, nessuna citazione letterale",
+        "[x] Da 700 a 1.100 parole, struttura completa (dopo i tagli di forma 1.093 parole senza markup, contate come per gli articoli del 15/12 e del 25/12; prima erano 1.159; 5 h3, impatto, 3 azioni, In breve con 4 voci)"
+      ],
+      "correzioni": [
+        "Titolo: «Osservatorio Ricavia: dopo Italia-Irlanda anche la domenica 14 perde alberghi prenotabili» diventa «Italia-Irlanda e San Valentino: a Roma anche la domenica 14 perde alberghi prenotabili» (86 caratteri): la formula «Osservatorio Ricavia: …» ripeteva il titolo del GO del 19/12 (anti-obiettivo 2); l'Osservatorio resta nominato nel sottotitolo",
+        "Apertura: «cala prima delle notti vicine» diventa «cala già a dicembre» (il dato non dice che le notti vicine caleranno dopo); tolto «della seconda metà di dicembre» (lunghezza; il periodo è nel corpo). Keyword del SEO director invariata nella prima frase",
+        "Sezione «Domenica 14», copy segnalato dalla war room: «non dice se la domenica si vende ai tifosi … o alle coppie …» diventa «non dice quali ospiti prenotano la notte del 14: tifosi … o coppie …» (niente si passivo, niente vendite al posto della disponibilità)",
+        "Sezione «Domenica 14»: «Se il tuo calendario tratta il 14 come una domenica d'inverno, con la tariffa delle altre domeniche di febbraio, rischi di vendere quelle camere alle condizioni di una notte che non ha la stessa domanda» diventa «Se il tuo calendario dà al 14 la tariffa delle altre domeniche di febbraio, rischi di vendere quelle camere alle condizioni di notti con un'altra domanda» (lunghezza; «domenica d'inverno» compariva tre volte)",
+        "Sezione «Domenica 14», pick-up: tolto «mentre Roma perde alberghi prenotabili», ripetuto dalla frase prima (lunghezza)",
+        "Sezione letture: «Il confronto più pulito mette le notti alla stessa distanza dall'arrivo: circa 59 giorni prima e circa 47 giorni prima» diventa «Il confronto corretto è alla stessa distanza dall'arrivo: circa 59 e circa 47 giorni prima»; tolta la frase «Le notti vicine fanno il contrario», anticipata dalla frase successiva; «oscillano» diventa «si muovono»; «aggiunge come cambia la disponibilità» diventa «aggiunge la disponibilità» (lunghezza, fatti invariati)",
+        "Impatto: nell'Occupazione «L'Osservatorio misura la disponibilità di tutta Roma, non l'occupazione: la domenica 14 ha ancora 881…» diventa «Intensità prudente sulla domenica, che ha ancora 881…» (il limite è già nel corpo e nell'In breve); RevPAR con «stesse notti e stesse intensità»; ADR «le prenotazioni del tuo hotel invece della tariffa dei weekend ordinari» diventa «le tue prenotazioni e non quella dei weekend ordinari»; Pick-up «a confronto con i weekend del 29-31 gennaio e del 5-7 febbraio» diventa «rispetto ai weekend vicini» (lunghezza, direzioni e intensità del revenue manager invariate)",
+        "Cosa fare adesso, azione 1: tolto «anche»; azione 3: «quando il sabato 13 si trova a 30 giorni dall'arrivo, e decidi in quel momento» diventa «a 30 giorni dal sabato 13, e decidi allora» (lunghezza)",
+        "In breve, seconda voce: «I weekend vicini ne guadagnano» diventa «I weekend vicini non ne perdono» (sabato 6 febbraio è fermo: 811 e 811)",
+        "Paragrafo Ricavia riscritto (vedi ruolo_ricavia), un solo collegamento a /revenue-management/",
+        "Lunghezza: da 1.159 a 1.093 parole senza markup, con soli tagli di forma"
+      ],
+      "segnalazioni": [
+        "Per l'editore: l'orario delle 15.10 viene solo dal Corriere dello Sport (fatto di contorno, una testata, attribuita nel testo); la pagina FIR non lo indica e il sito del torneo oggi non mostra il calendario 2027. Prima del merge riapri la pagina FIR (date e sede) e, se sixnationsrugby.com pubblica il calendario 2027, controlla lì l'orario",
+        "Per l'editore: il fatto centrale è la serie di letture dal 15 al 29 dicembre. Prima del merge controlla nell'ultimo indicatori.json che le notti del 12, 13 e 14 febbraio non siano tornate sopra i valori di partenza (793, 730, 892) e che le domeniche 31 gennaio e 7 febbraio non siano scese sotto i loro: se l'andamento si rovescia, l'articolo non si pubblica così (regole comuni, sezione 9 bis) e lo scrivi nella pull request",
+        "Per l'editore: lunghezza 1.093 parole senza markup, al limite. Se la copertina è generata, la nota obbligatoria aggiunge 6 parole (1.099): nessun'altra aggiunta senza un taglio",
+        "Per l'editore: non ho aggiunto lo sciopero RFI COA Roma di venerdì 12 febbraio (tema bloccato fino al 10/1, e sarebbe un fatto nuovo). Se lo sciopero cambia prima del merge, non tocca la tesi della domenica",
+        "Per l'editore: related verso /revenue-management/tariffa-hotel/ e /journal/corali-vaticano-hotel-roma/, entrambi esistenti su main; nel corpo /osservatorio/ e /journal/sei-nazioni-hotel-roma-tariffe/. Prima della pull request: python -m unittest discover tests -v, python tools/build.py, python tools/check_seo.py",
+        "Per l'editore: è almeno il quinto articolo di dicembre che usa le letture dell'Osservatorio (7/12, 9/12, 15/12, 19/12, 25/12) e il secondo pubblicabile sul weekend del 13 febbraio, dopo il 3/11. Se la persona di Ricavia unisce nella stessa settimana anche il 19/12 (non ancora unito), lo scrivi nell'email. I prossimi articoli sull'Osservatorio cambiano forma (zona, provenienza o consuntivo), non solo evento",
+        "Mix della giornata: un solo articolo, legato a Roma, che guarda avanti (notti del 12-14 febbraio, tra 6 e 7 settimane), non macro né geopolitica. Nessuna seconda bozza: la riserva non ha candidati che reggono oggi; accetto la giornata con un solo GO",
+        "Per Ricavia: resta aperto il salto di livello dei prezzi mediani del 4 dicembre e la mediana anomala della domenica 14 nella lettura del 28/12 (140 euro contro 165-168); l'articolo non usa prezzi"
+      ],
+      "ruolo_ricavia": "Ricavia definisce la strategia tariffaria data per data, seguendo i picchi di domanda: una domenica ordinaria sul calendario può muoversi con le notti di un evento. Nel revenue management il controllo settimanale del pick-up mette le prenotazioni della domenica accanto a quelle del sabato, prima di decidere la tariffa della notte"
+    },
+    {
+      "agente": "art-director",
+      "esito": "APPROVED",
+      "motivo": "Copertina dall'archivio stock: i pali da rugby su un prato sotto un cielo azzurro dicono la partita del Sei Nazioni a colpo d'occhio, senza persone, marchi né scritte, con una palette in tono con il brand e un mood serio; la libreria non ha una foto pertinente (nessuno stadio, campo da rugby o Foro Italico)",
+      "correzioni": [
+        "meta.json: compilati immagine (fonte stock, foto 68309897 «View of rugby field gate on green grass», foto vera non generata con AI, autore wirestock_creators; scheda; riserva della libreria assets/img/941717e0f5.webp con alt_libreria scritto guardando il file) e alt",
+        "Nessuna modifica al corpo: nessuna nota AI da aggiungere, perché la copertina non è generata (il conteggio di 1.093 parole resta invariato)"
+      ],
+      "segnalazioni": [
+        "Per l'editore: la foto è premium (150 crediti). Tra le gratuite le foto di rugby mostrano giocatori riconoscibili in azione, i campi vuoti sono di calcio e le foto di stadi vuoti ripeterebbero le copertine del 4/12 e del 9/12; la notturna con i riflettori (430526427) è stata scartata perché sembra un'immagine sintetica",
+        "Per l'editore: ritaglio 16:9 e social come da scheda, togliendo cielo in alto; la traversa e la base dei pali restano nella fascia centrale. Se il download non riesce, usa la riserva assets/img/941717e0f5.webp e copia alt_libreria in alt",
+        "Libreria: mancano un esterno dello Stadio Olimpico o del Foro Italico e un campo da rugby; nell'archivio stock non c'è una foto vera dell'Olimpico senza scritte o marchi. Il soggetto serve per ampliare la libreria (il Sei Nazioni torna ogni febbraio e marzo)",
+        "Riserva: la camera matrimoniale della libreria (ultimo uso il 27/11, fuori dagli ultimi 10 articoli) è neutra e tocca il weekend di San Valentino; ho scartato la camera con vista sui tetti (a17d5675f3) perché è la copertina dell'articolo del 3/11 sullo stesso weekend",
+        "Lo sfondo della foto è un campo sul mare, non Roma: la scheda non lo presenta come l'Olimpico e l'alt descrive solo ciò che si vede"
+      ],
+      "ruolo_ricavia": "Come la copertina mostra il campo prima della partita, Ricavia guarda le notti del weekend prima che si riempiano: le prenotazioni della domenica lette accanto a quelle del sabato, a settimane dall'arrivo"
+    }
+  ],
+  "slug": "italia-irlanda-san-valentino-hotel-roma",
+  "title_seo": "Weekend Italia-Irlanda e hotel a Roma: la domenica · Ricavia",
+  "description": "Weekend di Italia-Irlanda e San Valentino: perché a Roma calano gli alberghi prenotabili anche la domenica, come decidere la sua tariffa e quali regole provare",
+  "keyword": {
+    "principale": "weekend Italia-Irlanda hotel Roma",
+    "secondarie": [
+      "tariffa domenica San Valentino hotel",
+      "alberghi prenotabili Roma febbraio",
+      "soggiorno minimo weekend evento hotel",
+      "pick-up weekend partita Olimpico"
+    ]
+  },
+  "related_intro": "Per decidere le notti di un weekend di evento con i tuoi dati, approfondisci",
+  "related": [
+    {
+      "label": "come decidere la tariffa di un hotel",
+      "url": "/revenue-management/tariffa-hotel/"
+    },
+    {
+      "label": "il weekend delle corali in Vaticano, usato come confronto",
+      "url": "/journal/corali-vaticano-hotel-roma/"
+    }
+  ],
+  "sottotitolo": "Nelle letture dell'Osservatorio Ricavia di dicembre le tre notti del weekend del 13 febbraio perdono alberghi prenotabili, mentre le notti vicine ne guadagnano o non si muovono. Come dividere le prenotazioni della domenica 14, quali regole di soggiorno provare e quando ripetere il confronto",
+  "mood": {
+    "scelta": "serio",
+    "perche": "La notizia è una serie di dati dell'Osservatorio (matrice: serio o provocatorio) su un weekend di sport e di San Valentino (serio, divertente o ironico): vale la riga più restrittiva, cioè il mood ammesso da tutte e due, serio. Il corpo ha un registro serio e di metodo, e un tono leggero sul titolo prometterebbe una lettura che l'articolo non dà"
+  },
+  "alternative_titolo": [
+    "Italia-Irlanda: a Roma la domenica 14 perde alberghi prenotabili, le domeniche vicine no",
+    "La domenica dopo Italia-Irlanda non è una domenica come le altre: conta i suoi ospiti",
+    "Domenica 14, dopo Italia-Irlanda: tariffa delle altre domeniche o legata al sabato?"
+  ],
+  "immagine": {
+    "fonte": "stock",
+    "stock": {
+      "id": 68309897,
+      "titolo": "View of rugby field gate on green grass",
+      "anteprima": "https://img.magnific.com/premium-photo/view-rugby-field-gate-green-grass_665346-48394.jpg"
+    },
+    "prompt": null,
+    "scheda": "Soggetto: i pali da rugby bianchi ad H su un prato verde, senza bandierine, imbottiture né scritte, contro un ampio cielo azzurro con nuvole alte e sottili; sullo sfondo una linea di mare e colline basse lontane. Racconta il weekend della partita del Sei Nazioni senza mostrare lo stadio, i tifosi o una squadra; nessuna persona, nessun marchio, nessuno stemma, nessuna scritta leggibile\nInquadratura: dal livello del campo, leggermente dal basso, pali a destra del centro e grande cielo a sinistra come spazio negativo; l'anteprima è 4:3 (626x469): per hero.webp 16:9 tagliare soprattutto cielo in alto (la cima dei pali esce dal quadro) e lasciare la traversa nella fascia centrale e la base dei pali con la linea bianca in basso; per social.jpg 1200x630 stesso criterio, la traversa resta intera e la base dei pali dentro il quadro\nLuce: naturale di giorno, sole basso e laterale, ombre morbide sul prato, nessun controluce\nPalette: azzurro e blu del cielo vicini a #3CCDFA e #1F2DD0 dominanti, bianco dei pali e delle nuvole, verde del prato come neutro in basso; niente rosso, nessun filtro\nAtmosfera: seria, statica e quieta, il campo prima della partita; diversa dalle copertine recenti (tetti e cupole di Roma il 25/12, corridori al Colosseo il 23/12, sede BCE il 22/12, campanello della reception il 20/12, fianco di Termini il 19/12, Piazza San Pietro il 15/12, addetto di sala il 14/12, stadio di calcio vuoto il 9/12, sedute blu il 4/12) e dalla camera d'hotel con il pallone del Sei Nazioni del 3/11",
+    "libreria": "assets/img/941717e0f5.webp",
+    "alt_libreria": "Camera d'hotel con letto matrimoniale e panca imbottita, parete rivestita di marmo chiaro, armadi grigio-azzurro e luce naturale dalla finestra",
+    "testo_sovrapposto": null
+  },
+  "alt": "Pali da rugby bianchi su un prato verde, contro un ampio cielo azzurro con nuvole sottili e il mare all'orizzonte",
+  "data": "2026-12-30",
+  "autore": "Tito · Redazione Ricavia"
+}
