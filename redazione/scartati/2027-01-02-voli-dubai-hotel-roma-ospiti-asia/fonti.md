@@ -1,0 +1,27 @@
+# Fonti · Voli dal Golfo sospesi e ospiti di Asia e Oceania
+
+Lette il 2 gennaio 2027. Livello: 1 fonte primaria, 2 testata, 3 report di settore (`redazione/conoscenze/fonti.md`)
+
+| # | Titolo | Editore | Link | Pubblicazione | Livello | Cosa conferma |
+|---|---|---|---|---|---|---|
+| 1 | Dubai Airports confirms flight delays and cancellations at DXB and DWC after partial UAE airspace closure as Emirates suspends check-in | Gulf News | https://gulfnews.com/business/aviation/dubai-flights-delayed-or-cancelled-after-partial-uae-airspace-closure-1.500803014 | 2 gennaio 2027, aggiornato alle 07:52 | 2 | Chiusura parziale e temporanea dello spazio aereo degli Emirati; dichiarazione di Dubai Airports ("exceptional precautionary measure", verificare il volo con la compagnia); dichiarazione di Emirates: "Emirates has temporarily suspended check-in for flights departing from Dubai", clienti invitati a non andare in aeroporto fino a nuova comunicazione; nessuna data di ripresa |
+| 2 | Emirates suspends check-in for flights departing Dubai, urges passengers not to go to the airport | Emirates 24\|7 | https://www.emirates247.com/uae/emirates-suspends-check-in-for-flights-departing-dubai-urges-passengers-not-to-go-to-the-airport/9489 | 2 gennaio 2027, 07:31 ora degli Emirati (aggiornato 08:16) | 2 | Seconda testata indipendente sulla sospensione del check-in di Emirates "until further notice" |
+| 3 | UAE wakes up to further turmoil as strikes on Iran resume | The National | https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/ | 2 gennaio 2027, aggiornato alle 04:56 | 2 | Ripresa delle operazioni militari di Stati Uniti e Israele contro l'Iran e risposta iraniana verso gli Stati del Golfo; Israele sospende l'aviazione civile; Iran sospende i voli di Teheran; Iraq chiude lo spazio aereo per 24 ore fino a domenica 3; chiusura parziale dello spazio aereo degli Emirati; Emirates sospende il check-in; Abu Dhabi aperto con ritardi e cancellazioni. Terza testata concorde sulla sospensione di Emirates |
+| 4 | Foreign travel advice: United Arab Emirates | Foreign, Commonwealth & Development Office (governo del Regno Unito) | https://www.gov.uk/foreign-travel-advice/united-arab-emirates | aggiornato il 2 gennaio 2027 | 1 | "FCDO advises against all but essential travel to United Arab Emirates"; invito a prepararsi a cancellazioni di voli, chiusure dello spazio aereo e disagi |
+| 5 | Dati di traffico 2025 (versione 0.7) | ENAC, Ente nazionale per l'aviazione civile | https://www.enac.gov.it/app/uploads/2026/05/Dati-di-traffico-2025-v.0.7.pdf | maggio 2026 | 1 | Fiumicino 50,8 milioni di passeggeri nel 2025 (arrivi e partenze, esclusi i transiti diretti; 51,3 milioni con i transiti); rotte extra UE: Fiumicino-Dubai 691.006 passeggeri (+23,8%, sesta in Italia), Fiumicino-Doha 481.427 (-4,3%), Fiumicino-Abu Dhabi 375.562 (-25,0%) (Tav. OD 4 e Figura 36); per i Paesi senza collegamenti diretti la connettività passa da rotte multi-tratta con scali in Turchia e Medio Oriente, "e.g. Dubai, Doha" (sezione Africa e Oceano Indiano) |
+| 6 | Emirates estende sospensione voli da e per Dubai fino a domani | ANSA | https://www.ansa.it/sito/notizie/economia/2026/03/02/emirates-estende-sospensione-voli-da-e-per-dubai-fino-a-domani_2bdcd6b0-3b0e-42f8-8b66-075a8f4a7a8e.html | 2 marzo 2026, 14:35 | 2 | Precedente: il 2 marzo 2026 a Fiumicino cancellati 45 voli da e per il Medio Oriente su una media di circa 800 voli al giorno; Emirates aveva sospeso tutte le operazioni da e per Dubai |
+| 7 | Osservatorio Ricavia, indicatori (`assets/data/indicatori.json`, campo `calendario`) | Ricavia | /osservatorio/ | prezzi letti su Booking il 2 gennaio 2027 (ore 02:31-02:40) | dati propri | Notti dalla domenica al giovedì tra il 10 e il 31 gennaio 2027: tra 916 e 937 alberghi prenotabili su 990 del registro, prezzo mediano tra 114 e 141 euro (ricerca per 2 adulti e 1 notte). Solo valori aggregati di Roma |
+| 8 | CCNL Turismo: ad aprile 2027 il personale costa di più, le notti di Pasqua cadono a marzo | Ricavia, Journal | /journal/aumento-ccnl-turismo-budget-hotel/ | 14 dicembre 2026 | interno | Pasqua 2027 domenica 28 marzo (data di calendario; non linkata nel corpo) |
+| 9 | Guardare i voli prima del calendario: come leggiamo Fiumicino e Ciampino | Ricavia, Journal | /journal/guardare-voli-calendario-leggiamo-fiumicino-ciampino/ | 7 settembre 2026 | interno | Gli ospiti del lungo raggio prenotano con più anticipo e soggiornano più notti |
+
+## Calcoli
+
+- Passeggeri 2025 sulle tre rotte Fiumicino-Dubai, Doha, Abu Dhabi: 691.006 + 481.427 + 375.562 = 1.547.995, scritto "circa 1,5 milioni"
+- Quota su Fiumicino: 1.547.995 / 50.800.000 = 3,0%, scritta "circa 3 su 100". Stessa base (arrivi e partenze, senza transiti diretti) per numeratore e denominatore
+
+## Da segnalare
+
+- La fonte primaria della compagnia (media centre di Emirates) oggi risponde con errore 503: la sospensione del check-in regge su tre testate indipendenti e concordi (Gulf News, Emirates 24|7, The National), attribuite nel testo
+- La notizia evolve di ora in ora: prima del merge serve ricontrollare se Emirates ha ripreso il check-in e se lo spazio aereo degli Emirati è riaperto (regole comuni, sezione 9 bis)
+- Non usato: la sospensione dei voli ITA Airways su Dubai fino al 27 marzo 2027, citata da un risultato di ricerca ma non verificabile (pagina ITA in errore 403)
+- Non usato: quota di ospiti di Asia e Oceania negli hotel di Roma, nessuna fonte affidabile la misura

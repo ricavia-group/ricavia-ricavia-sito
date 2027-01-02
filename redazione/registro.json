@@ -742,5 +742,17 @@
     "bloccato_fino": null,
     "fonte_nuova_richiesta": false,
     "pubblicato": false
+  },
+  {
+    "data": "2027-01-02",
+    "slug": "voli-dubai-hotel-roma-ospiti-asia",
+    "tema": "conflitto-iran-golfo-gennaio-2027-hub-dubai-doha-ospiti-asia-oceania-primavera",
+    "keyword": "voli Dubai hotel Roma",
+    "categoria": "trasporti",
+    "esito": "NO-GO",
+    "motivo": "Dati non verificabili",
+    "bloccato_fino": null,
+    "fonte_nuova_richiesta": true,
+    "pubblicato": false
   }
 ]
