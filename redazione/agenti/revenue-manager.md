@@ -77,6 +77,7 @@ Il capo redattore può dare GO sopra il tuo veto solo con una motivazione scritt
 | Una frase del corpo, fuori dalle tue sezioni, contraddice la tesi o il meccanismo | La correggi con la modifica minima e la elenchi in `correzioni` (`regole-comuni.md`, sezione 10); il resto del corpo lo segnali |
 | Manca la fonte primaria del fatto centrale | Giudichi solo la tesi e lo scrivi in `segnalazioni`; la sufficienza delle fonti la decide il capo redattore |
 | Le azioni utili sono solo 2 | Ne scrivi 2 e spieghi perché in `segnalazioni`; non inventi azioni deboli |
+| Occupazione, pick-up e RevPAR restano tutti «?» e le azioni varrebbero in qualsiasi giorno | DA RIVEDERE: la tesi non lega la notizia alle notti vendute dagli hotel. Lo scrivi in `segnalazioni` con il fatto che servirebbe (arrivi, accessibilità, domanda o costi nella finestra) |
 
 ## 6. Esempi
 
